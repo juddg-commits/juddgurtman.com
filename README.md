@@ -27,6 +27,16 @@ npm run preview    # serves dist/
 
 The Ask page talks to `bot.juddgurtman.com`, or to a local Worker at `127.0.0.1:8787` when the page runs on localhost. To try it locally, run the Worker (see [`bot/README.md`](bot/README.md)) and serve the site on port 8765, the origin the local Worker allows: `npm run build && npx astro preview --port 8765`.
 
+## Link previews
+
+Each page's preview image (the card LinkedIn, Slack or iMessage shows for a shared link) is `public/og/<slug>.png`: `/` is `home.png`, `/work/coach/` is `work-coach.png`. `src/layouts/Base.astro` uses the page's card when it exists and the headshot when it doesn't. A card shows the page's `<Base title>` and the first sentence of its `description`, so after adding a page or changing either one, rerun:
+
+```bash
+node scripts/og.mjs
+```
+
+It renders with Playwright and the Chrome on this Mac (it finds Playwright in `node_modules` or the npx cache; if neither has it, run `npx playwright --version` once). Neither is a dependency of the site, so the build doesn't need them. LinkedIn caches a preview for about a week; its Post Inspector refreshes it.
+
 ## Deploy
 
 Every push to `main` runs `.github/workflows/deploy.yml`: install, the bot's offline tests, build, publish to Pages. The repo's Pages source must be set to **GitHub Actions** (Settings → Pages). The custom domain comes from `public/CNAME`.
