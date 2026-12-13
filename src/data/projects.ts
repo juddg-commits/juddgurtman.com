@@ -110,6 +110,28 @@ export const aiProjects: Project[] = [
   },
 ];
 
+// Home shows three projects, each with at most two results in plain words. Work shows every
+// project with all its results. The numbers are the same ones the case studies give a run for.
+const homeResults: Record<string, Result[]> = {
+  "lead-router": [
+    { label: "False safety warnings per run", value: "15 → 0" },
+    { label: "Blind test: classifier vs. my SQL rule", value: "72/72 vs. 6/12" },
+  ],
+  "code-fixer": [
+    { label: "Held-out bugs fixed", value: "9 of 10" },
+    { label: "Cost per fix", value: "$0.078" },
+  ],
+  "agent-fleet": [
+    { label: "Agents it runs as tools so far", value: "2" },
+    { label: "One research call through it", value: "$0.37, 7.5 min" },
+  ],
+};
+
+export const homeProjects: Project[] = Object.keys(homeResults).map((slug) => ({
+  ...aiProjects.find((p) => p.slug === slug)!,
+  results: homeResults[slug],
+}));
+
 export const dataProjects: Project[] = [
   {
     title: "Fuel price volatility",

@@ -21,49 +21,20 @@ Oct 2026 Ontology · AIP Logic · AIP Evals · Workshop · TypeScript · Claude
 Lead router on Palantir Foundry
 A lead router for a made-up plumbing and heating shop. A classifier labels each lead by category, urgency and safety hazard, a drafting step writes a reply from the shop's own records, and every draft waits in a queue for a person to approve, edit or reject. The data is fictional, and nothing is sent.
 Read the case study →
-Calls with every field right, run 3 → run 5: 79 → 99 of 168
-Blind safety leads, classifier calls right: 72 / 72
-Real hazards my SQL rule caught on those leads: 6 / 12
-False safety openings, runs 1 to 5 → run 6: 15 → 0
-Aug to Sept 2026 Python · FastAPI · Claude API · installable web app
-Coach
-A full-stack AI fitness app. You talk to it like a trainer and it acts: an agent logs workouts, meals and weigh-ins through 7 tools and writes each day's session from the weights you actually lifted. Under it: a FastAPI backend, a phone app you can install, and a simulator that runs a fake user through ten days to test every change.
-[Image: Coach tab: the test user reports a workout and the coach logs it with the log_workout tool]
-[Image: Workout tab: today's session, with bench press set at 165 lb because the last logged session was 160]
-[Image: Journey tab: level 4, XP and daily quests computed from the logs]
-Read the case study → Code ↗
-Tools the agent can call: 7
-Offline tests: 40
-Scorecard, run 1 → 3 of the last 5 runs: 7 → 13 of 13
-Cost of a 10-day test run, run 1 → run 16: $2.07 → $1.35
-Sept 2026 Python · Claude API · web search
-Research agent
-Ask it a hard question. It splits the question into smaller ones, researches them in parallel, checks every claim against the exact quote it came from, and writes a brief where every sentence cites a source.
-Read the case study → Code ↗
-Weakly supported claims, saved replay: 66% → 54%
-Sentences with a citation, tuned run: 45 / 46
-Invented sources, every saved run: 0
-Cost per question, first → tuned run: $1.68 → $1.25
+False safety warnings per run: 15 → 0
+Blind test: classifier vs. my SQL rule: 72/72 vs. 6/12
 Oct 2026 Python · Claude API · Docker
 Code fixer
 Point it at a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits your repo: you get a patch to review and a trace of every step.
 Read the case study → Code ↗
-Held-out bugs fixed, run once (Oct 2), re-graded Oct 5: 9 / 10
-Cost per fix, held-out run: $0.078
-Time per fix, held-out run: 43 s
-Eval cases, each verified before it counts: 29
+Held-out bugs fixed: 9 of 10
+Cost per fix: $0.078
 Sept 2026 Python · MCP · orchestration
 Agent fleet
 One orchestrator runs my other agents as tools through an MCP server. Anything that spends money has a cap and waits for a person to approve it, and a stuck job gets shut down so it stops costing money.
 Read the case study → Code ↗
-Agents connected so far: 2
-Search cap per question: 4 × 3
-Sept 2026 JavaScript · Cloudflare Workers · Claude API
-Judd Bot
-The assistant on this site. Ask it about my work by voice or text: it answers only from a public list of facts and the text of this site's pages, cites a source for every answer, takes you to any page you ask for, and says it doesn't know rather than guess. Code checks every answer before a visitor sees it.
-Try it → Code ↗
-Eval questions passed, run of Nov 24: 111 / 111
-Questions per visitor per minute: 6
+Agents it runs as tools so far: 2
+One research call through it: $0.37, 7.5 min
 Experience
 More →
 Data Analytics Intern, TrueSource Summer 2026 Audited 29 KPIs across 4 dashboards and documented 7 inconsistencies. The analytics team added disclaimers to the live dashboards. Assistant varsity lacrosse coach, Aspen High School Spring 2026 Also a volunteer youth flag football coach since 2024.
