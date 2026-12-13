@@ -24,6 +24,7 @@ Judd Bot answers questions about Judd Gurtman on juddgurtman.com from this file 
 | /work/coach/ | Coach | Coach, the full-stack AI fitness app: screenshots, how it's built and how it's tested |
 | /work/agent-fleet/ | Agent fleet | The agent fleet: one orchestrator running his agents as tools |
 | /work/lead-router/ | Lead router | The lead router on Palantir Foundry: screenshots, how it's tested, the safety rule and the numbers |
+| /work/code-fixer/ | Code fixer | The code fixer: how it works, the one held-out bug it missed, how it's tested and the numbers |
 | /experience/ | Experience | His internship at TrueSource, his jobs in Aspen, and his coaching |
 | /writing/ | Writing | Write-ups about what broke in each build |
 | /about/ | About | Background, interests and how to reach him |
@@ -105,15 +106,15 @@ Judd Bot answers questions about Judd Gurtman on juddgurtman.com from this file 
 | B6 | Next for the lead router: a better safety rule tested on a bigger blind set, then sending behind the same approval step. | https://juddgurtman.com/work/lead-router/ |
 | B7 | How he built the lead router: Claude Code did most of the typing on his laptop, and Claude in the desktop app drove the browser on Foundry. Judd decided what to build, how to test it, and what counts. | https://juddgurtman.com/work/lead-router/ |
 
-**Code fixer** (https://github.com/juddg-commits/year-of-ai/tree/main/apps/code-fixer)
+**Code fixer** (https://juddgurtman.com/work/code-fixer/)
 
 | ID | Fact | Source |
 |---|---|---|
-| K1 | The code fixer takes a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits the repo: you get a patch to review and a trace of every step. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/code-fixer/README.md |
-| K2 | On its held-out set the code fixer fixed 9 of 10 bugs, at $0.078 and 43 seconds a fix. It's a small sample: 10 cases, run once (October 2, 2026). The score is a re-grade from October 5: it scored 10 of 10 by the tests the cases had, then Judd added hidden tests and one patch failed them. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/code-fixer/README.md |
-| K3 | He hand-checked the six real-bug patches from the held-out run against upstream's fixes on random inputs. Five behaved the same in every trial, and one (lark-1641) didn't. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/code-fixer/README.md |
-| K4 | The code fixer's limits live in code: every test runs in a fresh container with no network, test files are read-only, a fix gets $0.50 by default, and whether it's fixed is decided by a fresh sandbox run, never by the model's word. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/code-fixer/README.md |
-| K5 | The code fixer's eval has 29 cases (19 to tune on, 10 held out), each verified before it counts: without the bug every test passes, and with it at least one visible test fails. It only handles small Python repos with pytest tests. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/code-fixer/README.md |
+| K1 | The code fixer takes a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits the repo: you get a patch to review and a trace of every step. | https://juddgurtman.com/work/code-fixer/ |
+| K2 | On its held-out set the code fixer fixed 9 of 10 bugs, at $0.078 and 43 seconds a fix. It's a small sample: 10 cases, run once (October 2, 2026). The score is a re-grade from October 5: it scored 10 of 10 by the tests the cases had, then Judd added hidden tests and one patch failed them. | https://juddgurtman.com/work/code-fixer/ |
+| K3 | He hand-checked the six real-bug patches from the held-out run against upstream's fixes on random inputs. Five behaved the same in every trial, and one (lark-1641) didn't. | https://juddgurtman.com/work/code-fixer/ |
+| K4 | The code fixer's limits live in code: every test runs in a fresh container with no network, test files are read-only, a fix gets $0.50 by default, and whether it's fixed is decided by a fresh sandbox run, never by the model's word. | https://juddgurtman.com/work/code-fixer/ |
+| K5 | The code fixer's eval has 29 cases (19 to tune on, 10 held out), each verified before it counts: without the bug every test passes, and with it at least one visible test fails. It only handles small Python repos with pytest tests. | https://juddgurtman.com/work/code-fixer/ |
 
 **Coach** (https://github.com/juddg-commits/year-of-ai/tree/main/apps/health-coach)
 

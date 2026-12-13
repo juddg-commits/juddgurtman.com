@@ -8,6 +8,7 @@ const PAGES = {
   "/": "Home", "/ask/": "Ask Judd Bot", "/work/": "Work", "/work/research-agent/": "Research agent",
   "/work/coach/": "Coach", "/work/agent-fleet/": "Agent fleet", "/experience/": "Experience",
   "/writing/": "Writing", "/about/": "About", "/resume/": "Resume",
+  "/work/lead-router/": "Lead router", "/work/code-fixer/": "Code fixer",
 };
 const SAVED = "judd-bot-conversation";   // this tab only (sessionStorage), so Back from a page keeps the chat
 // The bot reads only the first 300 characters of each earlier turn, and the Worker refuses a body

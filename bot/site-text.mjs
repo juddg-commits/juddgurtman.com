@@ -19,6 +19,7 @@ export const PAGES = [
   ["/about/", "About"],
   ["/resume/", "Resume"],
   ["/work/lead-router/", "Lead router case study"],
+  ["/work/code-fixer/", "Code fixer case study"],
 ];
 
 const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rarr: "→", larr: "←", middot: "·" };

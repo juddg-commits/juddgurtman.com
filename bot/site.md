@@ -47,7 +47,7 @@ Cost per question, first → tuned run: $1.68 → $1.25
 Oct 2026 Python · Claude API · Docker
 Code fixer
 Point it at a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits your repo: you get a patch to review and a trace of every step.
-Code ↗
+Read the case study → Code ↗
 Held-out bugs fixed, run once (Oct 2), re-graded Oct 5: 9 / 10
 Cost per fix, held-out run: $0.078
 Time per fix, held-out run: 43 s
@@ -106,7 +106,7 @@ Cost per question, first → tuned run: $1.68 → $1.25
 Oct 2026 Python · Claude API · Docker
 Code fixer
 Point it at a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits your repo: you get a patch to review and a trace of every step.
-Code ↗
+Read the case study → Code ↗
 Held-out bugs fixed, run once (Oct 2), re-graded Oct 5: 9 / 10
 Cost per fix, held-out run: $0.078
 Time per fix, held-out run: 43 s
@@ -230,7 +230,7 @@ Known issues
 - One scripted user. The scorecard only knows failures a run has already shown.
 How I built it
 I built it with Claude Code as my pair programmer between August and September 2026. I designed the product, the tools and the checks, tested it on my own training logs, read every simulated transcript, chose each fix, and re-ran the simulation until the results held up across repeat runs.
-Next case study Agent fleet → One orchestrator running my agents as tools, with a person approving anything that costs money.
+Next case study Code fixer → A patch for failing tests, checked in a fresh container before you see it.
 
 ### P4 | https://juddgurtman.com/work/research-agent/ | Research agent case study
 
@@ -528,3 +528,96 @@ The next fix is a better floor, because the classifier has matched the key on ev
 How I built it
 Built with help from LLMs, mostly Claude. Claude Code did most of the typing on my laptop, and Claude in the desktop app drove the browser on Foundry. I decided what to build, how to test it, and what counts.
 Next case study Research agent → A brief where every sentence cites its source.
+
+### P11 | https://juddgurtman.com/work/code-fixer/ | Code fixer case study
+
+← All work
+Code fixer
+Point it at a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits your repo: you get a patch to review and a trace of every step.
+Code ↗ Design notes ↗ Write-up ↗ The held-out runs ↗
+Shipped: October 2026
+Stack: Python, Claude API (Opus 5.5), Docker (OrbStack)
+Per fix: $0.078 and 43 seconds on the held-out set (runs of Oct 2)
+Tested by: 29 eval cases, 10 of them held out and run once
+Built with: Claude Code as my pair programmer
+The results
+I ran the held-out set once, on October 2, 2026, after all the tuning was done, and re-graded the saved patches on October 5. Those runs are public in sample-runs/, so you can check the score yourself.
+What · Result · Measured on
+Held-out bugs fixed · 9 of 10 · Runs eval-20261002-131217 (9 cases) and eval-20261002-155904 (tomlkit-550), re-graded with hidden tests (regrade-20261005-104714)
+Cost per fix · $0.078 · The same 10 fixes, $0.78 in total
+Time per fix · 43 s · The same 10 fixes, on average
+Held-out real-bug patches that behave like upstream's fix · 5 of 6 · Seeded random inputs, run handcheck-heldout-20261005
+Dev cases fixed · 18 of 19 · The default setup, eval-20261002-125922, at $0.054 a case
+Spent on the whole build · $6.24 · The recorded cost of every eval run. A stalled call lost at most $0.50 more
+When it ran, it scored 10 of 10 by the tests the cases had. But 6 of the 10 were real bugs with no hidden tests, graded only by tests the agent could read. So afterward I wrote hidden tests for every real bug and re-graded the saved patches, which costs nothing. The agent didn't run again. Its code and its patches are unchanged, and only the grader changed. One patch fails the new tests, so I report 9 of 10.
+How it works
+Code runs the steps around the model. The model works only in the middle, on a copy, with five tools, and it decides what to read and what to change. Whether the fix worked is decided by a fresh sandbox run that the model has no say in.
+- 01 Copy Code
+The repo is copied twice, a pristine copy and a workspace. Virtualenvs, caches, symlinks and anything that looks like a secret (.env, keys) are never copied, so they never reach the model.
+- 02 Confirm the failure A sandbox run, no tokens
+The tests run once first. If they already pass, or no tests are collected, it stops before any API call.
+- 03 Fix loop Opus 5.5 with five tools
+list_files, read_file, search, edit_file and run_tests. Test files and pytest's config are read-only, and no tool can create or delete a file.
+- 04 Check Code, in a fresh container
+The test files are restored from the pristine copy and the tests run again. Every test that ran before has to pass after.
+- 05 Output Code
+A patch that git apply takes, the before and after test results, the cost, and a JSON trace of every call, tool result and guard event.
+- 06 Grade The eval only
+The broken repo, plus only the files the agent changed, plus hidden tests it never saw.
+Every test run is a fresh container: no network, 512 MB of memory, one CPU, 256 processes, no Linux capabilities, a read-only root and workspace, and 60 seconds a run. A fix gets $0.50 by default. Before every API call, its output limit is cut to what the budget has left, so the ceiling holds. Tool calls (40), test runs (8), turns (30) and time (15 minutes) are capped too.
+The one it missed
+lark-1641 is a real bug, fixed on GitHub in August 2026: a copy of a parser kept sharing state with the original. On turn 3 the agent read the file with the cause, where ParserState.copy() hands the copy the original's lexer, and it even named that line in its summary. Then it fixed the method the failing test calls, ran the tests once, and stopped.
+Saved trace, lark-1641
+turn 1 read_file lark/parsers/lalr_interactive_parser.py turn 2 search class LexerThread|class LexerState|__copy__|def copy|… turn 3 read_file lark/lexer.py, lines 455-535 read_file lark/parsers/lalr_parser_state.py, lines 30-80 turn 4 read_file lark/parsers/lalr_parser.py, lines 60-125 turn 5 edit_file lark/parsers/lalr_interactive_parser.py run_tests All tests passed. 1148 passed (exit 0). turn 6 done Its summary
+I fixed the bug and the full test suite now passes. InteractiveParser.copy() copied the lexer thread, but the copied parser state still pointed at the original one (ParserState.copy reuses self.lexer). Because resume_parse() lexes from the parser state's lexer, the copy re-lexed the original, untouched text and appended those tokens again. I changed copy() in lark/parsers/lalr_interactive_parser.py so the new parser state uses the copied lexer thread too.
+Its patch
+--- a/lark/parsers/lalr_interactive_parser.py +++ b/lark/parsers/lalr_interactive_parser.py @@ -67,10 +67,14 @@ return self.copy() def copy(self, deepcopy_values=True): + parser_state = self.parser_state.copy(deepcopy_values=deepcopy_values) + lexer_thread = copy(self.lexer_thread) + # The copied parser state must lex from the copied lexer thread + parser_state.lexer = lexer_thread return type(self)( self.parser, - self.parser_state.copy(deepcopy_values=deepcopy_values), - copy(self.lexer_thread), + parser_state, + lexer_thread, ) def __eq__(self, other): From the held-out run of Oct 2: 6 turns, 7 tool calls, 1 test run, $0.13 and 41 seconds. The summary and the patch are quoted as the agent wrote them; tool results are shortened or left out. Read the full trace ↗
+The visible tests went from 3 failed to all 1,148 passing. Upstream fixed ParserState.copy() itself. The hidden test I wrote later copies a parser state on its own, and that path still shares the lexer, so the patch fails those 4 hidden tests and passes the other 62. On random inputs it differs from upstream in 80 of 240 trials, all of them copies of the parser state alone.
+How it's tested
+The eval has 29 cases. Each one is verified in the sandbox for free before it counts: without the bug every test passes, visible and hidden, and with it at least one visible test fails. That check caught two broken tests in my own hand-written cases.
+· Planted · Real · Hand-written · Total
+Dev (tuned on) · 11 · 6 · 2 · 19
+Held out, run once · 4 · 6 · 0 · 10
+- Real bugs are fixes merged on GitHub from July to September 2026, after the model's training data, with the fix undone. The fix's own tests are the bug report.
+- Planted bugs are one-token slips (a boundary, a flipped comparison, a dropped not, a missing statement) generated in well-tested MIT code. I left out the easy ones, where the traceback points at the bug's own line.
+- A case counts as solved only when the visible tests and the hidden ones pass, on the broken repo with only the agent's changed files on top.
+Checking the held-out patches by hand
+A patch can pass every test and still behave differently from the real fix. So I ran the six real-bug patches from the held-out run next to upstream's merged fixes, on the same seeded random inputs (run handcheck-heldout-20261005). The bug runs too, as a control, since a probe that can't tell the bug from upstream proves nothing.
+Case · Trials · Bug differs from upstream · Patch differs from upstream
+boltons-424 · 400 · 177 · 0
+lark-1641 · 240 · 212 · 80
+more-itertools-1248 · 600 · 513 · 0
+more-itertools-1261 · 800 · 54 · 0
+networkx-8734 · 1,841 · 68 · 0
+tomlkit-550 · 500 · 270 · 0
+networkx-8734 is the closer call. Upstream changed two functions and the patch changed only one, yet it matched upstream on all 1,841 graphs. That's evidence on these graphs, not proof. The probes and the runner are in the repo, so anyone can rerun the check for free.
+What each piece bought
+To see what a piece does, I took it away. Each row is the same 19 dev cases with a $0.50 ceiling per case, run once on October 2, re-graded on October 5 and hand-checked on three real cases.
+Setup and run · Fixed · Per case
+Opus 5.5 with the test loop (the default)eval-20261002-125922 · 18 of 19 · $0.054
+Opus 5.5 without the run_tests tooleval-20261002-124619 · 17 of 19 · $0.055
+Sonnet 5.5 with the test loopeval-20261002-124640 · 17 of 19 · $0.030
+- The test loop bought one case, more-itertools-1285. Opus's first fix there broke a different test in 3 of 4 attempts, and only running the tests shows you that. On the other 18 cases, one test run confirmed a fix that was already right.
+- Sonnet scored 18 of 19 when it ran, the same as Opus, for about half the price. Then I checked its tinydb patch against upstream's fix on random inputs. It passed every test and still made plain inserts fail in 8 of 300 trials. That case had no hidden tests yet, so the eval couldn't see it. I kept Opus 5.5 as the default, but one case is only a lead.
+- The guards almost never fired. In 100 attempts on the dev cases and 10 on the held-out ones, no edit was refused, no fix hit its budget and the sandbox never errored. The final check caught one bad patch, in the run without the test tool. These bugs are easy for the model, so the guards are tested offline, with a scripted model and a fake sandbox.
+- Most of the cost is cache writes. In the default run they were $0.64 of $1.03, because every turn adds a tool result that gets written to the cache once.
+What broke
+On one bug, the tests passed and the fix was still wrong, every time.
+The pyflakes-872 bug sits in two places that don't look alike. The agent fixed the one the failing test pointed at, and in 9 of 10 runs it reported that the tests passed. They did. A hidden test it never saw caught the second place: 10 runs, 10 misses. So I added a line to the prompt telling it to search for the same mistake elsewhere. It did search, but for code shaped like its own fix, so it never found the second place. The dev score was 18 of 19 with the line and without it, so I took it out. lark-1641 is the same pattern: it fixed where the test pointed.
+The test output it read was mostly noise.
+In the first runs, pytest's PASSED lines were up to 95% of the test output the model read. On one case with 26 failures, they pushed the tracebacks out of the trimmed output: 30,122 characters were cut, and 2 traceback lines were left. Now the model reads one line with the count, and grading still parses the full output.
+The last held-out case hung for 32 minutes.
+On tomlkit-550 the log went silent after turn 6, most likely on a stalled API call. The fixer had a 15-minute limit, but it only checked it between calls, so nothing stopped the wait until my session's 40-minute limit killed the whole run. I reran that case alone with the same code, and it passed. Now each call's timeout is the time the fix has left.
+My account ran out of credit, and the eval kept going.
+Every case failed with the same error, one after another. Nothing was charged, but it should have stopped at the first one. Now the first error of that kind (HTTP 400, 401, 403 or 404) stops the run, and the cases left are listed as not run.
+Known limits
+- Ten cases is a small sample. The exact 95% interval for 9 of 10 runs from 55% to 99.7%, and nothing else ran on the same ten to compare against.
+- The hidden tests for 10 of the 12 real cases came after the runs they grade. I wrote them from each upstream fix before reading any patch, but I still chose what they check.
+- One run per setup, so a difference of one case is within what a rerun can change.
+- Python repos with pytest tests only, and only what the sandbox image holds (Python 3.12 and pytest). At most 3,000 files and 30 MB. A fix can't add a file or change a test, even when the test is what's wrong.
+- How often a prompt injection in a repo would get through isn't measured, because no eval case plants one. The agent has no way to send anything out (its tools only touch the copy, and the tests run with no network), but read a patch before you apply it.
+What I'd do next
+Run Sonnet 5.5 on the held-out set, so the model question gets an answer on cases nobody tuned on. Then harder bugs: fixes across files, bigger repos, bugs in two places. More prompt tuning on the dev set would be guessing, since it can't tell the setups apart. My orchestrator can already call the fixer as a tool, through the agent fleet, capped at $0.50 a fix.
+How I built it
+I built it with Claude Code as my pair programmer. It did most of the typing. I decided what to build, how to test it, and what counts as a fix.
+Next case study Agent fleet → One orchestrator running my agents as tools, with a person approving anything that costs money.
