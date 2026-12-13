@@ -5,6 +5,8 @@ import "@fontsource/ibm-plex-sans/500.css";
 import "@fontsource/ibm-plex-sans/600.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
@@ -18,6 +20,32 @@ interface Props {
 const { title, description, footer = true, noindex = false } = Astro.props;
 const fullTitle = title === "Judd Gurtman" ? title : `${title} · Judd Gurtman`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+
+// Link preview: public/og/<slug>.png from scripts/og.mjs ("/" -> home, "/work/coach/" -> work-coach),
+// or the headshot when a page has no card yet.
+const slug = Astro.url.pathname.replace(/^\/|\/$/g, "").replace(/\//g, "-") || "home";
+const hasCard = !noindex && existsSync(join(process.cwd(), "public/og", `${slug}.png`));
+const subtitle = description.split(/(?<=[.!?])\s+(?=[A-Z])/)[0];   // the card's second line
+const og = hasCard
+  ? { src: `/og/${slug}.png`, width: 1200, height: 630,
+      alt: subtitle.startsWith(title) ? subtitle : `${title}: ${subtitle}` }
+  : { src: "/images/judd.jpg", width: 640, height: 640, alt: "Photo of Judd Gurtman" };
+
+// Structured data for search engines. The links match Footer and ContactButtons; the description
+// is the home page's meta description.
+const person = {
+  "@type": "Person",
+  "@id": "https://juddgurtman.com/#person",
+  name: "Judd Gurtman",
+  url: "https://juddgurtman.com/",
+  image: "https://juddgurtman.com/images/judd.jpg",
+  description: "Judd Gurtman builds AI systems that hold up on messy, real-world data, and measures every claim. Information Analysis, University of Michigan '27.",
+  alumniOf: { "@type": "CollegeOrUniversity", name: "University of Michigan", url: "https://umich.edu/" },
+  sameAs: ["https://www.linkedin.com/in/judd-gurtman-208769235/", "https://github.com/juddg-commits"],
+};
+const jsonLd = Astro.url.pathname === "/about/"
+  ? { "@context": "https://schema.org", "@type": "ProfilePage", url: canonical.href, name: fullTitle, mainEntity: person }
+  : { "@context": "https://schema.org", ...person };
 ---
 <!doctype html>
 <html lang="en">
@@ -30,10 +58,16 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="sitemap" href="/sitemap-index.xml">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Judd Gurtman">
   <meta property="og:title" content={fullTitle}>
   <meta property="og:description" content={description}>
   {!noindex && <meta property="og:url" content={canonical}>}
-  <meta property="og:image" content={new URL("/images/judd.jpg", Astro.site)}>
+  <meta property="og:image" content={new URL(og.src, Astro.site)}>
+  <meta property="og:image:width" content={String(og.width)}>
+  <meta property="og:image:height" content={String(og.height)}>
+  <meta property="og:image:alt" content={og.alt}>
+  <meta name="twitter:card" content={hasCard ? "summary_large_image" : "summary"}>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />
   <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e1113" media="(prefers-color-scheme: dark)">
 </head>
