@@ -66,6 +66,7 @@ const handcheck = [
         { label: "Stack", value: "Python, Claude API (Opus 5.5), Docker (OrbStack)" },
         { label: "Per fix", value: "$0.078 and 43 seconds on the held-out set (runs of Oct 2)" },
         { label: "Tested by", value: "29 eval cases, 10 of them held out and run once" },
+        { label: "Built with", value: "Claude Code as my pair programmer" },
       ]}
       links={[
         { label: "Code", href: "https://github.com/juddg-commits/year-of-ai/tree/main/apps/code-fixer" },
@@ -75,7 +76,7 @@ const handcheck = [
       ]}
     />
 
-    <StudyBody toc={[{ id: "the-results", label: "The results" }, { id: "how-it-works", label: "How it works" }, { id: "the-one-it-missed", label: "The one it missed" }, { id: "how-its-tested", label: "How it's tested" }, { id: "what-each-piece-bought", label: "What each piece bought" }, { id: "what-broke", label: "What broke" }, { id: "known-limits", label: "Known limits" }, { id: "what-id-do-next", label: "What I'd do next" }]}>
+    <StudyBody toc={[{ id: "the-results", label: "The results" }, { id: "how-it-works", label: "How it works" }, { id: "the-one-it-missed", label: "The one it missed" }, { id: "how-its-tested", label: "How it's tested" }, { id: "what-each-piece-bought", label: "What each piece bought" }, { id: "what-broke", label: "What broke" }, { id: "known-limits", label: "Known limits" }, { id: "what-id-do-next", label: "What I'd do next" }, { id: "how-i-built-it", label: "How I built it" }]}>
 
     <div class="study">
       <h2 id="the-results">The results</h2>
@@ -185,6 +186,9 @@ const handcheck = [
 
       <h2 id="what-id-do-next">What I'd do next</h2>
       <p>Run Sonnet 5.5 on the held-out set, so the model question gets an answer on cases nobody tuned on. Then harder bugs: fixes across files, bigger repos, bugs in two places. More prompt tuning on the dev set would be guessing, since it can't tell the setups apart. My orchestrator can already call the fixer as a tool, through the <a href="/work/agent-fleet/">agent fleet</a>, capped at $0.50 a fix.</p>
+
+      <h2 id="how-i-built-it">How I built it</h2>
+      <p>I built it with Claude Code as my pair programmer. It did most of the typing. I decided what to build, how to test it, and what counts as a fix.</p>
     </div>
 
     </StudyBody>
