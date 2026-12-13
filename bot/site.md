@@ -14,7 +14,7 @@ Or ask Judd Bot about my work →
 Studying: Information Analysis, Michigan '27
 Building: A fleet of AI agents run by one orchestrator
 Last role: Data Analytics Intern, TrueSource
-Looking for: Full-time data and AI roles from 2027, open to relocating
+Looking for: Forward deployed and AI deployment roles after May 2027, New York first
 Selected work
 All work →
 Oct 2026 Ontology · AIP Logic · AIP Evals · Workshop · TypeScript · Claude
@@ -69,7 +69,7 @@ More →
 Data Analytics Intern, TrueSource Summer 2026 Audited 29 KPIs across 4 dashboards and documented 7 inconsistencies. The analytics team added disclaimers to the live dashboards. Assistant varsity lacrosse coach, Aspen High School Spring 2026 Also a volunteer youth flag football coach since 2024.
 Writing
 All writing →
-A research agent that cites every sentence Sept 2026 What broke, starting with zero evidence on the first run, and why the fix I planned was aimed at the wrong cause. How the research agent works, and why Sept 2026 The six-step pipeline, four layers against made-up answers, and a cost ledger that found where the money went.
+A lead router on Palantir Foundry, and how I tested it Oct 2026 Six scored runs, four draft prompts, and a blind test where my SQL safety rule caught 6 of 12 real hazards, so I made it flag-only. A code fixer that has to prove its fix Oct 2026 What broke, including a held-out fix that passed every test it had and fixed the wrong place, and a final run that hung for over half an hour.
 
 ### P2 | https://juddgurtman.com/work/ | Work: all projects
 
@@ -372,7 +372,10 @@ Information Analysis. I like the part of analytics where the data is messier tha
 ### P7 | https://juddgurtman.com/writing/ | Writing
 
 Writing
-Every build ships with a write-up of what broke and design notes on why it works the way it does. They live next to the code on GitHub.
+Every build ships with a write-up of what broke and design notes on why it works the way it does. Most of them live next to the code on GitHub. The lead router's case study is here on the site.
+- Case studyOct 2026 A lead router on Palantir Foundry, and how I tested it → Six scored runs, four draft prompts, and a blind test where my SQL safety rule caught 6 of 12 real hazards, so I made it flag-only.
+- Write-upOct 2026 A code fixer that has to prove its fix ↗ What broke, including a held-out fix that passed every test it had and fixed the wrong place, and a final run that hung for over half an hour.
+- Design notesOct 2026 How the code fixer works, and why ↗ The pipeline, what each design choice bought on 19 practice cases, every miss traced to its cause, and the patches checked against upstream's fixes.
 - Write-upSept 2026 A research agent that cites every sentence ↗ What broke, starting with zero evidence on the first run, and why the fix I planned was aimed at the wrong cause.
 - Design notesSept 2026 How the research agent works, and why ↗ The six-step pipeline, four layers against made-up answers, and a cost ledger that found where the money went.
 - Design notesSept 2026 How the coach works, and how a fake user tests it ↗ The agent loop and its guards, what the model sees, the ten-day simulator, and all 16 runs with their scores.
@@ -384,7 +387,7 @@ About
 I'm a senior at the University of Michigan studying Information Analysis, graduating in May 2027. I like the part of analytics where the data is messier than the dashboard suggests, and I've spent this year learning to build AI that holds up there.
 My working rule: I check what a number is actually counting before I trust it. It came from an internship where my first, alarming estimate turned out to be counting routing that worked as designed. I ask "why" a lot, too: "What's the point of using fake data?" changed what I built next. Sports made me competitive.
 Why AI? In August 2026 I wrote down, "I want to build something real so I can learn and understand AI." That became my Year of AI: one project at a time, shipped in public. I learn fast and I'm ambitious: I'm not a computer science major, and since August 2026 I've built Coach, the research agent, the agent fleet, a code fixer and a lead router on Palantir Foundry, each with its own tests and measured results. Some projects start from plain curiosity. The fuel-price one began after I watched Landman, and I built Clout Royale because I've been a gamer my whole life.
-Outside of class I coach youth flag football, which I've done as a volunteer since January 2024, and in spring 2026 I was an assistant coach for the Aspen High School varsity lacrosse team. I'm an elite skier, raised on Aspen's mountains. I follow sports analytics a little too closely and love to cook. I lift, and I built Coach partly for my own training. I'm into house music, and this fall I'm taking an electronic music production class to learn to make it. And I can solve a Rubik's cube in about 30 seconds.
+Outside of class I coach youth flag football, which I've done as a volunteer since January 2024, and in spring 2026 I was an assistant coach for the Aspen High School varsity lacrosse team. I'm an elite skier, raised on Aspen's mountains. I follow sports analytics a little too closely and love to cook. I lift, and I built Coach partly for my own training. I'm into house music, and in fall 2026 I took an electronic music production class to learn to make it. And I can solve a Rubik's cube in about 30 seconds.
 [Image: Judd Gurtman]
 How I work
 - 01 Measure before fixing.
@@ -394,7 +397,7 @@ Every AI result on this site traces back to a run, a trace file or a controlled 
 - 03 A person approves anything risky.
 If one of my agents is about to spend money or talk to someone, it waits for a human.
 Get in touch
-I'm looking for full-time data and AI roles starting in 2027, after I graduate. I'm a U.S. citizen, so I don't need visa sponsorship, and I'm open to relocating anywhere in the U.S. and to in-office, hybrid or remote work.
+I'm looking for a full-time job that starts after I graduate in May 2027: a forward deployed engineer, AI deployment or deployment strategist role, or AI operations work where I get to build. New York is my first choice, and I'm open to relocating anywhere in the U.S. I'm a U.S. citizen, so I don't need visa sponsorship, and in-office work is fine with me, as are hybrid and remote.
 - Resume
 - LinkedIn
 - GitHub
@@ -414,7 +417,7 @@ Ann Arbor, MI judd@juddgurtman.com juddgurtman.com linkedin.com/in/judd-gurtman-
 Information Analysis senior (May 2027) who checks what a number is actually counting, then builds and tests the fix.
 Education
 University of Michigan, School of Information · B.S. Information, Information Analysis Expected May 2027
-Coursework: Data-Oriented Programming (Python, SQL), Statistics and Data Analysis, Information Ethics; this fall: Data Manipulation, Data Exploration, User Modeling, client capstone.
+Coursework: Data-Oriented Programming (Python, SQL), Statistics and Data Analysis, Information Ethics, Data Manipulation, Data Exploration, User Modeling, client capstone I; winter 2027: Applied Machine Learning, client capstone II.
 Online courses completed: Google Data Analytics (Coursera); Analyzing and Visualizing Data with Power BI (DavidsonX, edX).
 Experience
 TrueSource, an OnPoint Group company · Data Analytics Intern, remote Jun to Jul 2026

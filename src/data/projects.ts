@@ -128,7 +128,29 @@ export const dataProjects: Project[] = [
   },
 ];
 
+// Newest first. An href starting with "/" is a page on this site; the rest open GitHub.
 export const writing = [
+  {
+    title: "A lead router on Palantir Foundry, and how I tested it",
+    kind: "Case study",
+    when: "Oct 2026",
+    summary: "Six scored runs, four draft prompts, and a blind test where my SQL safety rule caught 6 of 12 real hazards, so I made it flag-only.",
+    href: "/work/lead-router/",
+  },
+  {
+    title: "A code fixer that has to prove its fix",
+    kind: "Write-up",
+    when: "Oct 2026",
+    summary: "What broke, including a held-out fix that passed every test it had and fixed the wrong place, and a final run that hung for over half an hour.",
+    href: "https://github.com/juddg-commits/year-of-ai/blob/main/apps/code-fixer/WRITEUP.md",
+  },
+  {
+    title: "How the code fixer works, and why",
+    kind: "Design notes",
+    when: "Oct 2026",
+    summary: "The pipeline, what each design choice bought on 19 practice cases, every miss traced to its cause, and the patches checked against upstream's fixes.",
+    href: "https://github.com/juddg-commits/year-of-ai/blob/main/apps/code-fixer/DESIGN.md",
+  },
   {
     title: "A research agent that cites every sentence",
     kind: "Write-up",
