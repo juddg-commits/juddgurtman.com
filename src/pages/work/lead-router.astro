@@ -18,7 +18,7 @@ const shots = [
     caption: "The Ontology. Seven object types: Lead, Customer, Job, Service, Opening, Draft and Decision. 56 leads, 30 customers and 95 past jobs." },
   { src: "/images/lead-router-runs.jpg", w: 1403, h: 722,
     alt: "The evaluation suite's list of runs from October 11 to October 26, each with 168 test cases and an average duration of 8 to 10 seconds",
-    caption: "Scored runs. Each run drafts every lead three times, 168 calls, so I can see what a prompt change did." },
+    caption: "Scored runs 2 to 6. Each one drafts every lead three times, 168 calls, so I can see what a prompt change did." },
 ];
 const steps = [
   { name: "A lead arrives", who: "Fictional data", text: "A message to the shop, at any hour. Some are emergencies and some are spam." },
@@ -37,7 +37,7 @@ const steps = [
       facts={[
         { label: "Built", value: "October 2026" },
         { label: "Stack", value: "Ontology, AIP Logic, AIP Evals, Workshop, TypeScript, Claude" },
-        { label: "Tested by", value: "56 test leads, drafted 3 times each (168 calls a run), 6 scored runs" },
+        { label: "Tested by", value: "56 test leads, drafted 3 times each (168 calls a run), 6 scored runs (run 1 had the first 48 leads, 144 calls)" },
         { label: "Data", value: "Fictional. Nothing is sent." },
         { label: "Built with", value: "Claude Code as my pair programmer" },
       ]}
@@ -64,7 +64,7 @@ const steps = [
 
     <div class="study">
       <h2 id="the-results">The results</h2>
-      <p>Every run drafts the 56 test leads 3 times, 168 calls. The runs are numbered 1 to 6, from October 9 to October 26, 2026.</p>
+      <p>Run 1 drafted the first 48 test leads 3 times, 144 calls. Runs 2 to 6 drafted all 56 leads 3 times, 168 calls. The runs are numbered 1 to 6, from October 9 to October 26, 2026.</p>
       <table class="data-table">
         <thead><tr><th>What</th><th>Before</th><th>After</th><th>Measured on</th></tr></thead>
         <tbody>

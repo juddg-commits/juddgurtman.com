@@ -16,7 +16,7 @@ const shots = [
 ];
 const parts = [
   { name: "Phone app", what: "One HTML file with three tabs. It installs to the home screen, and a service worker caches the app shell so it opens offline. Every decision is made on the server." },
-  { name: "API", what: "FastAPI, 19 routes: chat, history, the weekly program, today's workout, finishing a workout, progress, the game state, form videos and login." },
+  { name: "API", what: "FastAPI, 11 API routes behind a login: chat, history, the weekly program, today's workout, finishing a workout, progress, the game state and form videos." },
   { name: "Agent engine", what: "The system prompt in three blocks, cached frozen part first; 7 tools; a loop of at most 8 rounds per message. A failed turn is rolled back, and after 120 messages the conversation is saved to memory and starts fresh." },
   { name: "Programming", what: "The weekly program and each day's session come back as JSON that must match a schema. Loads come from the lift history, parsed from the logs in both the simulator's format and a real one." },
   { name: "Game layer", what: "XP, levels, quests, streaks, gear and trophies, derived from the log files on every request and never stored as a counter." },
@@ -40,8 +40,8 @@ const loop = [
       facts={[
         { label: "Built", value: "August to September 2026" },
         { label: "Stack", value: "Python, FastAPI, Claude API (Opus), YouTube Data API, HTML/CSS/JS" },
-        { label: "Size", value: "About 4,600 lines of code and tests, 19 API routes" },
-        { label: "Tested by", value: "37 offline tests and a 10-day simulated user, 16 runs" },
+        { label: "Size", value: "About 4,600 lines of code and tests, 11 API routes" },
+        { label: "Tested by", value: "40 offline tests and a 10-day simulated user, 16 runs" },
         { label: "Built with", value: "Claude Code as my pair programmer" },
       ]}
       links={[

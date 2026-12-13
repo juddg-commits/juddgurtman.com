@@ -19,7 +19,7 @@ const steps = [
       title="Agent fleet"
       pitch="My agents are separate apps, each with its own folder, tests and ship. A small MCP server exposes all of them as tools, so one orchestrator agent can run them. Anything that spends money has a cap and waits for a person to approve it."
       facts={[
-        { label: "Shipped", value: "September 2026" },
+        { label: "Built", value: "September to October 2026" },
         { label: "Stack", value: "Python, Model Context Protocol (MCP)" },
         { label: "Agents connected", value: "The research agent and the code fixer, so far" },
         { label: "Built with", value: "Claude Code as my pair programmer" },
@@ -44,7 +44,7 @@ const steps = [
         <tbody>
           <tr><td><code>research</code></td><td>Runs the <a href="/work/research-agent/">research agent</a>: a brief where every sentence cites its source. Cost and time measured on a two-part question with the shipped code (run of Sep 28).</td><td class="n">$0.37, 7.5 min</td></tr>
           <tr><td><code>recent_research</code></td><td>Lists past briefs, so a caller can reuse one instead of paying again.</td><td class="n">Free</td></tr>
-          <tr><td><code>fix_code</code></td><td>Runs the <a href="/work/code-fixer/">code fixer</a>: a Python repo with failing tests in, a patch checked in a fresh sandbox out. It never edits the repo. About $0.06 a fix on its dev eval, and the server caps a fix at $0.50.</td><td class="n">~$0.06</td></tr>
+          <tr><td><code>fix_code</code></td><td>Runs the <a href="/work/code-fixer/">code fixer</a>: a Python repo with failing tests in, a patch checked in a fresh sandbox out. It never edits the repo. $0.078 a fix on its held-out set, and the server caps a fix at $0.50.</td><td class="n">~$0.08</td></tr>
         </tbody>
       </table>
 

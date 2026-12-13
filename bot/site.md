@@ -33,7 +33,7 @@ A full-stack AI fitness app. You talk to it like a trainer and it acts: an agent
 [Image: Journey tab: level 4, XP and daily quests computed from the logs]
 Read the case study → Code ↗
 Tools the agent can call: 7
-Offline tests: 37
+Offline tests: 40
 Scorecard, run 1 → 3 of the last 5 runs: 7 → 13 of 13
 Cost of a 10-day test run, run 1 → run 16: $2.07 → $1.35
 Sept 2026 Python · Claude API · web search
@@ -60,7 +60,7 @@ Agents connected so far: 2
 Search cap per question: 4 × 3
 Sept 2026 JavaScript · Cloudflare Workers · Claude API
 Judd Bot
-The assistant on this site. Ask it about my work by voice or text: it answers only from a public list of facts, cites a source for every answer, takes you to any page you ask for, and says it doesn't know rather than guess. Code checks every answer before a visitor sees it.
+The assistant on this site. Ask it about my work by voice or text: it answers only from a public list of facts and the text of this site's pages, cites a source for every answer, takes you to any page you ask for, and says it doesn't know rather than guess. Code checks every answer before a visitor sees it.
 Try it → Code ↗
 Eval questions passed, run of Nov 24: 111 / 111
 Questions per visitor per minute: 6
@@ -92,7 +92,7 @@ A full-stack AI fitness app. You talk to it like a trainer and it acts: an agent
 [Image: Journey tab: level 4, XP and daily quests computed from the logs]
 Read the case study → Code ↗
 Tools the agent can call: 7
-Offline tests: 37
+Offline tests: 40
 Scorecard, run 1 → 3 of the last 5 runs: 7 → 13 of 13
 Cost of a 10-day test run, run 1 → run 16: $2.07 → $1.35
 Sept 2026 Python · Claude API · web search
@@ -119,7 +119,7 @@ Agents connected so far: 2
 Search cap per question: 4 × 3
 Sept 2026 JavaScript · Cloudflare Workers · Claude API
 Judd Bot
-The assistant on this site. Ask it about my work by voice or text: it answers only from a public list of facts, cites a source for every answer, takes you to any page you ask for, and says it doesn't know rather than guess. Code checks every answer before a visitor sees it.
+The assistant on this site. Ask it about my work by voice or text: it answers only from a public list of facts and the text of this site's pages, cites a source for every answer, takes you to any page you ask for, and says it doesn't know rather than guess. Code checks every answer before a visitor sees it.
 Try it → Code ↗
 Eval questions passed, run of Nov 24: 111 / 111
 Questions per visitor per minute: 6
@@ -149,8 +149,8 @@ A full-stack AI fitness app I designed and built. You talk to it like a trainer 
 Code ↗ Design notes and every run ↗
 Built: August to September 2026
 Stack: Python, FastAPI, Claude API (Opus), YouTube Data API, HTML/CSS/JS
-Size: About 4,600 lines of code and tests, 19 API routes
-Tested by: 37 offline tests and a 10-day simulated user, 16 runs
+Size: About 4,600 lines of code and tests, 11 API routes
+Tested by: 40 offline tests and a 10-day simulated user, 16 runs
 Built with: Claude Code as my pair programmer
 [Image: Coach tab: the test user reports a workout and the coach logs it with the log_workout tool]
 Coach: you report a workout in plain words; the agent calls log_workout, then answers from the numbers.
@@ -163,7 +163,7 @@ What's under it
 The model is one part of eight. Most of the work was everything around it: the parts that make the agent's actions real, keep its answers tied to the data, and stop it from costing money it shouldn't.
 Part · What it does
 Phone app · One HTML file with three tabs. It installs to the home screen, and a service worker caches the app shell so it opens offline. Every decision is made on the server.
-API · FastAPI, 19 routes: chat, history, the weekly program, today's workout, finishing a workout, progress, the game state, form videos and login.
+API · FastAPI, 11 API routes behind a login: chat, history, the weekly program, today's workout, finishing a workout, progress, the game state and form videos.
 Agent engine · The system prompt in three blocks, cached frozen part first; 7 tools; a loop of at most 8 rounds per message. A failed turn is rolled back, and after 120 messages the conversation is saved to memory and starts fresh.
 Programming · The weekly program and each day's session come back as JSON that must match a schema. Loads come from the lift history, parsed from the logs in both the simulator's format and a real one.
 Game layer · XP, levels, quests, streaks, gear and trophies, derived from the log files on every request and never stored as a counter.
@@ -240,7 +240,7 @@ Ask it a hard question and get back a short brief where every sentence cites a s
 Code ↗ Design notes ↗ Write-up ↗
 Shipped: September 2026
 Stack: Python, Claude API (Opus 5 and Sonnet 5), web search
-Per question: $0.37 and 7.5 minutes for a two-part question on the shipped code (run of Sep 28)
+Per question: $0.37 and 7.5 minutes for a two-part question on the shipped code (run of Sep 28), 6 of those minutes waiting on web search
 Built with: Claude Code as my pair programmer
 The results
 Measured on saved runs from September 28, 2026, and a replay saved on October 4. Before and after compare the same question or the same claims, so the only thing that changed is the fix.
@@ -266,7 +266,7 @@ The writer sees compact notes, never raw pages. Notes that run over budget are c
 - 06 Write and audit Opus 5, then code
 A structured brief with [S#] citations. Code strips citations to sources that don't exist and counts uncited sentences.
 What comes out
-The opening of a real brief, for the question "Are AI medical scribes actually reducing doctor burnout?" Every bracketed number points to a source the agent read and checked.
+The opening of a real brief, for the question "How are US hospitals using AI medical scribes, and is there evidence they reduce clinician burnout?" Every bracketed number points to a source the agent read and checked.
 Research brief, bottom line
 Ambient AI documentation is now deployed at enterprise scale across most large US health systems — Microsoft reports 400–600+ healthcare organizations on DAX/Dragon Copilot [S2][S3], and Abridge alone spans Kaiser Permanente's 40 hospitals and 24,000+ physicians, Johns Hopkins' 6,700 clinicians, and Mayo Clinic [S6][S8]. The burnout evidence is real but modest and uneven: the first RCT found improvements in burnout, work exhaustion and task load with any scribe but documentation-time savings only for one of two vendors [S15][S17], and a 5-system JAMA study found 13.4 fewer EHR minutes and 16.0 fewer documentation minutes per 8 patient-hours with no significant change in after-hours 'pajama time' [S24].
 Quoted as the agent wrote it. Read the full brief and its 53 sources ↗
@@ -299,7 +299,7 @@ Next case study Coach → An AI trainer tested by a fake user for ten days at a 
 Agent fleet
 My agents are separate apps, each with its own folder, tests and ship. A small MCP server exposes all of them as tools, so one orchestrator agent can run them. Anything that spends money has a cap and waits for a person to approve it.
 Code ↗
-Shipped: September 2026
+Built: September to October 2026
 Stack: Python, Model Context Protocol (MCP)
 Agents connected: The research agent and the code fixer, so far
 Built with: Claude Code as my pair programmer
@@ -319,7 +319,7 @@ The tools so far
 Tool · What it does · Cost
 research · Runs the research agent: a brief where every sentence cites its source. Cost and time measured on a two-part question with the shipped code (run of Sep 28). · $0.37, 7.5 min
 recent_research · Lists past briefs, so a caller can reuse one instead of paying again. · Free
-fix_code · Runs the code fixer: a Python repo with failing tests in, a patch checked in a fresh sandbox out. It never edits the repo. About $0.06 a fix on its dev eval, and the server caps a fix at $0.50. · ~$0.06
+fix_code · Runs the code fixer: a Python repo with failing tests in, a patch checked in a fresh sandbox out. It never edits the repo. $0.078 a fix on its held-out set, and the server caps a fix at $0.50. · ~$0.08
 Guarding the money
 - Caps a caller can't raise. A research call can ask for at most 4 sub-questions with 3 searches each. It can ask for less, never more.
 - A person in the loop. Paid tools aren't pre-approved, so the orchestrator has to ask before it spends.
@@ -439,11 +439,11 @@ Lead router on Palantir Foundry · Ontology, AIP Logic, AIP Evals, Workshop, Typ
 Research agent: cited research briefs · Python, Claude API, web search Sep 2026
 - Counted causes before fixing: in three runs, 76 to 88% of weak claims came from quotes cut off at 150 characters; recovering full sentences cut them from 66% to 54% in a saved replay.
 Coach: full-stack fitness app · Python, FastAPI, Claude API Aug to Sep 2026
-- Built a FastAPI backend (19 routes), an installable phone front end and a Claude agent that acts through 7 tools: it logs workouts, meals and weigh-ins and writes each day's session from logged lifts.
+- Built a FastAPI backend (11 API routes), an installable phone front end and a Claude agent that acts through 7 tools: it logs workouts, meals and weigh-ins and writes each day's session from logged lifts.
 Fuel price volatility · Python, pandas Apr 2026
 - Compared 26,000+ weekly EIA fuel prices across regions: the West Coast's gap to the U.S. average varies over 2x the Gulf Coast's.
 Movie ratings · Python, APIs, SQLite Dec 2025
-- Compared how two sources rate each film genre: TMDb rates action and horror 0.7 to 0.8 points above OMDb, and on drama they agree within 0.1.
+- Compared how two sources rate each film genre: TMDb rates action, thriller and horror 0.74 to 0.84 points above OMDb, and on drama they're 0.09 apart.
 Leadership
 Michigan Youth Sports Initiative: volunteer youth flag football coach, team of about 15, since 2024 · Aspen High School: assistant varsity lacrosse coach, roster of about 30, spring 2026
 Skills
@@ -458,7 +458,7 @@ Lead router on Palantir Foundry
 A small plumbing and heating shop gets leads at all hours, and some of them are emergencies. I built a lead router for a made-up shop: it labels each lead, drafts a reply from the shop's own records, and holds every draft in a queue for a person. The data is fictional, and nothing is sent.
 Built: October 2026
 Stack: Ontology, AIP Logic, AIP Evals, Workshop, TypeScript, Claude
-Tested by: 56 test leads, drafted 3 times each (168 calls a run), 6 scored runs
+Tested by: 56 test leads, drafted 3 times each (168 calls a run), 6 scored runs (run 1 had the first 48 leads, 144 calls)
 Data: Fictional. Nothing is sent.
 Built with: Claude Code as my pair programmer
 [Image: The review queue in Workshop: leads sorted with safety leads first, a no-heat message from a customer with a 6-month-old, and a draft reply that opens with safety steps above Approve, Edit and Reject buttons]
@@ -468,7 +468,7 @@ Spam. The draft is NO_REPLY. Approve and Edit are blocked for it, so it can only
 [Image: The Ontology's seven object types with their counts: Opening 38, Customer 30, Decision 1, Draft 4, Job 95, Service 27 and Lead 56]
 The Ontology. Seven object types: Lead, Customer, Job, Service, Opening, Draft and Decision. 56 leads, 30 customers and 95 past jobs.
 [Image: The evaluation suite's list of runs from October 11 to October 26, each with 168 test cases and an average duration of 8 to 10 seconds]
-Scored runs. Each run drafts every lead three times, 168 calls, so I can see what a prompt change did.
+Scored runs 2 to 6. Each one drafts every lead three times, 168 calls, so I can see what a prompt change did.
 What it is
 A slow reply loses the job, because people call the next company on the list. So I built a lead router for a made-up shop on Palantir's AIP Developer Tier. A classifier in AIP Logic labels each lead by category, urgency and safety hazard. Then a drafting step writes a reply from the shop's own records: customers, past jobs, prices and open appointment windows. Every draft lands in a Workshop queue, where a person approves, edits or rejects it.
 Code decides which leads are red, puts the safety instructions at the top of a reply, and checks every fact in a draft before a person sees it.
@@ -485,7 +485,7 @@ Puts the safety instructions at the top of a safety reply and checks every fact 
 - 06 Review A person, in a Workshop queue
 Approves, edits or rejects. A spam draft can only be rejected, and an edit to a safety reply has to keep the full safety opening.
 The results
-Every run drafts the 56 test leads 3 times, 168 calls. The runs are numbered 1 to 6, from October 9 to October 26, 2026.
+Run 1 drafted the first 48 test leads 3 times, 144 calls. Runs 2 to 6 drafted all 56 leads 3 times, 168 calls. The runs are numbered 1 to 6, from October 9 to October 26, 2026.
 What · Before · After · Measured on
 Calls with every field right · 79 of 168 · 99 of 168 · Run 3 (Oct 12, prompt v2) vs. run 5 (Oct 26, prompt v4), on the final key and one judge wording
 Calls with a false safety opening · 15 · 0 · Every run from 1 to 5 vs. run 6 (Oct 26), the first after the safety rule became flag-only

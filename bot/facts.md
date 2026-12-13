@@ -1,6 +1,6 @@
 # Judd Bot facts
 
-Judd Bot answers questions about Judd Gurtman on juddgurtman.com from this file only. Each fact has an ID and a public source.
+Judd Bot answers questions about Judd Gurtman on juddgurtman.com only from this file and the text of the site's pages (site.md). Each fact has an ID and a public source.
 
 ## Rules the bot follows
 
@@ -60,7 +60,7 @@ Judd Bot answers questions about Judd Gurtman on juddgurtman.com from this file 
 
 | ID | Fact | Source |
 |---|---|---|
-| Y1 | In 2026 Judd started the Year of AI: building AI projects in public, each with a write-up of what broke. Shipped so far: Coach and the research agent (both September 2026), the server that runs his agents as a fleet, and the code fixer (October 2026). Plans change as he learns; the shipping log records what actually shipped. | https://github.com/juddg-commits/year-of-ai/blob/main/curriculum/log.md |
+| Y1 | In 2026 Judd started the Year of AI: building AI projects in public, each with a write-up of what broke. Shipped so far: Coach and the research agent (both September 2026) and the code fixer (October 2026). He also built the server that runs his agents as a fleet, which runs on his own machine and isn't published yet. Plans change as he learns; the shipping log records what actually shipped. | https://github.com/juddg-commits/year-of-ai/blob/main/curriculum/log.md |
 | Y2 | He builds his AI projects with Claude Code as his pair programmer. It writes most of the code; Judd picks what to build, tests it on real questions, and decides which problems are worth fixing. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/research-agent/WRITEUP.md |
 | Y3 | Measure before fixing: his research agent's obvious fix was aimed at the wrong cause, and counting first showed the real one. | https://juddgurtman.com/about/ |
 | Y4 | Only claim what he measured: every AI result on his site traces back to a run, a trace file or a controlled replay. | https://juddgurtman.com/about/ |
@@ -99,7 +99,7 @@ Judd Bot answers questions about Judd Gurtman on juddgurtman.com from this file 
 | ID | Fact | Source |
 |---|---|---|
 | B1 | In October 2026 Judd built a lead router for a made-up plumbing and heating shop on Palantir Foundry, with the Ontology, AIP Logic, AIP Evals, Workshop and TypeScript functions. A classifier labels each lead by category, urgency and safety hazard, a drafting step writes a reply from the shop's own records, and a person approves, edits or rejects every draft. The data is fictional, and nothing is sent. | https://juddgurtman.com/work/lead-router/ |
-| B2 | Each scored run of the lead router drafts 56 test leads 3 times, 168 calls. Calls with every field right went from 79 of 168 in run 3 (prompt v2, October 12, 2026) to 99 of 168 in run 5 (prompt v4, October 26). | https://juddgurtman.com/work/lead-router/ |
+| B2 | Each scored run of the lead router drafts its test leads 3 times: run 1 drafted the first 48 leads (144 calls), and runs 2 to 6 all 56 (168 calls). Calls with every field right went from 79 of 168 in run 3 (prompt v2, October 12, 2026) to 99 of 168 in run 5 (prompt v4, October 26). | https://juddgurtman.com/work/lead-router/ |
 | B3 | He tested the lead router's SQL safety rule on 24 blind leads written by a separate session. The rule caught 6 of the 12 real hazards, and the classifier got all 72 calls right. So the rule only flags a lead for a person now. | https://juddgurtman.com/work/lead-router/ |
 | B4 | For most of the lead router project his notes blamed the classifier for 5 false safety flags, which put a safety opening on 15 calls in every run from 1 to 5. They came from his own SQL rule. Run 6 (October 26, 2026), the first after the rule became flag-only, had no false openings, and all 48 calls on safety leads got their opening. | https://juddgurtman.com/work/lead-router/ |
 | B5 | The lead router's known limits: nothing is sent, there is one approval so far, and the held-out sets are small (8 leads, then 8 safety leads). The LLM judge misread 5 calls in run 6, so a difference of a few calls between runs doesn't mean much. | https://juddgurtman.com/work/lead-router/ |
@@ -124,14 +124,14 @@ Judd Bot answers questions about Judd Gurtman on juddgurtman.com from this file 
 | C2 | Its game layer (XP, levels, quests) rewards only what's in your logs, so a tap can never mint progress. | https://github.com/juddg-commits/year-of-ai/tree/main/apps/health-coach |
 | C3 | Judd tests it with a simulated user: ten days, 27 messages, then 13 automatic checks on what the coach said and saved. The first run scored 7 of 13 and cost $2.07. Of the last 5 runs, 3 scored 13 of 13 (the other two scored 12 and 9), and a full run cost $1.23 to $1.35. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/health-coach/DESIGN.md |
 | C4 | The simulation caught the coach telling the user "Logged" when nothing was saved. The app now checks that in code and asks the model once to make the call. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/health-coach/DESIGN.md |
-| C5 | Coach is a full-stack app, not just a chatbot: a FastAPI backend with 19 routes, a phone web app you can install to the home screen, an agent with 7 tools, a weekly program and daily workouts returned as structured JSON, form videos from the YouTube API, and a game layer. It's about 4,600 lines of code and tests, with 37 offline tests. He built it from August to September 2026. | https://juddgurtman.com/work/coach/ |
+| C5 | Coach is a full-stack app, not just a chatbot: a FastAPI backend with 11 API routes, a phone web app you can install to the home screen, an agent with 7 tools, a weekly program and daily workouts returned as structured JSON, form videos from the YouTube API, and a game layer. It's about 4,600 lines of code and tests, with 40 offline tests. He built it from August to September 2026. | https://juddgurtman.com/work/coach/ |
 
 **Data projects**
 
 | ID | Fact | Source |
 |---|---|---|
 | D1 | Fuel price volatility: 30+ years of weekly U.S. gasoline and diesel prices (26,000+ observations from the EIA). He used a rolling 12-week window because shorter windows tracked seasons and longer ones flattened the 2022 shock. | https://github.com/juddg-commits/fuel-price-volatility |
-| D2 | Movie ratings: a pipeline that pulls film data from two APIs into SQLite. The two rating sources disagree by genre: TMDb rates action, thriller and horror films 0.7 to 0.8 points higher than OMDb, while on drama and romance they agree within 0.1. | https://github.com/juddg-commits/movie-ratings-analysis |
+| D2 | Movie ratings: a pipeline that pulls film data from two APIs into SQLite. The two rating sources disagree by genre: TMDb rates action, thriller and horror films 0.74 to 0.84 points higher than OMDb, while on drama and romance they're at most 0.09 apart. | https://github.com/juddg-commits/movie-ratings-analysis |
 
 **For fun**
 
@@ -139,7 +139,7 @@ Judd Bot answers questions about Judd Gurtman on juddgurtman.com from this file 
 |---|---|---|
 | G1 | Clout Royale: a satirical top-down arena game about the creator economy, built in TypeScript and Phaser 3. You play a gym influencer defending your mansion from waves of parody creators. Playable in the browser on desktop. | https://juddg-commits.github.io/clout-royale/ |
 | G2 | He built juddgurtman.com with Astro and Tailwind CSS, hosted on GitHub Pages. | https://github.com/juddg-commits/juddgurtman.com |
-| G3 | Judd Bot, the assistant on this site, answers from a public list of facts about Judd, cites its sources, can take visitors to any page on the site, and takes voice questions in Chrome, Edge and Safari. | https://juddgurtman.com/ask/ |
+| G3 | Judd Bot, the assistant on this site, answers from a public list of facts about Judd and the text of the site's pages, cites its sources, can take visitors to any page on the site, and takes voice questions in Chrome, Edge and Safari. | https://juddgurtman.com/ask/ |
 | G4 | He built Judd Bot with JavaScript, Cloudflare Workers and the Claude API, with Claude Code as his pair programmer. | https://github.com/juddg-commits/juddgurtman.com/blob/main/bot/README.md |
 
 ## Internship

@@ -41,7 +41,7 @@ export const aiProjects: Project[] = [
       "A full-stack AI fitness app. You talk to it like a trainer and it acts: an agent logs workouts, meals and weigh-ins through 7 tools and writes each day's session from the weights you actually lifted. Under it: a FastAPI backend, a phone app you can install, and a simulator that runs a fake user through ten days to test every change.",
     results: [
       { label: "Tools the agent can call", value: "7" },
-      { label: "Offline tests", value: "37" },
+      { label: "Offline tests", value: "40" },
       { label: "Scorecard, run 1 → 3 of the last 5 runs", value: "7 → 13 of 13" },
       { label: "Cost of a 10-day test run, run 1 → run 16", value: "$2.07 → $1.35" },
     ],
@@ -100,7 +100,7 @@ export const aiProjects: Project[] = [
     when: "Sept 2026",
     stack: "JavaScript · Cloudflare Workers · Claude API",
     summary:
-      "The assistant on this site. Ask it about my work by voice or text: it answers only from a public list of facts, cites a source for every answer, takes you to any page you ask for, and says it doesn't know rather than guess. Code checks every answer before a visitor sees it.",
+      "The assistant on this site. Ask it about my work by voice or text: it answers only from a public list of facts and the text of this site's pages, cites a source for every answer, takes you to any page you ask for, and says it doesn't know rather than guess. Code checks every answer before a visitor sees it.",
     results: [
       { label: "Eval questions passed, run of Nov 24", value: "111 / 111" },
       { label: "Questions per visitor per minute", value: "6" },

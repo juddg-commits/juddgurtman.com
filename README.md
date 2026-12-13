@@ -47,4 +47,4 @@ Judd Bot deploys separately: `cd bot && npx wrangler@4 deploy`. Its facts file i
 
 - Every AI result on the site comes from a measured run, and each case study says which run or replay.
 - The internship is shown without company data: no internal rates or volumes, no client, coworker, system or vendor names beyond what's on the Experience page.
-- Judd Bot answers only from `bot/facts.md`, and every fact links a public page that backs it.
+- Judd Bot answers only from `bot/facts.md` and the text of the site's pages (`bot/site.md`), and every fact links a public page that backs it.
