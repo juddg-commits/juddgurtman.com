@@ -407,18 +407,18 @@ Lead router on Palantir Foundry · Ontology, AIP Logic, AIP Evals, Workshop, Typ
 - Built a lead router for a sample plumbing business: it classifies each lead, drafts a reply from customer, price and schedule records, and queues it for a person to approve, edit or reject. The classifier names the hazard, and code writes the safety steps.
 - Tested my SQL safety rule on blind leads written by a separate session: it caught 6 of 12 real hazards while the classifier got all 72 calls right, so I made the rule flag-only. No safety lead has missed its safety opening on any run.
 - Scored prompts v2 to v4 on the final key and one judge wording: calls with every field right rose from 79 to 99 of 168.
+Code fixer · Python, Claude API, Docker Oct 2026
+- Built an agent that fixes the bug behind a small Python repo's failing tests in a locked-down Docker sandbox: 9 of 10 held-out bugs fixed, at $0.078 and 43 seconds a fix. It scored 10 of 10 by the visible tests; I re-graded with hidden tests and report 9.
 Research agent: cited research briefs · Python, Claude API, web search Sep 2026
 - Counted causes before fixing: in three runs, 76 to 88% of weak claims came from quotes cut off at 150 characters; recovering full sentences cut them from 66% to 54% in a saved replay.
 Coach: full-stack fitness app · Python, FastAPI, Claude API Aug to Sep 2026
 - Built a FastAPI backend (11 API routes), an installable phone front end and a Claude agent that acts through 7 tools: it logs workouts, meals and weigh-ins and writes each day's session from logged lifts.
 Fuel price volatility · Python, pandas Apr 2026
 - Compared 26,000+ weekly EIA fuel prices across regions: the West Coast's gap to the U.S. average varies over 2x the Gulf Coast's.
-Movie ratings · Python, APIs, SQLite Dec 2025
-- Compared how two sources rate each film genre: TMDb rates action, thriller and horror 0.74 to 0.84 points above OMDb, and on drama they're 0.09 apart.
 Leadership
 Michigan Youth Sports Initiative: volunteer youth flag football coach, team of about 15, since 2024 · Aspen High School: assistant varsity lacrosse coach, roster of about 30, spring 2026
 Skills
-Code and data: Python (pandas, NumPy, matplotlib), SQL, JavaScript, TypeScript, FastAPI, REST APIs, Git, GitHub Actions, Cloudflare Workers, Power BI (model validation), Salesforce, Excel
+Code and data: Python (pandas, NumPy, matplotlib), SQL, JavaScript, TypeScript, FastAPI, REST APIs, Git, GitHub Actions, Docker, Cloudflare Workers, Power BI (model validation), Salesforce, Excel
 AI: Claude API (tool use, structured outputs, prompt caching), MCP, multi-agent orchestration, LLM evaluation, Claude Code
 Interests: Skiing, sports analytics, lacrosse, house music
 

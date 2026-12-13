@@ -24,6 +24,12 @@ const projects = [
     ],
   },
   {
+    name: "Code fixer", href: "https://juddgurtman.com/work/code-fixer/", stack: "Python, Claude API, Docker", when: "Oct 2026",
+    points: [
+      "Built an agent that fixes the bug behind a small Python repo's failing tests in a locked-down Docker sandbox: 9 of 10 held-out bugs fixed, at $0.078 and 43 seconds a fix. It scored 10 of 10 by the visible tests; I re-graded with hidden tests and report 9.",
+    ],
+  },
+  {
     name: "Research agent: cited research briefs", href: "https://juddgurtman.com/work/research-agent/", stack: "Python, Claude API, web search", when: "Sep 2026",
     points: [
       "Counted causes before fixing: in three runs, 76 to 88% of weak claims came from quotes cut off at 150 characters; recovering full sentences cut them from 66% to 54% in a saved replay.",
@@ -41,12 +47,6 @@ const projects = [
       "Compared 26,000+ weekly EIA fuel prices across regions: the West Coast's gap to the U.S. average varies over 2x the Gulf Coast's.",
     ],
   },
-  {
-    name: "Movie ratings", href: "https://github.com/juddg-commits/movie-ratings-analysis", stack: "Python, APIs, SQLite", when: "Dec 2025",
-    points: [
-      "Compared how two sources rate each film genre: TMDb rates action, thriller and horror 0.74 to 0.84 points above OMDb, and on drama they're 0.09 apart.",
-    ],
-  },
 ];
 const internship = [
   "Took my first failure-rate estimate to the process owner and re-cut outcomes into 4 categories (handled correctly, intended routing, caller error, true system error); the real rate was far lower, matching the team's.",
@@ -61,7 +61,7 @@ const jobs = [
   { name: "Labor for a Neighbor, Aspen", role: "Founder", when: "Summer 2024", point: "Started and ran a window washing, yard work and hauling service: 20 to 40 customers in one summer with a crew of 3 to 5." },
 ];
 const skills = [
-  { label: "Code and data", text: "Python (pandas, NumPy, matplotlib), SQL, JavaScript, TypeScript, FastAPI, REST APIs, Git, GitHub Actions, Cloudflare Workers, Power BI (model validation), Salesforce, Excel" },
+  { label: "Code and data", text: "Python (pandas, NumPy, matplotlib), SQL, JavaScript, TypeScript, FastAPI, REST APIs, Git, GitHub Actions, Docker, Cloudflare Workers, Power BI (model validation), Salesforce, Excel" },
   { label: "AI", text: "Claude API (tool use, structured outputs, prompt caching), MCP, multi-agent orchestration, LLM evaluation, Claude Code" },
   { label: "Interests", text: "Skiing, sports analytics, lacrosse, house music" },
 ];
