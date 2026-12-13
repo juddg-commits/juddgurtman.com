@@ -4,17 +4,17 @@ The text of every page on juddgurtman.com, as visitors see it. Use it like the f
 
 ### P1 | https://juddgurtman.com/ | Home
 
-I check what a number is actually counting before I trust it.
-I study Information Analysis at the University of Michigan. In summer 2026 I audited dashboards and call data as an analytics intern. This year I've built a lead router on Palantir Foundry, a research agent that cites every sentence and a code fixer that has to prove its fix. I publish what broke and the measured numbers behind every claim.
+I build AI agents and publish where they break.
+I'm a Michigan senior studying Information Analysis, looking for a forward deployed or AI deployment role in New York after I graduate in May 2027. Since August 2026 I've built a lead router on Palantir Foundry where every draft waits for a person to approve it, and a code fixer that fixed 9 of 10 held-out bugs at $0.078 a fix. My working rule: I check what a number is actually counting before I trust it.
 - Resume
 - LinkedIn
 - GitHub
 - Email
 Or ask Judd Bot about my work →
+Looking for: Forward deployed and AI deployment roles after May 2027, New York first
 Studying: Information Analysis, Michigan '27
 Building: A fleet of AI agents run by one orchestrator
 Last role: Data Analytics Intern, TrueSource
-Looking for: Forward deployed and AI deployment roles after May 2027, New York first
 Selected work
 All work →
 Oct 2026 Ontology · AIP Logic · AIP Evals · Workshop · TypeScript · Claude
