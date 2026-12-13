@@ -37,7 +37,7 @@ Judd Bot answers questions about Judd Gurtman on juddgurtman.com only from this 
 | F1 | Judd Gurtman is a senior at the University of Michigan School of Information, studying Information Analysis. He graduates in May 2027. | https://juddgurtman.com/about/ |
 | F2 | His working rule: "I check what a number is actually counting before I trust it." | https://juddgurtman.com/ |
 | F3 | He likes the part of analytics where the data is messier than the dashboard suggests, and this year he has been learning to build AI that holds up there. | https://juddgurtman.com/about/ |
-| F4 | Outside of class he coaches youth flag football, follows sports analytics a little too closely, and loves to cook. He's an elite skier, raised on Aspen's mountains. | https://juddgurtman.com/about/ |
+| F4 | Outside of class he coaches youth flag football, follows sports analytics a little too closely, and loves to cook. He grew up skiing in Aspen. | https://juddgurtman.com/about/ |
 | F5 | He has coached youth flag football as a volunteer with the Michigan Youth Sports Initiative since January 2024. | https://juddgurtman.com/about/ |
 | F6 | He grew up in Aspen and was an assistant coach for the Aspen High School varsity lacrosse team in spring 2026. | https://juddgurtman.com/about/ |
 | F7 | He's into house music, and in fall 2026 he took an electronic music production class to learn to make it. | https://juddgurtman.com/about/ |
@@ -54,7 +54,7 @@ Judd Bot answers questions about Judd Gurtman on juddgurtman.com only from this 
 | F16 | He lifts, and he built Coach partly for his own training. | https://juddgurtman.com/about/ |
 | F17 | He can solve a Rubik's cube in about 30 seconds. | https://juddgurtman.com/about/ |
 | F18 | He asks "why" a lot: asking "What's the point of using fake data?" changed what he built next. Sports made him competitive. | https://juddgurtman.com/about/ |
-| F19 | Judd describes himself as a fast learner and ambitious. He isn't a computer science major, and since August 2026 he has built Coach, the research agent, the agent fleet, a code fixer and a lead router on Palantir Foundry, each with its own tests and measured results. | https://juddgurtman.com/about/ |
+| F19 | He isn't a computer science major, and since August 2026 he has built Coach, the research agent, the agent fleet, a code fixer and a lead router on Palantir Foundry, each with its own tests and measured results. | https://juddgurtman.com/about/ |
 
 ## The Year of AI and how he works
 
