@@ -1,0 +1,194 @@
+---
+import Base from "../../layouts/Base.astro";
+import StudyHeader from "../../components/StudyHeader.astro";
+import Flow from "../../components/Flow.astro";
+import NextStudy from "../../components/NextStudy.astro";
+import StudyBody from "../../components/StudyBody.astro";
+
+// Every number on this page comes from the app's README, DESIGN.md and WRITEUP.md, or from the
+// saved runs in its sample-runs/ folder (the held-out runs and the re-grade).
+const app = "https://github.com/juddg-commits/year-of-ai/blob/main/apps/code-fixer";
+const runs = "https://github.com/juddg-commits/year-of-ai/tree/main/apps/code-fixer/sample-runs";
+const steps = [
+  { name: "Copy", who: "Code", text: "The repo is copied twice, a pristine copy and a workspace. Virtualenvs, caches, symlinks and anything that looks like a secret (.env, keys) are never copied, so they never reach the model." },
+  { name: "Confirm the failure", who: "A sandbox run, no tokens", text: "The tests run once first. If they already pass, or no tests are collected, it stops before any API call." },
+  { name: "Fix loop", who: "Opus 5.5 with five tools", text: "list_files, read_file, search, edit_file and run_tests. Test files and pytest's config are read-only, and no tool can create or delete a file." },
+  { name: "Check", who: "Code, in a fresh container", text: "The test files are restored from the pristine copy and the tests run again. Every test that ran before has to pass after." },
+  { name: "Output", who: "Code", text: "A patch that git apply takes, the before and after test results, the cost, and a JSON trace of every call, tool result and guard event." },
+  { name: "Grade", who: "The eval only", text: "The broken repo, plus only the files the agent changed, plus hidden tests it never saw." },
+];
+// From sample-runs/eval-20261002-131217/lark-1641.json. Paths are inside the copy the agent worked on.
+const trace = [
+  ["turn 1", "read_file", "lark/parsers/lalr_interactive_parser.py"],
+  ["turn 2", "search", "class LexerThread|class LexerState|__copy__|def copy|…"],
+  ["turn 3", "read_file", "lark/lexer.py, lines 455-535"],
+  ["", "read_file", "lark/parsers/lalr_parser_state.py, lines 30-80"],
+  ["turn 4", "read_file", "lark/parsers/lalr_parser.py, lines 60-125"],
+  ["turn 5", "edit_file", "lark/parsers/lalr_interactive_parser.py"],
+  ["", "run_tests", "All tests passed. 1148 passed (exit 0)."],
+  ["turn 6", "done", ""],
+];
+const patch = `--- a/lark/parsers/lalr_interactive_parser.py
++++ b/lark/parsers/lalr_interactive_parser.py
+@@ -67,10 +67,14 @@
+         return self.copy()
+ 
+     def copy(self, deepcopy_values=True):
++        parser_state = self.parser_state.copy(deepcopy_values=deepcopy_values)
++        lexer_thread = copy(self.lexer_thread)
++        # The copied parser state must lex from the copied lexer thread
++        parser_state.lexer = lexer_thread
+         return type(self)(
+             self.parser,
+-            self.parser_state.copy(deepcopy_values=deepcopy_values),
+-            copy(self.lexer_thread),
++            parser_state,
++            lexer_thread,
+         )
+ 
+     def __eq__(self, other):`.split("\n");
+const handcheck = [
+  ["boltons-424", "400", "177", "0"],
+  ["lark-1641", "240", "212", "80"],
+  ["more-itertools-1248", "600", "513", "0"],
+  ["more-itertools-1261", "800", "54", "0"],
+  ["networkx-8734", "1,841", "68", "0"],
+  ["tomlkit-550", "500", "270", "0"],
+];
+---
+<Base title="Code fixer" description="A code fixer that copies a Python repo with failing tests, lets Claude fix the bug in a locked-down container, and checks the patch in a fresh one. 9 of 10 held-out bugs fixed, and a close look at the one it missed.">
+  <div class="container-page">
+    <StudyHeader
+      title="Code fixer"
+      pitch="Point it at a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits your repo: you get a patch to review and a trace of every step."
+      facts={[
+        { label: "Shipped", value: "October 2026" },
+        { label: "Stack", value: "Python, Claude API (Opus 5.5), Docker (OrbStack)" },
+        { label: "Per fix", value: "$0.078 and 43 seconds on the held-out set (runs of Oct 2)" },
+        { label: "Tested by", value: "29 eval cases, 10 of them held out and run once" },
+      ]}
+      links={[
+        { label: "Code", href: "https://github.com/juddg-commits/year-of-ai/tree/main/apps/code-fixer" },
+        { label: "Design notes", href: `${app}/DESIGN.md` },
+        { label: "Write-up", href: `${app}/WRITEUP.md` },
+        { label: "The held-out runs", href: runs },
+      ]}
+    />
+
+    <StudyBody toc={[{ id: "the-results", label: "The results" }, { id: "how-it-works", label: "How it works" }, { id: "the-one-it-missed", label: "The one it missed" }, { id: "how-its-tested", label: "How it's tested" }, { id: "what-each-piece-bought", label: "What each piece bought" }, { id: "what-broke", label: "What broke" }, { id: "known-limits", label: "Known limits" }, { id: "what-id-do-next", label: "What I'd do next" }]}>
+
+    <div class="study">
+      <h2 id="the-results">The results</h2>
+      <p>I ran the held-out set once, on October 2, 2026, after all the tuning was done, and re-graded the saved patches on October 5. Those runs are public in <a href={runs}>sample-runs/</a>, so you can check the score yourself.</p>
+      <table class="data-table">
+        <thead><tr><th>What</th><th>Result</th><th>Measured on</th></tr></thead>
+        <tbody>
+          <tr><td>Held-out bugs fixed</td><td class="n">9 of 10</td><td>Runs eval-20261002-131217 (9 cases) and eval-20261002-155904 (tomlkit-550), re-graded with hidden tests (regrade-20261005-104714)</td></tr>
+          <tr><td>Cost per fix</td><td class="n">$0.078</td><td>The same 10 fixes, $0.78 in total</td></tr>
+          <tr><td>Time per fix</td><td class="n">43 s</td><td>The same 10 fixes, on average</td></tr>
+          <tr><td>Held-out real-bug patches that behave like upstream's fix</td><td class="n">5 of 6</td><td>Seeded random inputs, run handcheck-heldout-20261005</td></tr>
+          <tr><td>Dev cases fixed</td><td class="n">18 of 19</td><td>The default setup, eval-20261002-125922, at $0.054 a case</td></tr>
+          <tr><td>Spent on the whole build</td><td class="n">$6.24</td><td>The recorded cost of every eval run. A stalled call lost at most $0.50 more</td></tr>
+        </tbody>
+      </table>
+      <p>When it ran, it scored 10 of 10 by the tests the cases had. But 6 of the 10 were real bugs with no hidden tests, graded only by tests the agent could read. So afterward I wrote hidden tests for every real bug and re-graded the saved patches, which costs nothing. The agent didn't run again. Its code and its patches are unchanged, and only the grader changed. One patch fails the new tests, so I report 9 of 10.</p>
+
+      <h2 id="how-it-works">How it works</h2>
+      <p>Code runs the steps around the model. The model works only in the middle, on a copy, with five tools, and it decides what to read and what to change. Whether the fix worked is decided by a fresh sandbox run that the model has no say in.</p>
+    </div>
+    <div class="max-w-[68ch]"><Flow label="The code fixer's steps" steps={steps} /></div>
+
+    <div class="study">
+      <p>Every test run is a fresh container: no network, 512 MB of memory, one CPU, 256 processes, no Linux capabilities, a read-only root and workspace, and 60 seconds a run. A fix gets $0.50 by default. Before every API call, its output limit is cut to what the budget has left, so the ceiling holds. Tool calls (40), test runs (8), turns (30) and time (15 minutes) are capped too.</p>
+
+      <h2 id="the-one-it-missed">The one it missed</h2>
+      <p>lark-1641 is a real bug, fixed on GitHub in August 2026: a copy of a parser kept sharing state with the original. On turn 3 the agent read the file with the cause, where <code>ParserState.copy()</code> hands the copy the original's lexer, and it even named that line in its summary. Then it fixed the method the failing test calls, ran the tests once, and stopped.</p>
+    </div>
+
+    <figure class="sample my-6 max-w-[68ch]">
+      <p class="who">Saved trace, lark-1641</p>
+      <pre tabindex="0" class="overflow-x-auto font-mono text-[12px] leading-relaxed text-ink">{trace.map(([t, tool, what]) => <span class="block whitespace-pre"><span class="text-muted">{t.padEnd(8)}</span>{tool.padEnd(11)}<span class="text-muted">{what}</span></span>)}</pre>
+      <p class="who mt-5">Its summary</p>
+      <p>I fixed the bug and the full test suite now passes. <code class="font-mono text-[0.88em]">InteractiveParser.copy()</code> copied the lexer thread, but the copied parser state still pointed at the original one (<code class="font-mono text-[0.88em]">ParserState.copy</code> reuses <code class="font-mono text-[0.88em]">self.lexer</code>). Because <code class="font-mono text-[0.88em]">resume_parse()</code> lexes from the parser state's lexer, the copy re-lexed the original, untouched text and appended those tokens again. I changed <code class="font-mono text-[0.88em]">copy()</code> in <code class="font-mono text-[0.88em]">lark/parsers/lalr_interactive_parser.py</code> so the new parser state uses the copied lexer thread too.</p>
+      <p class="who mt-5">Its patch</p>
+      <pre tabindex="0" class="overflow-x-auto font-mono text-[12px] leading-relaxed">{patch.map((l) => <span class={`block whitespace-pre ${l.startsWith("+") && !l.startsWith("+++") ? "text-accent" : l.startsWith("-") && !l.startsWith("---") ? "text-muted" : "text-ink"}`}>{l}</span>)}</pre>
+      <figcaption class="mt-4 text-[13.5px] text-muted">From the held-out run of Oct 2: 6 turns, 7 tool calls, 1 test run, $0.13 and 41 seconds. The summary and the patch are quoted as the agent wrote them; tool results are shortened or left out. <a href={`${app}/sample-runs/eval-20261002-131217/lark-1641.json`} class="text-ink underline underline-offset-4">Read the full trace ↗</a></figcaption>
+    </figure>
+
+    <div class="study">
+      <p>The visible tests went from 3 failed to all 1,148 passing. Upstream fixed <code>ParserState.copy()</code> itself. The hidden test I wrote later copies a parser state on its own, and that path still shares the lexer, so the patch fails those 4 hidden tests and passes the other 62. On random inputs it differs from upstream in 80 of 240 trials, all of them copies of the parser state alone.</p>
+
+      <h2 id="how-its-tested">How it's tested</h2>
+      <p>The eval has 29 cases. Each one is verified in the sandbox for free before it counts: without the bug every test passes, visible and hidden, and with it at least one visible test fails. That check caught two broken tests in my own hand-written cases.</p>
+      <table class="data-table">
+        <thead><tr><th></th><th>Planted</th><th>Real</th><th>Hand-written</th><th>Total</th></tr></thead>
+        <tbody>
+          <tr><td>Dev (tuned on)</td><td class="n">11</td><td class="n">6</td><td class="n">2</td><td class="n">19</td></tr>
+          <tr><td>Held out, run once</td><td class="n">4</td><td class="n">6</td><td class="n">0</td><td class="n">10</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>Real bugs</strong> are fixes merged on GitHub from July to September 2026, after the model's training data, with the fix undone. The fix's own tests are the bug report.</li>
+        <li><strong>Planted bugs</strong> are one-token slips (a boundary, a flipped comparison, a dropped <code>not</code>, a missing statement) generated in well-tested MIT code. I left out the easy ones, where the traceback points at the bug's own line.</li>
+        <li><strong>A case counts as solved</strong> only when the visible tests and the hidden ones pass, on the broken repo with only the agent's changed files on top.</li>
+      </ul>
+
+      <h3>Checking the held-out patches by hand</h3>
+      <p>A patch can pass every test and still behave differently from the real fix. So I ran the six real-bug patches from the held-out run next to upstream's merged fixes, on the same seeded random inputs (run handcheck-heldout-20261005). The bug runs too, as a control, since a probe that can't tell the bug from upstream proves nothing.</p>
+      <table class="data-table">
+        <thead><tr><th>Case</th><th>Trials</th><th>Bug differs from upstream</th><th>Patch differs from upstream</th></tr></thead>
+        <tbody>
+          {handcheck.map(([c, t, b, p]) => <tr><td>{c}</td><td class="n">{t}</td><td class="n">{b}</td><td class="n">{p}</td></tr>)}
+        </tbody>
+      </table>
+      <p>networkx-8734 is the closer call. Upstream changed two functions and the patch changed only one, yet it matched upstream on all 1,841 graphs. That's evidence on these graphs, not proof. The probes and the runner are in the repo, so anyone can rerun the check for free.</p>
+
+      <h2 id="what-each-piece-bought">What each piece bought</h2>
+      <p>To see what a piece does, I took it away. Each row is the same 19 dev cases with a $0.50 ceiling per case, run once on October 2, re-graded on October 5 and hand-checked on three real cases.</p>
+      <table class="data-table">
+        <thead><tr><th>Setup and run</th><th>Fixed</th><th>Per case</th></tr></thead>
+        <tbody>
+          <tr><td>Opus 5.5 with the test loop (the default)<span class="block text-[13.5px] text-muted">eval-20261002-125922</span></td><td class="n !whitespace-nowrap">18 of 19</td><td class="n">$0.054</td></tr>
+          <tr><td>Opus 5.5 without the <code>run_tests</code> tool<span class="block text-[13.5px] text-muted">eval-20261002-124619</span></td><td class="n !whitespace-nowrap">17 of 19</td><td class="n">$0.055</td></tr>
+          <tr><td>Sonnet 5.5 with the test loop<span class="block text-[13.5px] text-muted">eval-20261002-124640</span></td><td class="n !whitespace-nowrap">17 of 19</td><td class="n">$0.030</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>The test loop bought one case</strong>, more-itertools-1285. Opus's first fix there broke a different test in 3 of 4 attempts, and only running the tests shows you that. On the other 18 cases, one test run confirmed a fix that was already right.</li>
+        <li><strong>Sonnet scored 18 of 19 when it ran</strong>, the same as Opus, for about half the price. Then I checked its tinydb patch against upstream's fix on random inputs. It passed every test and still made plain inserts fail in 8 of 300 trials. That case had no hidden tests yet, so the eval couldn't see it. I kept Opus 5.5 as the default, but one case is only a lead.</li>
+        <li><strong>The guards almost never fired.</strong> In 100 attempts on the dev cases and 10 on the held-out ones, no edit was refused, no fix hit its budget and the sandbox never errored. The final check caught one bad patch, in the run without the test tool. These bugs are easy for the model, so the guards are tested offline, with a scripted model and a fake sandbox.</li>
+        <li><strong>Most of the cost is cache writes.</strong> In the default run they were $0.64 of $1.03, because every turn adds a tool result that gets written to the cache once.</li>
+      </ul>
+
+      <h2 id="what-broke">What broke</h2>
+
+      <h3>On one bug, the tests passed and the fix was still wrong, every time.</h3>
+      <p>The pyflakes-872 bug sits in two places that don't look alike. The agent fixed the one the failing test pointed at, and in 9 of 10 runs it reported that the tests passed. They did. A hidden test it never saw caught the second place: 10 runs, 10 misses. So I added a line to the prompt telling it to search for the same mistake elsewhere. It did search, but for code shaped like its own fix, so it never found the second place. The dev score was 18 of 19 with the line and without it, so I took it out. lark-1641 is the same pattern: it fixed where the test pointed.</p>
+
+      <h3>The test output it read was mostly noise.</h3>
+      <p>In the first runs, pytest's PASSED lines were up to 95% of the test output the model read. On one case with 26 failures, they pushed the tracebacks out of the trimmed output: 30,122 characters were cut, and 2 traceback lines were left. Now the model reads one line with the count, and grading still parses the full output.</p>
+
+      <h3>The last held-out case hung for 32 minutes.</h3>
+      <p>On tomlkit-550 the log went silent after turn 6, most likely on a stalled API call. The fixer had a 15-minute limit, but it only checked it between calls, so nothing stopped the wait until my session's 40-minute limit killed the whole run. I reran that case alone with the same code, and it passed. Now each call's timeout is the time the fix has left.</p>
+
+      <h3>My account ran out of credit, and the eval kept going.</h3>
+      <p>Every case failed with the same error, one after another. Nothing was charged, but it should have stopped at the first one. Now the first error of that kind (HTTP 400, 401, 403 or 404) stops the run, and the cases left are listed as not run.</p>
+
+      <h2 id="known-limits">Known limits</h2>
+      <ul>
+        <li>Ten cases is a small sample. The exact 95% interval for 9 of 10 runs from 55% to 99.7%, and nothing else ran on the same ten to compare against.</li>
+        <li>The hidden tests for 10 of the 12 real cases came after the runs they grade. I wrote them from each upstream fix before reading any patch, but I still chose what they check.</li>
+        <li>One run per setup, so a difference of one case is within what a rerun can change.</li>
+        <li>Python repos with pytest tests only, and only what the sandbox image holds (Python 3.12 and pytest). At most 3,000 files and 30 MB. A fix can't add a file or change a test, even when the test is what's wrong.</li>
+        <li>How often a prompt injection in a repo would get through isn't measured, because no eval case plants one. The agent has no way to send anything out (its tools only touch the copy, and the tests run with no network), but read a patch before you apply it.</li>
+      </ul>
+
+      <h2 id="what-id-do-next">What I'd do next</h2>
+      <p>Run Sonnet 5.5 on the held-out set, so the model question gets an answer on cases nobody tuned on. Then harder bugs: fixes across files, bigger repos, bugs in two places. More prompt tuning on the dev set would be guessing, since it can't tell the setups apart. My orchestrator can already call the fixer as a tool, through the <a href="/work/agent-fleet/">agent fleet</a>, capped at $0.50 a fix.</p>
+    </div>
+
+    </StudyBody>
+
+    <NextStudy href="/work/agent-fleet/" title="Agent fleet" text="One orchestrator running my agents as tools, with a person approving anything that costs money." />
+  </div>
+</Base>

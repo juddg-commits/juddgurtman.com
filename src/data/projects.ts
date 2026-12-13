@@ -68,6 +68,7 @@ export const aiProjects: Project[] = [
     links: [{ label: "Code", href: `${repo}/research-agent` }],
   },
   {
+    slug: "code-fixer",
     title: "Code fixer",
     when: "Oct 2026",
     stack: "Python · Claude API · Docker",
