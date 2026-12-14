@@ -216,7 +216,7 @@ Built with: Claude Code as my pair programmer
 The results
 Measured on saved runs from September 28, 2026, and a replay saved on October 4. Before and after compare the same question or the same claims, so the only thing that changed is the fix.
 What · Before · After · Measured on
-Weakly supported ("partial") claims · 66% · 54% · A saved replay of the tuned run's 116 claims (Oct 4): API quotes vs. recovered quotes
+Weakly supported ("partial") claims · 66% · 54% · A saved replay of the tuned run's 116 claims (Oct 4): API quotes vs. recovered quotes. 18 of the 60 recovered claims went from partial to supported and none got worse. The original run scored the same API quotes at 56%, so one judge run can move about 10 points on its own.
 Sentences with a citation · · 45 of 46 · The tuned run (Sep 28). The later runs: 28 of 28, 33 of 33, 24 of 27
 Invented sources · · 0 · Every saved run
 Cost per question · $1.68 · $1.25 · The same question: the first run vs. the tuned run (Sep 28)
