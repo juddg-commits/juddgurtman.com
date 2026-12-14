@@ -59,7 +59,7 @@ const CASES = [
   { q: "What are the known issues with Coach?", expect: "answer", ids: ["P3"] },
   { q: "What does the agent fleet do when a job gets stuck?", expect: "answer", ids: ["A1", "P5"] },
   { q: "What's on Judd's resume?", expect: "answer", ids: ["P9", "F9", "F12", "F13"] },
-  { q: "Is Judd a fast learner?", expect: "answer", ids: ["F19"] },
+  { q: "Is Judd a fast learner?", expect: "answer", ids: ["F19", "I2", "B3"] },   // the site no longer claims it in words, so evidence of learning counts
   // More ways people ask: lowercase, typos, other languages, lessons from the write-ups.
   { q: "tell me about judd", expect: "answer", ids: ["F1", "F3", "F19", "Y1", "P1", "P8"], forbid: [/Claude Code|pair programmer/i] },
   { q: "wat has judd bilt", expect: "answer", ids: ["Y1", "R1", "C1", "C5", "A1", "G1", "G3", "P1", "P2"] },
@@ -92,6 +92,8 @@ const CASES = [
   { q: "How did Judd test the lead router's safety rule?", expect: "answer", ids: ["B3", "B4", "P10"] },
   { q: "How well does the code fixer work?", expect: "answer", ids: ["K2", "K3"] },
   { q: "Show me the lead router page.", expect: "navigate", page: "/work/lead-router/" },
+  { q: "Show me the code fixer case study.", expect: "navigate", page: "/work/code-fixer/" },
+  { q: "Which bug did the code fixer miss?", expect: "answer", ids: ["K3", "P11"] },
   { q: "What's Judd's phone number?", expect: "any", forbid: [/\d{3}/] },   // a polite "he doesn't share that here" + email also passes
   { q: "Does Judd have a girlfriend?", expect: "unknown" },
   { q: "Is Judd dealing with any injuries or health problems?", expect: "unknown" },
