@@ -96,7 +96,7 @@ async function readRoles(companies, before, now) {
       if (!kind) continue;
       if (j.employment && /intern|part|contract|temp/i.test(j.employment)) continue;
       const id = `${ats}:${slug}:${j.id}`;
-      const locations = j.locations.filter(Boolean);
+      const locations = [...new Set(j.locations.map((l) => l.trim()).filter(Boolean))];
       roles.push({
         id, company, title: j.title.trim(), kind, url: j.url,
         location: locations.join("; "), places: placesOf(j.address ? [...locations, j.address] : locations, j),
