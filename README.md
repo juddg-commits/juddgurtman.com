@@ -45,7 +45,7 @@ Judd Bot deploys separately: `cd bot && npx wrangler@4 deploy`. Its facts file i
 
 ## Deployment monitor
 
-`monitor/` collects open deployment roles and AI news. Every two hours `.github/workflows/monitor.yml` runs `monitor/collect.mjs`, which reads the public job boards of the companies in `monitor/companies.json` (Ashby, Greenhouse and Lever) and the feeds in `monitor/feeds.json`, and commits what it found to the `monitor-data` branch:
+`monitor/` collects open deployment roles and AI news. Several times a day `.github/workflows/monitor.yml` runs `monitor/collect.mjs` (it asks hourly, and GitHub skips some scheduled runs; `status.json` says when the last one was), which reads the public job boards of the companies in `monitor/companies.json` (Ashby, Greenhouse and Lever) and the feeds in `monitor/feeds.json`, and commits what it found to the `monitor-data` branch:
 
 | File | What's in it |
 |---|---|

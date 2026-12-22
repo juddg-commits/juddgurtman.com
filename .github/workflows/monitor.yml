@@ -1,10 +1,12 @@
 name: Deployment monitor
 
-# Reads the job boards and feeds every two hours and commits the result to the
-# monitor-data branch. A push there doesn't deploy the site (deploy.yml runs on main only).
+# Reads the job boards and feeds and commits the result to the monitor-data branch.
+# A push there doesn't deploy the site (deploy.yml runs on main only).
+# It asks to run every hour because GitHub starts scheduled runs late and skips some:
+# on its first day, asking every two hours got one run in fourteen hours.
 on:
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
