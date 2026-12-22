@@ -25,17 +25,17 @@
  },
  {
   "date": "2026-12-22",
-  "open": 799,
+  "open": 798,
   "companies": 70,
   "earlyCareer": 40,
   "byKind": {
    "Solutions": 355,
    "Forward deployed": 299,
    "Deployment": 84,
-   "Operations": 61
+   "Operations": 60
   },
   "byPlace": {
-   "New York": 263,
+   "New York": 262,
    "San Francisco Bay Area": 266,
    "Outside the US": 317,
    "Remote (US)": 66,
@@ -45,6 +45,6 @@
   "boardsRead": 89,
   "boardsFailed": 0,
   "opened": 0,
-  "closed": 0
+  "closed": 1
  }
 ]

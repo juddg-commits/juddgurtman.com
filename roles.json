@@ -971,21 +971,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:legora:429011d1-ae17-46a4-8b6a-dff2e2eb383f",
-   "company": "Legora",
-   "title": "Senior Business Operations Manager",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/legora/429011d1-ae17-46a4-8b6a-dff2e2eb383f",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-14",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:openai:f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
    "company": "OpenAI",
    "title": "Applied AI Architect, Cyber | Korea",
@@ -1308,12 +1293,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507449008",
+   "id": "greenhouse:anthropic:5507447008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+   "location": "Tokyo, Japan",
    "places": [
     "Outside the US"
    ],
@@ -1323,12 +1308,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507447008",
+   "id": "greenhouse:anthropic:5507449008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
-   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "location": "Seoul, South Korea",
    "places": [
     "Outside the US"
    ],
@@ -3271,12 +3256,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5486776008",
+   "id": "greenhouse:anthropic:5486780008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Beneficial Deployment",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+   "location": "Sydney, Australia",
    "places": [
     "Outside the US"
    ],
@@ -3286,12 +3271,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5486780008",
+   "id": "greenhouse:anthropic:5486776008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Beneficial Deployment",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+   "location": "Bangalore, India",
    "places": [
     "Outside the US"
    ],

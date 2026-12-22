@@ -1,6 +1,39 @@
 {
  "stories": [
   {
+   "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+   "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+   "source": "The Decoder",
+   "published": "2026-12-22T08:32:23.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after y",
+   "firstSeen": "2026-12-22T08:53:32.832Z"
+  },
+  {
+   "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+   "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+   "source": "The Decoder",
+   "published": "2026-12-22T08:25:09.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expand",
+   "firstSeen": "2026-12-22T08:53:32.832Z"
+  },
+  {
+   "title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+   "url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-22T05:21:22.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "Enterprise artificial intelligence is starting to change. In 2026, many organizations moved from pilots to production. During the pilot phase, purchasing decisions were largely technical – model accuracy, energy costs, and speed and feeds. As companies move into production enviro",
+   "firstSeen": "2026-12-22T08:53:32.832Z"
+  },
+  {
    "title": "Agent harness developer Earendil raises $25M in seed funding",
    "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
    "source": "SiliconANGLE",
@@ -89,7 +122,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 578,
+   "points": 697,
    "discussion": "https://news.ycombinator.com/item?id=50996047",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -147,7 +180,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 293,
+   "points": 308,
    "discussion": "https://news.ycombinator.com/item?id=50992330",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
