@@ -1,0 +1,932 @@
+{
+ "stories": [
+  {
+   "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+   "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-21T23:42:18.000Z",
+   "topics": [
+    "Agents",
+    "Funding"
+   ],
+   "summary": "Artificial intelligence training data provider micro1 Inc. today announced that it has agreed to buy OpenHands Inc. for over $100 million. The latter company previously raised about $23.4 million in funding. Its backers include Madrona, Fujitsu Ventures and Hugging Face co-founde",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+   "url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-21T23:01:14.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "On-device artificial intelligence startup Desert Ant Labs B.V. today announced that it has raised €21 million ($22.5 million) in an oversubscribed round of new funding. The funding is intended to support new model research, faster kernels for new chips and a larger team. Desert A",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T21:35:40.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "source": "The Decoder",
+   "published": "2026-12-21T21:06:47.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. Acco",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "source": "Latent Space",
+   "published": "2026-12-21T19:58:55.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "source": "Hacker News",
+   "published": "2026-12-21T19:52:37Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "",
+   "points": 355,
+   "discussion": "https://news.ycombinator.com/item?id=50996047",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T17:00:00.000Z",
+   "topics": [
+    "Agents",
+    "Funding"
+   ],
+   "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Dalpha raises $35M to build AI that can predict human behavior",
+   "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-21T17:00:00.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Seoul-based Dalpha Inc., an artificial intelligence startup developing technology that can predict and simulate human responses to real-world decisions, today announced it has raised $35 million in early-stage funding. Multiple investors joined the Series A round, including gamin",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T16:42:11.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+   "url": "https://latent.space/p/yc-ai/",
+   "source": "Latent Space",
+   "published": "2026-12-21T16:00:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "source": "Hacker News",
+   "published": "2026-12-21T15:50:02Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "",
+   "points": 266,
+   "discussion": "https://news.ycombinator.com/item?id=50992330",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T14:52:36.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source": "The Verge",
+   "published": "2026-12-21T14:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from s",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+   "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+   "source": "The Decoder",
+   "published": "2026-12-21T13:25:04.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configuration error also gave",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "source": "Hacker News",
+   "published": "2026-12-21T01:45:19Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "",
+   "points": 190,
+   "discussion": "https://news.ycombinator.com/item?id=50984133",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+   "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-20T18:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "source": "TechCrunch",
+   "published": "2026-12-20T17:26:34.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "source": "Wired",
+   "published": "2026-12-20T10:30:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch",
+   "published": "2026-12-19T20:43:28.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "source": "Hacker News",
+   "published": "2026-12-19T16:58:16Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "",
+   "points": 115,
+   "discussion": "https://news.ycombinator.com/item?id=50967147",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge",
+   "published": "2026-12-19T15:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the pu",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+   "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-19T14:17:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach t",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+   "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-18T16:18:00.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that ",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google",
+   "published": "2026-12-18T16:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+   "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-18T14:00:26.000Z",
+   "topics": [
+    "Deployment",
+    "Funding"
+   ],
+   "summary": "Critical infrastructure management company Savitar Enterprises today announced that it has raised $45 million in new funding to accelerate the international expansion of its artificial intelligence operating system for energy and utilities. Savitar offers what it calls an AI-nati",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+   "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+   "source": "Crunchbase News",
+   "published": "2026-12-18T12:00:56.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle",
+   "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-18T12:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI",
+   "published": "2026-12-18T11:30:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+   "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-18T02:54:27.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Perplexity AI Inc. is pushing further into artificial intelligence agents and away from its conversational search roots with the launch of Perplexity for Engineering, a new coding agent capable of operating across local development environments, remote machines and the cloud. The",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation",
+   "url": "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-18T02:12:56.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "U.S. Commerce Secretary Howard Lutnick today exchanged fire with lawmakers on Capitol Hill over his department’s handling of the Nvidia Corp. chip-smuggling scandal, facing accusations that officials failed to act on evidence that advanced American artificial intelligence chips w",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Three insights you might have missed from theCUBE’s coverage of the ‘Dell AI Data Platform Event’",
+   "url": "https://siliconangle.com/2026/12/17/data-path-thecube-insights-dell-ai-dellaidataplatform/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-18T01:00:35.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "One challenge confronting many organizations today is how to create a more efficient data path from raw enterprise information to AI-ready context. It is a key part of the AI puzzle because models have moved from answering questions to reasoning and taking real action. That requi",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "source": "GitHub",
+   "published": "2026-12-17T23:34:10.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
+   "url": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-17T23:25:02.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Healthcare artificial intelligence startup Ellipsis Health Inc. today announced that it has raised $70 million in new funding to expand its Sage AI care manager into more areas of patient care. Based in San Francisco, Ellipsis is building what it calls an AI clinical operating sy",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+   "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-17T22:29:39.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Artificial intelligence model developer Anthropic PBC today launched Claude Conjectures, an open catalog of potential biology discoveries found by Claude AI agents, alongside up to $100 million in grants for scientists to test them. The catalog comes out of two months of work in ",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Panzura opens enterprise file systems to AI agents with real-time security",
+   "url": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-17T16:05:28.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "Hybrid cloud file storage provider Panzura LLC today announced a new way for artificial intelligence agents to search corporate file systems that it says addresses a potential security loophole in the way enterprise search engines handle changes to access privileges. The Panzura ",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Top 5 AI Software Development Trends of 2026",
+   "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+   "source": "Latent Space",
+   "published": "2026-12-17T15:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "url": "https://latent.space/p/langchain-agents/",
+   "source": "Latent Space",
+   "published": "2026-12-17T14:07:52.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Workstream AI wants hourly workers to show robots how the job is done",
+   "url": "https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-17T14:00:34.000Z",
+   "topics": [
+    "Jobs"
+   ],
+   "summary": "Hourly workforce management platform company Workstream AI today launched Workstream AI Data Labs, a robotics data lab that provides artificial intelligence labs and robotics companies with training data recorded by hourly workers on the job. With the new lab, Workstream AI is lo",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Business automation startup Solid raises $6M for autonomous AI agents",
+   "url": "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-17T12:00:09.000Z",
+   "topics": [
+    "Agents",
+    "Funding"
+   ],
+   "summary": "Business automation startup Solid, which builds autonomous artificial intelligence agents to run company operations from end to end, today announced that it has raised $6 million in new funding to expand its agents’ capabilities and grow its team. Based in San Francisco, Solid of",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "source": "OpenAI",
+   "published": "2026-12-17T00:00:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "vFunction’s Amir Rapson on why AI can’t modernize what it can’t see",
+   "url": "https://siliconangle.com/2026/12/16/vfunctions-amir-rapson-on-why-ai-cant-modernize-what-it-cant-see/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-16T20:57:22.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "In the latest episode of the AppDevANGLE podcast, I spoke with Amir Rapson, founder and chief technology officer of vFunction Inc., about one of the most persistent and underestimated problems in enterprise software: the gap between AI-powered application modernization ambition a",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Building AI agents with Angie Jones",
+   "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+   "source": "The Pragmatic Engineer",
+   "published": "2026-12-16T17:06:32.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
+   "url": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-16T15:00:25.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "European decentralized artificial intelligence research lab Macrocosmos Ltd. announced today that it collaborated with AI cloud company Verda Cloud Oy on a pilot to train a 30-billion-parameter AI model using only Verda’s idle off-peak capacity. Verda is a neocloud based in Helsi",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+   "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-16T14:56:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript ",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-16T13:30:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Making data security an advantage in the AI era",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-16T13:00:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+   "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+   "source": "Crunchbase News",
+   "published": "2026-12-16T12:00:45.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board’s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropic went public last month and took its nearly $1 trillion pri",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Presentation: Reliable Retrieval for Production AI Systems",
+   "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-16T11:00:00.000Z",
+   "topics": [
+    "Agents",
+    "Deployment",
+    "Evals"
+   ],
+   "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval,",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Article: Building Privacy-Aware MCP Servers: an Engineering Runbook",
+   "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-16T09:00:00.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and canary tests in CI. A sy",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Goodfire bags $200M in funding to help frontier labs understand their AI models’ behavior",
+   "url": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-16T00:43:26.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Goodfire AI Inc., a startup working to advance artificial intelligence safety by reverse engineering large language models to explain how they work, said today it has raised $200 million in a Series C funding. The round was led by NEA and saw participation from Battery Ventures, ",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "datasette-agent-sandbox-sprites 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+   "source": "Simon Willison",
+   "published": "2026-12-15T22:58:14.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "datasette-agent-sandbox 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+   "source": "Simon Willison",
+   "published": "2026-12-15T22:50:58.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "url": "https://latent.space/p/harbor/",
+   "source": "Latent Space",
+   "published": "2026-12-15T21:51:03.000Z",
+   "topics": [
+    "Agents",
+    "Evals"
+   ],
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+   "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+   "source": "Crunchbase News",
+   "published": "2026-12-15T19:09:00.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, st",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google",
+   "published": "2026-12-15T18:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "source": "GitHub",
+   "published": "2026-12-15T16:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+   "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+   "source": "Crunchbase News",
+   "published": "2026-12-15T12:00:50.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-15T08:24:23.000Z",
+   "topics": [
+    "Evals",
+    "Jobs"
+   ],
+   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+   "source": "Latent Space",
+   "published": "2026-12-15T07:03:53.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "OpenAI",
+   "published": "2026-12-15T06:00:00.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "source": "Hacker News",
+   "published": "2026-12-15T01:24:02Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "",
+   "points": 133,
+   "discussion": "https://news.ycombinator.com/item?id=50899739",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+   "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-14T17:20:00.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "AWS has open-sourced the Agent Tokenomics Framework, a reference implementation for controlling the token cost of multi-agent applications on Amazon Bedrock AgentCore. By Daniel Dominguez",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "source": "Ars Technica",
+   "published": "2026-12-14T17:00:04.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
+   "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+   "source": "Crunchbase News",
+   "published": "2026-12-14T12:00:45.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Differences between Ethics and Regulation in AI Development",
+   "url": "https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-14T10:40:00.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "AI failures affect real people. In her QCon London talk Ethical AI is an Engineering Problem, Clara Higuera recommended treating ethics as a tool that should be engineered across the AI lifecycle. She suggested asking questions about fairness, explainability and transparency, pri",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "source": "OpenAI",
+   "published": "2026-12-14T00:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "source": "Latent Space",
+   "published": "2026-12-12T04:30:34.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+   "source": "Crunchbase News",
+   "published": "2026-12-11T18:58:13.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+   "url": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
+   "source": "Crunchbase News",
+   "published": "2026-12-11T12:00:38.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Global fintech funding fell 21% year over year in the third quarter, and deal count dropped nearly 31%, our data shows. Looking ahead to 2027, venture investors see room for AI to lower the cost of lending and other financial services, but they differ on whether those opportuniti",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+   "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-11T12:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity. By Craig Risi",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "source": "Ars Technica",
+   "published": "2026-12-10T19:48:22.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "Panos Panay hints at smart glasses and various form factors.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "source": "Ars Technica",
+   "published": "2026-12-10T17:25:57.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Google",
+   "published": "2026-12-09T22:30:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "OpenAI",
+   "published": "2026-12-09T16:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "url": "https://latent.space/p/apify/",
+   "source": "Latent Space",
+   "published": "2026-12-08T16:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source": "Google",
+   "published": "2026-12-07T18:00:00.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI",
+   "published": "2026-12-05T09:00:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI",
+   "published": "2026-12-04T16:00:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI",
+   "published": "2026-12-03T14:00:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "How Ramp builds with AI",
+   "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+   "source": "The Pragmatic Engineer",
+   "published": "2026-12-02T16:56:36.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "source": "OpenAI",
+   "published": "2026-12-02T01:05:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  },
+  {
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "OpenAI",
+   "published": "2026-12-01T16:30:00.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "firstSeen": "2026-12-22T00:39:47.322Z"
+  }
+ ]
+}
