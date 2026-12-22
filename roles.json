@@ -6,7 +6,7 @@
    "title": "Applied AI Architect, Healthcare & Life Sciences",
    "kind": "Solutions",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
-   "location": "Boston, MA; New York City, NY; San Francisco, CA; New York City, NY; Seattle, WA; Washington, DC",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
    "places": [
     "New York",
     "San Francisco Bay Area"
@@ -1888,7 +1888,7 @@
    "title": "Engineering Manager, Forward Deployed Engineering (LLM)",
    "kind": "Forward deployed",
    "url": "https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
-   "location": "New York; New York",
+   "location": "New York",
    "places": [
     "New York"
    ],
@@ -3271,12 +3271,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5486780008",
+   "id": "greenhouse:anthropic:5486776008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Beneficial Deployment",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+   "location": "Bangalore, India",
    "places": [
     "Outside the US"
    ],
@@ -3286,12 +3286,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5486776008",
+   "id": "greenhouse:anthropic:5486780008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Beneficial Deployment",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+   "location": "Sydney, Australia",
    "places": [
     "Outside the US"
    ],
@@ -5020,7 +5020,7 @@
    "title": "Forward Deployed Engineering Lead",
    "kind": "Forward deployed",
    "url": "https://jobs.ashbyhq.com/lovable/2bad82d6-3fd0-42a2-afbf-f1e9511057d4",
-   "location": "New York City; San Francisco ; Boston",
+   "location": "New York City; San Francisco; Boston",
    "places": [
     "New York",
     "San Francisco Bay Area"
@@ -5236,7 +5236,7 @@
    "title": "Staff Forward Deployed Engineer",
    "kind": "Forward deployed",
    "url": "https://jobs.ashbyhq.com/lovable/f16a20b6-d3a2-4507-944c-86becd975766",
-   "location": "New York City; San Francisco ; Boston",
+   "location": "New York City; San Francisco; Boston",
    "places": [
     "New York",
     "San Francisco Bay Area"
@@ -7741,7 +7741,7 @@
    "title": "Manager Applied AI Architecture, Healthcare & Life Sciences",
    "kind": "Solutions",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390890008",
-   "location": "New York City, NY; San Francisco, CA; New York City, NY",
+   "location": "New York City, NY; San Francisco, CA",
    "places": [
     "New York",
     "San Francisco Bay Area"
@@ -7894,12 +7894,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5391021008",
+   "id": "greenhouse:anthropic:5391016008",
    "company": "Anthropic",
    "title": "Forward Deployed Engineer",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
-   "location": "Paris, France",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
+   "location": "Munich, Germany",
    "places": [
     "Outside the US"
    ],
@@ -7909,12 +7909,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5391016008",
+   "id": "greenhouse:anthropic:5391021008",
    "company": "Anthropic",
    "title": "Forward Deployed Engineer",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
-   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
+   "location": "Paris, France",
    "places": [
     "Outside the US"
    ],
@@ -10590,21 +10590,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:gleanwork:4651991005",
-   "company": "Glean",
-   "title": "Founding Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651991005",
-   "location": "Remote - US",
-   "places": [
-    "Remote (US)"
-   ],
-   "early": "no",
-   "years": 4,
-   "posted": "2026-01-21",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:gleanwork:4651990005",
    "company": "Glean",
    "title": "Founding Forward Deployed Engineer",
@@ -10613,6 +10598,21 @@
    "location": "Mountain View, CA",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 4,
+   "posted": "2026-01-21",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:gleanwork:4651991005",
+   "company": "Glean",
+   "title": "Founding Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651991005",
+   "location": "Remote - US",
+   "places": [
+    "Remote (US)"
    ],
    "early": "no",
    "years": 4,
@@ -11552,7 +11552,7 @@
    "title": "Applied AI Architect, Industries",
    "kind": "Solutions",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/4461444008",
-   "location": "New York City, NY; San Francisco, CA; New York City, NY; Seattle, WA",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
    "places": [
     "New York",
     "San Francisco Bay Area"

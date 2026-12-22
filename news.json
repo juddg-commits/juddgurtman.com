@@ -1,6 +1,29 @@
 {
  "stories": [
   {
+   "title": "Agent harness developer Earendil raises $25M in seed funding",
+   "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-22T01:52:46.000Z",
+   "topics": [
+    "Agents",
+    "Funding"
+   ],
+   "summary": "Earendil Inc., a provider of open-source tools for building artificial intelligence agents, today announced that it has raised $25 million in seed funding. USV, Accel and Balderton led the round. They were joined by more than a half-dozen angel investors, including Shopify AB co-",
+   "firstSeen": "2026-12-22T05:01:52.706Z"
+  },
+  {
+   "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+   "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-22T01:44:02.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Meta Platforms Inc. is teaching its Muse artificial intelligence agents to talk to one another and collaborate with a new update called Muse Network. Announced by Meta Chief AI Officer Alexandr Wang, the new feature allows users to connect their personal Muse agents with those of",
+   "firstSeen": "2026-12-22T05:01:52.706Z"
+  },
+  {
    "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
    "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
    "source": "SiliconANGLE",
@@ -66,7 +89,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 355,
+   "points": 578,
    "discussion": "https://news.ycombinator.com/item?id=50996047",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -124,7 +147,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 266,
+   "points": 293,
    "discussion": "https://news.ycombinator.com/item?id=50992330",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -227,7 +250,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 115,
+   "points": 116,
    "discussion": "https://news.ycombinator.com/item?id=50967147",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
