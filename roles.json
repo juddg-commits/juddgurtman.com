@@ -1,6 +1,113 @@
 {
  "roles": [
   {
+   "id": "greenhouse:anthropic:5472099008",
+   "company": "Anthropic",
+   "title": "Applied AI Architect, Financial Institutions (FSI)",
+   "kind": "Solutions",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008",
+   "location": "Boston, MA; New York City, NY; San Francisco, CA; Washington, DC",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "ashby:happyrobot.ai:1381c729-5d21-4345-94b8-08ba4a37063a",
+   "company": "HappyRobot",
+   "title": "Forward Deployed Engineer - French Speaking",
+   "kind": "Forward deployed",
+   "url": "https://jobs.ashbyhq.com/happyrobot.ai/1381c729-5d21-4345-94b8-08ba4a37063a",
+   "location": "Paris",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "unstated",
+   "years": null,
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "ashby:happyrobot.ai:31908eff-0981-49e8-9908-389ad4e7e112",
+   "company": "HappyRobot",
+   "title": "Forward Deployed Engineer - French Speaking",
+   "kind": "Forward deployed",
+   "url": "https://jobs.ashbyhq.com/happyrobot.ai/31908eff-0981-49e8-9908-389ad4e7e112",
+   "location": "Marseille",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "unstated",
+   "years": null,
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "ashby:lovable:ac61dda2-bff0-4f22-adca-a48b0b2f560c",
+   "company": "Lovable",
+   "title": "Solutions Architect",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/lovable/ac61dda2-bff0-4f22-adca-a48b0b2f560c",
+   "location": "San Francisco; New York City",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "ashby:nooks:c05a4094-e309-4607-a07f-8883380cb652",
+   "company": "Nooks",
+   "title": "Solutions Engineer, Mid-Market Sales",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/nooks/c05a4094-e309-4607-a07f-8883380cb652",
+   "location": "United States (Any Time Zone)",
+   "places": [
+    "Elsewhere in the US"
+   ],
+   "early": "unstated",
+   "years": null,
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "ashby:serval:e023c4b2-2c19-4f53-a93f-b6d944723d66",
+   "company": "Serval",
+   "title": "Solutions Engineer, Federal",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/Serval/e023c4b2-2c19-4f53-a93f-b6d944723d66",
+   "location": "Remote; Washington DC",
+   "places": [
+    "Remote (US)"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "ashby:serval:89674c69-da44-4847-8f9a-b43bad312fee",
+   "company": "Serval",
+   "title": "Solutions Engineer, SLED",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/Serval/89674c69-da44-4847-8f9a-b43bad312fee",
+   "location": "Remote",
+   "places": [
+    "Remote (US)"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-22"
+  },
+  {
    "id": "greenhouse:anthropic:5345085008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Healthcare & Life Sciences",
@@ -533,7 +640,7 @@
   {
    "id": "ashby:rillet:24f97e94-7138-4131-8251-d6dd8b99ebc4",
    "company": "Rillet",
-   "title": "Senior Applied AI Engineer, Agent Platform",
+   "title": "Senior Applied AI Engineer, Agentic Platform",
    "kind": "Solutions",
    "url": "https://jobs.ashbyhq.com/rillet/24f97e94-7138-4131-8251-d6dd8b99ebc4",
    "location": "New York City",
@@ -548,7 +655,7 @@
   {
    "id": "ashby:rillet:2fd3529b-d2d9-424c-8b54-3b19b8de2d1e",
    "company": "Rillet",
-   "title": "Staff Applied AI Engineer, Agent Platform",
+   "title": "Staff Applied AI Engineer, Agentic Platform",
    "kind": "Solutions",
    "url": "https://jobs.ashbyhq.com/rillet/2fd3529b-d2d9-424c-8b54-3b19b8de2d1e",
    "location": "New York City",
@@ -1293,12 +1400,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507447008",
+   "id": "greenhouse:anthropic:5507449008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
-   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "location": "Seoul, South Korea",
    "places": [
     "Outside the US"
    ],
@@ -1308,12 +1415,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507449008",
+   "id": "greenhouse:anthropic:5507447008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+   "location": "Tokyo, Japan",
    "places": [
     "Outside the US"
    ],
@@ -2170,6 +2277,21 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "greenhouse:intercom:8437896",
+   "company": "Intercom",
+   "title": "Staff Forward Deployed Product Manager",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-02",
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "greenhouse:intercom:8437871",
    "company": "Intercom",
    "title": "Staff Forward Deployed Product Manager",
@@ -2193,21 +2315,6 @@
    "location": "London, England",
    "places": [
     "Outside the US"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "greenhouse:intercom:8437896",
-   "company": "Intercom",
-   "title": "Staff Forward Deployed Product Manager",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
    ],
    "early": "no",
    "years": null,
@@ -3761,6 +3868,21 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "greenhouse:intercom:8375230",
+   "company": "Intercom",
+   "title": "Director, Solutions Engineering",
+   "kind": "Solutions",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8375230",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-11-10",
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "greenhouse:intercom:8375211",
    "company": "Intercom",
    "title": "Director, Solutions Engineering",
@@ -3771,21 +3893,6 @@
     "New York",
     "San Francisco Bay Area",
     "Remote (US)"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-11-10",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "greenhouse:intercom:8375230",
-   "company": "Intercom",
-   "title": "Director, Solutions Engineering",
-   "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8375230",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
    ],
    "early": "no",
    "years": 5,
@@ -4653,21 +4760,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8333679",
-   "company": "Intercom",
-   "title": "Senior Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8333679",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-10-30",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8333690",
    "company": "Intercom",
    "title": "Senior Forward Deployed Engineer",
@@ -4676,6 +4768,21 @@
    "location": "San Francisco, California",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-10-30",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8333679",
+   "company": "Intercom",
+   "title": "Senior Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8333679",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
    ],
    "early": "no",
    "years": null,
@@ -5369,21 +5476,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5454673008",
-   "company": "Anthropic",
-   "title": "Applied AI Engineer, Startups (Physical AI)",
-   "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
-   "location": "San Francisco, CA",
-   "places": [
-    "San Francisco Bay Area"
-   ],
-   "early": "no",
-   "years": 4,
-   "posted": "2026-10-15",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:decagon:63face0d-b26a-4ea7-b03d-2fa842013063",
    "company": "Decagon",
    "title": "Agent Product Manager",
@@ -5638,21 +5730,6 @@
    ],
    "early": "no",
    "years": 2,
-   "posted": "2026-10-11",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:nooks:468e2c1c-5f5c-4b72-bfd0-d7d1772ac409",
-   "company": "Nooks",
-   "title": "Solutions Engineer, EMEA",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/nooks/468e2c1c-5f5c-4b72-bfd0-d7d1772ac409",
-   "location": "Ireland; Dublin | Ireland",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "unstated",
-   "years": null,
    "posted": "2026-10-11",
    "firstSeen": "2026-12-21"
   },
@@ -6417,51 +6494,6 @@
    ],
    "early": "no",
    "years": 5,
-   "posted": "2026-09-23",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:nooks:4d8f6468-60b8-4fd3-a05d-6ff5dae3d2c1",
-   "company": "Nooks",
-   "title": "Solutions Engineer, Commercial Sales",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/nooks/4d8f6468-60b8-4fd3-a05d-6ff5dae3d2c1",
-   "location": "United States (Any Time Zone)",
-   "places": [
-    "Elsewhere in the US"
-   ],
-   "early": "unstated",
-   "years": null,
-   "posted": "2026-09-23",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:nooks:51d0a315-3ab0-4fb4-bd8a-a16cb45afa9e",
-   "company": "Nooks",
-   "title": "Solutions Engineer, Enterprise Sales",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/nooks/51d0a315-3ab0-4fb4-bd8a-a16cb45afa9e",
-   "location": "United States (Any Time Zone)",
-   "places": [
-    "Elsewhere in the US"
-   ],
-   "early": "unstated",
-   "years": null,
-   "posted": "2026-09-23",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:nooks:c05a4094-e309-4607-a07f-8883380cb652",
-   "company": "Nooks",
-   "title": "Solutions Engineer, Mid-Market Sales",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/nooks/c05a4094-e309-4607-a07f-8883380cb652",
-   "location": "United States (Any Time Zone)",
-   "places": [
-    "Elsewhere in the US"
-   ],
-   "early": "unstated",
-   "years": null,
    "posted": "2026-09-23",
    "firstSeen": "2026-12-21"
   },
@@ -7570,21 +7602,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8122767",
-   "company": "Intercom",
-   "title": "Senior Solutions Engineer",
-   "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8122767",
-   "location": "San Francisco, California",
-   "places": [
-    "San Francisco Bay Area"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-08-26",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8144761",
    "company": "Intercom",
    "title": "Senior Solutions Engineer",
@@ -7593,6 +7610,21 @@
    "location": "Chicago, Illinois",
    "places": [
     "Chicago"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-08-26",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8122767",
+   "company": "Intercom",
+   "title": "Senior Solutions Engineer",
+   "kind": "Solutions",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8122767",
+   "location": "San Francisco, California",
+   "places": [
+    "San Francisco Bay Area"
    ],
    "early": "no",
    "years": 5,
@@ -7798,21 +7830,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8140302",
-   "company": "Intercom",
-   "title": "Senior AI Deployment Consultant",
-   "kind": "Deployment",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8140302",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-08-18",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8128393",
    "company": "Intercom",
    "title": "Senior AI Deployment Consultant",
@@ -7821,6 +7838,21 @@
    "location": "San Francisco, California",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-08-18",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8140302",
+   "company": "Intercom",
+   "title": "Senior AI Deployment Consultant",
+   "kind": "Deployment",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8140302",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
    ],
    "early": "no",
    "years": 5,
@@ -8275,12 +8307,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8094884",
+   "id": "greenhouse:intercom:8081923",
    "company": "Intercom",
    "title": "Senior AI Deployment Consultant",
    "kind": "Deployment",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8094884",
-   "location": "London, England",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8081923",
+   "location": "Dublin, Ireland",
    "places": [
     "Outside the US"
    ],
@@ -8290,12 +8322,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8081923",
+   "id": "greenhouse:intercom:8094884",
    "company": "Intercom",
    "title": "Senior AI Deployment Consultant",
    "kind": "Deployment",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8081923",
-   "location": "Dublin, Ireland",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8094884",
+   "location": "London, England",
    "places": [
     "Outside the US"
    ],
