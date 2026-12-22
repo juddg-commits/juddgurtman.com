@@ -43,6 +43,19 @@ Every push to `main` runs `.github/workflows/deploy.yml`: install, the bot's off
 
 Judd Bot deploys separately: `cd bot && npx wrangler@4 deploy`. Its facts file is bundled into the Worker, so a change to `bot/facts.md` needs a redeploy.
 
+## Deployment monitor
+
+`monitor/` collects open deployment roles and AI news. Every two hours `.github/workflows/monitor.yml` runs `monitor/collect.mjs`, which reads the public job boards of the companies in `monitor/companies.json` (Ashby, Greenhouse and Lever) and the feeds in `monitor/feeds.json`, and commits what it found to the `monitor-data` branch:
+
+| File | What's in it |
+|---|---|
+| `roles.json` | Every open role whose title is forward deployed, deployment, solutions or operations work, with where it is and whether it's open to a new graduate |
+| `news.json` | The last 21 days of stories about AI agents, deployment, funding, evals and jobs |
+| `history.json` | One row of counts per day |
+| `status.json` | When it last ran, and which boards and feeds it could read |
+
+The rules for which titles and stories count are in `monitor/lib.mjs`, with tests: `node --test monitor/lib.test.mjs`. To run it by hand: `node monitor/collect.mjs --out <folder>`. Pushes to `monitor-data` don't deploy the site.
+
 ## Rules
 
 - Every AI result on the site comes from a measured run, and each case study says which run or replay.

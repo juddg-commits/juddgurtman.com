@@ -1,0 +1,22 @@
+[
+  ["TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"],
+  ["The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"],
+  ["Ars Technica", "https://arstechnica.com/ai/feed/"],
+  ["MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"],
+  ["Wired", "https://www.wired.com/feed/tag/ai/latest/rss"],
+  ["The Register", "https://www.theregister.com/software/ai_ml/headlines.atom"],
+  ["The Decoder", "https://the-decoder.com/feed/"],
+  ["SiliconANGLE", "https://siliconangle.com/category/ai/feed/"],
+  ["Crunchbase News", "https://news.crunchbase.com/sections/ai/feed/"],
+  ["InfoQ", "https://feed.infoq.com/ai-ml-data-eng/"],
+  ["OpenAI", "https://openai.com/news/rss.xml"],
+  ["Google", "https://blog.google/technology/ai/rss/"],
+  ["GitHub", "https://github.blog/ai-and-ml/feed/"],
+  ["Cloudflare", "https://blog.cloudflare.com/tag/ai/rss/"],
+  ["Palantir", "https://blog.palantir.com/feed"],
+  ["Sequoia", "https://www.sequoiacap.com/feed/"],
+  ["Latent Space", "https://www.latent.space/feed"],
+  ["Simon Willison", "https://simonwillison.net/atom/everything/"],
+  ["The Pragmatic Engineer", "https://newsletter.pragmaticengineer.com/feed"],
+  ["Import AI", "https://importai.substack.com/feed"]
+]
