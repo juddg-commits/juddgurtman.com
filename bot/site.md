@@ -47,6 +47,11 @@ A lead router on Palantir Foundry, and how I tested it Oct 2026 Six scored runs,
 Work
 The Year of AI is one project at a time, shipped in public, each with a write-up of what broke. Every number below came from a measured run, and each case study says which one.
 AI projects
+Dec 2026 AI agents · TypeScript · sealed tests
+Catering quote tool (prototype)
+A prototype for a multi-location restaurant group. It reads a catering inquiry, prices it from the published menu, applies the business's rules and drafts a reply for a person to approve. I directed AI agents to build and test it. All test data was invented, and nobody at the restaurants has used it yet.
+Partner's final sealed test, one run: 40 / 40
+The two sealed tests before it: 33 / 36, 38 / 40
 Oct 2026 Ontology · AIP Logic · AIP Evals · Workshop · TypeScript · Claude
 Lead router on Palantir Foundry
 A lead router for a made-up plumbing and heating shop. A classifier labels each lead by category, urgency and safety hazard, a drafting step writes a reply from the shop's own records, and every draft waits in a queue for a person to approve, edit or reject. The data is fictional, and nothing is sent.
@@ -403,6 +408,8 @@ Bosq, Aspen (Michelin-starred restaurant) · Food runner and server support Summ
 Labor for a Neighbor, Aspen · Founder Summer 2024
 - Started and ran a window washing, yard work and hauling service: 20 to 40 customers in one summer with a crew of 3 to 5.
 Projects
+Catering quote tool · AI agents, TypeScript Dec 2026
+- Directed AI agents to build and test a catering quote tool for a multi-location restaurant group (prototype, invented data): scored 40 of 40 on a partner's final sealed test, after 33 of 36 and 38 of 40.
 Lead router on Palantir Foundry · Ontology, AIP Logic, AIP Evals, Workshop, TypeScript, Claude Oct 2026
 - Built a lead router for a sample plumbing business: it classifies each lead, drafts a reply from customer, price and schedule records, and queues it for a person to approve, edit or reject. The classifier names the hazard, and code writes the safety steps.
 - Tested my SQL safety rule on blind leads written by a separate session: it caught 6 of 12 real hazards while the classifier got all 72 calls right, so I made the rule flag-only. No safety lead has missed its safety opening on any run.

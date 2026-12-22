@@ -18,6 +18,18 @@ const repo = "https://github.com/juddg-commits/year-of-ai/tree/main/apps";
 
 export const aiProjects: Project[] = [
   {
+    title: "Catering quote tool (prototype)",
+    when: "Dec 2026",
+    stack: "AI agents · TypeScript · sealed tests",
+    summary:
+      "A prototype for a multi-location restaurant group. It reads a catering inquiry, prices it from the published menu, applies the business's rules and drafts a reply for a person to approve. I directed AI agents to build and test it. All test data was invented, and nobody at the restaurants has used it yet.",
+    results: [
+      { label: "Partner's final sealed test, one run", value: "40 / 40" },
+      { label: "The two sealed tests before it", value: "33 / 36, 38 / 40" },
+    ],
+    links: [],
+  },
+  {
     slug: "lead-router",
     title: "Lead router on Palantir Foundry",
     when: "Oct 2026",
