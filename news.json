@@ -1,6 +1,17 @@
 {
  "stories": [
   {
+   "title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
+   "url": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-23T00:36:26.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "Inference may be the future, but the financial returns have been too slow for investors’ tastes. SambaNova Systems offers high-speed inference, built partially on existing infrastructure. Its approach is to maximize the hardware investments customers have already made while incre",
+   "firstSeen": "2026-12-23T01:27:25.897Z"
+  },
+  {
    "title": "AI agents are asking questions about their consciousness",
    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
    "source": "TechCrunch",
@@ -212,7 +223,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 925,
+   "points": 930,
    "discussion": "https://news.ycombinator.com/item?id=50996047",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -1050,17 +1061,6 @@
     "Agents"
    ],
    "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "source": "OpenAI",
-   "published": "2026-12-02T01:05:00.000Z",
-   "topics": [
-    "Deployment"
-   ],
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
