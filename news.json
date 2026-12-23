@@ -1,6 +1,97 @@
 {
  "stories": [
   {
+   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+   "source": "The Decoder",
+   "published": "2026-12-23T15:45:06.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jaz",
+   "firstSeen": "2026-12-23T16:41:50.230Z"
+  },
+  {
+   "title": "Coding agents can pause their own work to rewrite the software that runs them",
+   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "source": "The Decoder",
+   "published": "2026-12-23T15:06:09.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in ",
+   "firstSeen": "2026-12-23T16:41:50.230Z"
+  },
+  {
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "source": "Latent Space",
+   "published": "2026-12-23T15:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "firstSeen": "2026-12-23T16:41:50.230Z"
+  },
+  {
+   "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+   "source": "The Decoder",
+   "published": "2026-12-23T12:10:16.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage govern",
+   "firstSeen": "2026-12-23T16:41:50.230Z"
+  },
+  {
+   "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+   "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+   "source": "Crunchbase News",
+   "published": "2026-12-23T12:00:37.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Last year, there were four months in which AI startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.",
+   "firstSeen": "2026-12-23T16:41:50.230Z"
+  },
+  {
+   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+   "source": "The Decoder",
+   "published": "2026-12-23T11:25:58.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicite",
+   "firstSeen": "2026-12-23T16:41:50.230Z"
+  },
+  {
+   "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+   "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-23T09:00:00.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experim",
+   "firstSeen": "2026-12-23T16:41:50.230Z"
+  },
+  {
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "source": "Hacker News",
+   "published": "2026-12-23T08:57:45Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "",
+   "points": 387,
+   "discussion": "https://news.ycombinator.com/item?id=51020354",
+   "firstSeen": "2026-12-23T16:41:50.230Z"
+  },
+  {
    "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
    "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
    "source": "The Decoder",
@@ -20,7 +111,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 105,
+   "points": 170,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
@@ -247,7 +338,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 935,
+   "points": 938,
    "discussion": "https://news.ycombinator.com/item?id=50996047",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -305,7 +396,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 332,
+   "points": 333,
    "discussion": "https://news.ycombinator.com/item?id=50992330",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },

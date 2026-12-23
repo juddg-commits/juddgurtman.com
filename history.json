@@ -53,22 +53,22 @@
   "companies": 70,
   "earlyCareer": 40,
   "byKind": {
-   "Forward deployed": 303,
+   "Forward deployed": 304,
    "Operations": 63,
    "Solutions": 356,
-   "Deployment": 84
+   "Deployment": 83
   },
   "byPlace": {
    "San Francisco Bay Area": 273,
    "New York": 270,
-   "Outside the US": 318,
+   "Outside the US": 316,
+   "Chicago": 22,
    "Remote (US)": 68,
-   "Chicago": 21,
    "Elsewhere in the US": 58
   },
   "boardsRead": 89,
   "boardsFailed": 0,
-  "opened": 3,
-  "closed": 0
+  "opened": 7,
+  "closed": 4
  }
 ]
