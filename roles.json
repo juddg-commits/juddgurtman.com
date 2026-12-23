@@ -32,6 +32,38 @@
    "firstSeen": "2026-12-22"
   },
   {
+   "id": "ashby:serval:cdb273c1-5e82-483b-ad4e-625796fc8c0a",
+   "company": "Serval",
+   "title": "Solutions Engineering Leader, Enterprise",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/Serval/cdb273c1-5e82-483b-ad4e-625796fc8c0a",
+   "location": "San Francisco; New York; Austin",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 7,
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "ashby:serval:4009a80d-9b5b-4a54-98f4-388f73e4f215",
+   "company": "Serval",
+   "title": "Solutions Engineering Leader, Mid-Market",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/Serval/4009a80d-9b5b-4a54-98f4-388f73e4f215",
+   "location": "San Francisco; New York; Austin",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-23"
+  },
+  {
    "id": "greenhouse:anthropic:5472099008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Financial Institutions (FSI)",
@@ -62,6 +94,22 @@
    "years": 8,
    "posted": "2026-12-22",
    "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "greenhouse:anthropic:5518785008",
+   "company": "Anthropic",
+   "title": "Head of Strategy & Operations, Hiring Programs",
+   "kind": "Operations",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "ashby:happyrobot.ai:1381c729-5d21-4345-94b8-08ba4a37063a",
@@ -7958,12 +8006,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5391021008",
+   "id": "greenhouse:anthropic:5391016008",
    "company": "Anthropic",
    "title": "Forward Deployed Engineer",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
-   "location": "Paris, France",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
+   "location": "Munich, Germany",
    "places": [
     "Outside the US"
    ],
@@ -7973,12 +8021,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5391016008",
+   "id": "greenhouse:anthropic:5391021008",
    "company": "Anthropic",
    "title": "Forward Deployed Engineer",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
-   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
+   "location": "Paris, France",
    "places": [
     "Outside the US"
    ],

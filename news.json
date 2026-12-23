@@ -1,6 +1,30 @@
 {
  "stories": [
   {
+   "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+   "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+   "source": "The Decoder",
+   "published": "2026-12-23T08:35:56.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the c",
+   "firstSeen": "2026-12-23T08:52:03.424Z"
+  },
+  {
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "source": "Hacker News",
+   "published": "2026-12-23T06:40:37Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "",
+   "points": 105,
+   "discussion": "https://news.ycombinator.com/item?id=51019266",
+   "firstSeen": "2026-12-23T08:52:03.424Z"
+  },
+  {
    "title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
    "url": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
    "source": "SiliconANGLE",
@@ -223,7 +247,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 930,
+   "points": 935,
    "discussion": "https://news.ycombinator.com/item?id=50996047",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -281,7 +305,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 331,
+   "points": 332,
    "discussion": "https://news.ycombinator.com/item?id=50992330",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -327,7 +351,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 191,
+   "points": 192,
    "discussion": "https://news.ycombinator.com/item?id=50984133",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -384,7 +408,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 116,
+   "points": 117,
    "discussion": "https://news.ycombinator.com/item?id=50967147",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
