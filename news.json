@@ -1,6 +1,28 @@
 {
  "stories": [
   {
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "source": "The Decoder",
+   "published": "2026-12-23T20:23:10.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent thei",
+   "firstSeen": "2026-12-23T21:58:22.227Z"
+  },
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch",
+   "published": "2026-12-23T18:51:10.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "firstSeen": "2026-12-23T21:58:22.227Z"
+  },
+  {
    "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
    "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
    "source": "The Decoder",
@@ -87,7 +109,7 @@
     "Evals"
    ],
    "summary": "",
-   "points": 387,
+   "points": 505,
    "discussion": "https://news.ycombinator.com/item?id=51020354",
    "firstSeen": "2026-12-23T16:41:50.230Z"
   },
@@ -111,7 +133,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 170,
+   "points": 197,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
@@ -338,7 +360,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 938,
+   "points": 941,
    "discussion": "https://news.ycombinator.com/item?id=50996047",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -396,7 +418,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 333,
+   "points": 334,
    "discussion": "https://news.ycombinator.com/item?id=50992330",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -442,7 +464,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 192,
+   "points": 193,
    "discussion": "https://news.ycombinator.com/item?id=50984133",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -1165,17 +1187,6 @@
     "Deployment"
    ],
    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "How Ramp builds with AI",
-   "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-   "source": "The Pragmatic Engineer",
-   "published": "2026-12-02T16:56:36.000Z",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
