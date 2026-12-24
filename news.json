@@ -1,6 +1,17 @@
 {
  "stories": [
   {
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source": "The Verge",
+   "published": "2026-12-24T10:50:37.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even nam",
+   "firstSeen": "2026-12-24T17:48:38.323Z"
+  },
+  {
    "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
    "url": "https://latent.space/p/ainews-agent-oversight/",
    "source": "Latent Space",
@@ -43,7 +54,9 @@
     "Agents"
    ],
    "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent thei",
-   "firstSeen": "2026-12-23T21:58:22.227Z"
+   "firstSeen": "2026-12-23T21:58:22.227Z",
+   "points": 100,
+   "discussion": "https://news.ycombinator.com/item?id=51028795"
   },
   {
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -54,7 +67,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 172,
+   "points": 204,
    "discussion": "https://news.ycombinator.com/item?id=51028083",
    "firstSeen": "2026-12-24T02:42:51.333Z"
   },
@@ -167,7 +180,7 @@
     "Evals"
    ],
    "summary": "",
-   "points": 526,
+   "points": 532,
    "discussion": "https://news.ycombinator.com/item?id=51020354",
    "firstSeen": "2026-12-23T16:41:50.230Z"
   },
@@ -191,7 +204,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 222,
+   "points": 227,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
@@ -1234,17 +1247,6 @@
     "Deployment"
    ],
    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI",
-   "published": "2026-12-03T14:00:00.000Z",
-   "topics": [
-    "Deployment"
-   ],
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
