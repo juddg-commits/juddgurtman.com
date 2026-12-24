@@ -1,6 +1,17 @@
 {
  "stories": [
   {
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "url": "https://latent.space/p/ainews-agent-oversight/",
+   "source": "Latent Space",
+   "published": "2026-12-24T08:09:05.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+   "firstSeen": "2026-12-24T10:33:44.746Z"
+  },
+  {
    "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
    "url": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
    "source": "SiliconANGLE",
@@ -43,7 +54,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 121,
+   "points": 172,
    "discussion": "https://news.ycombinator.com/item?id=51028083",
    "firstSeen": "2026-12-24T02:42:51.333Z"
   },
@@ -57,6 +68,17 @@
    ],
    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
    "firstSeen": "2026-12-23T21:58:22.227Z"
+  },
+  {
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "source": "TechCrunch",
+   "published": "2026-12-23T18:12:10.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "firstSeen": "2026-12-24T10:33:44.746Z"
   },
   {
    "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
@@ -145,7 +167,7 @@
     "Evals"
    ],
    "summary": "",
-   "points": 516,
+   "points": 526,
    "discussion": "https://news.ycombinator.com/item?id=51020354",
    "firstSeen": "2026-12-23T16:41:50.230Z"
   },
@@ -169,7 +191,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 207,
+   "points": 222,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
@@ -396,7 +418,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 941,
+   "points": 943,
    "discussion": "https://news.ycombinator.com/item?id=50996047",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
@@ -500,7 +522,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 193,
+   "points": 194,
    "discussion": "https://news.ycombinator.com/item?id=50984133",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
