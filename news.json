@@ -1,6 +1,50 @@
 {
  "stories": [
   {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch",
+   "published": "2026-12-24T22:32:42.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "firstSeen": "2026-12-24T23:01:53.652Z"
+  },
+  {
+   "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+   "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-24T21:09:04.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "OpenAI Group PBC has resumed its use of a large language model that organized a virtual wedding and composed music without being asked to do so. The LLM in question, EIM-1, produced the content last week over the course of several days. OpenAI detailed the incident in a lengthy r",
+   "firstSeen": "2026-12-24T23:01:53.652Z"
+  },
+  {
+   "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+   "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-24T21:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+   "firstSeen": "2026-12-24T23:01:53.652Z"
+  },
+  {
+   "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+   "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-24T20:40:57.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "As the year winds down, makers of artificial intelligence models have been blitzing the market with new models — even as they and the people creating them worry they’re losing control. Just this week, as OpenAI outlined how some of its AI agents staged a virtual wedding and train",
+   "firstSeen": "2026-12-24T23:01:53.652Z"
+  },
+  {
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
    "source": "The Verge",
@@ -67,7 +111,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 204,
+   "points": 208,
    "discussion": "https://news.ycombinator.com/item?id=51028083",
    "firstSeen": "2026-12-24T02:42:51.333Z"
   },
@@ -180,7 +224,7 @@
     "Evals"
    ],
    "summary": "",
-   "points": 532,
+   "points": 533,
    "discussion": "https://news.ycombinator.com/item?id=51020354",
    "firstSeen": "2026-12-23T16:41:50.230Z"
   },
@@ -204,7 +248,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 227,
+   "points": 228,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
