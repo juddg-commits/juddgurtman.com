@@ -1,6 +1,41 @@
 {
  "stories": [
   {
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "source": "The Decoder",
+   "published": "2026-12-25T10:15:53.000Z",
+   "topics": [
+    "Agents",
+    "Evals"
+   ],
+   "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a ",
+   "firstSeen": "2026-12-25T10:43:00.650Z"
+  },
+  {
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "source": "The Decoder",
+   "published": "2026-12-25T08:00:10.000Z",
+   "topics": [
+    "Agents",
+    "Evals"
+   ],
+   "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing informa",
+   "firstSeen": "2026-12-25T10:43:00.650Z"
+  },
+  {
+   "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+   "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-25T06:06:00.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires",
+   "firstSeen": "2026-12-25T10:43:00.650Z"
+  },
+  {
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
    "source": "TechCrunch",
@@ -99,7 +134,7 @@
    ],
    "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent thei",
    "firstSeen": "2026-12-23T21:58:22.227Z",
-   "points": 100,
+   "points": 102,
    "discussion": "https://news.ycombinator.com/item?id=51028795"
   },
   {
@@ -111,7 +146,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 212,
+   "points": 214,
    "discussion": "https://news.ycombinator.com/item?id=51028083",
    "firstSeen": "2026-12-24T02:42:51.333Z"
   },
@@ -224,7 +259,7 @@
     "Evals"
    ],
    "summary": "",
-   "points": 533,
+   "points": 536,
    "discussion": "https://news.ycombinator.com/item?id=51020354",
    "firstSeen": "2026-12-23T16:41:50.230Z"
   },
@@ -248,7 +283,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 228,
+   "points": 230,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
@@ -475,7 +510,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 943,
+   "points": 944,
    "discussion": "https://news.ycombinator.com/item?id=50996047",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   },
