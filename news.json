@@ -1,6 +1,28 @@
 {
  "stories": [
   {
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "source": "The Decoder",
+   "published": "2026-12-25T19:35:47.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a sing",
+   "firstSeen": "2026-12-25T23:00:40.852Z"
+  },
+  {
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "source": "The Decoder",
+   "published": "2026-12-25T18:45:28.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI",
+   "firstSeen": "2026-12-25T23:00:40.852Z"
+  },
+  {
    "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
    "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
    "source": "The Decoder",
@@ -146,7 +168,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 216,
+   "points": 217,
    "discussion": "https://news.ycombinator.com/item?id=51028083",
    "firstSeen": "2026-12-24T02:42:51.333Z"
   },
@@ -283,7 +305,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 231,
+   "points": 232,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
