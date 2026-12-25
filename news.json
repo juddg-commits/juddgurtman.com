@@ -146,7 +146,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 214,
+   "points": 216,
    "discussion": "https://news.ycombinator.com/item?id=51028083",
    "firstSeen": "2026-12-24T02:42:51.333Z"
   },
@@ -259,7 +259,7 @@
     "Evals"
    ],
    "summary": "",
-   "points": 536,
+   "points": 537,
    "discussion": "https://news.ycombinator.com/item?id=51020354",
    "firstSeen": "2026-12-23T16:41:50.230Z"
   },
@@ -283,7 +283,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 230,
+   "points": 231,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
@@ -1315,17 +1315,6 @@
     "Deployment"
    ],
    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "Expanding AI access for California’s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "source": "OpenAI",
-   "published": "2026-12-04T16:00:00.000Z",
-   "topics": [
-    "Deployment"
-   ],
-   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
