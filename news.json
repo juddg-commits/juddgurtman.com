@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source": "Hacker News",
+   "published": "2026-12-26T15:20:23Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "",
+   "points": 117,
+   "discussion": "https://news.ycombinator.com/item?id=51062008",
+   "firstSeen": "2026-12-26T16:28:21.038Z"
+  },
+  {
    "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
    "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
    "source": "The Decoder",
@@ -53,7 +66,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 100,
+   "points": 110,
    "discussion": "https://news.ycombinator.com/item?id=51055600",
    "firstSeen": "2026-12-26T10:12:00.064Z"
   },
@@ -338,7 +351,7 @@
     "Evals"
    ],
    "summary": "",
-   "points": 537,
+   "points": 539,
    "discussion": "https://news.ycombinator.com/item?id=51020354",
    "firstSeen": "2026-12-23T16:41:50.230Z"
   },
