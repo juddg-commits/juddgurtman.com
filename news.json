@@ -1,6 +1,63 @@
 {
  "stories": [
   {
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "source": "The Decoder",
+   "published": "2026-12-26T09:34:32.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Ant",
+   "firstSeen": "2026-12-26T10:12:00.064Z"
+  },
+  {
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "source": "The Decoder",
+   "published": "2026-12-26T09:34:13.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+   "firstSeen": "2026-12-26T10:12:00.064Z"
+  },
+  {
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "source": "The Decoder",
+   "published": "2026-12-26T08:12:33.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble ",
+   "firstSeen": "2026-12-26T10:12:00.064Z"
+  },
+  {
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source": "Simon Willison",
+   "published": "2026-12-26T05:10:47.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the m",
+   "firstSeen": "2026-12-26T10:12:00.064Z"
+  },
+  {
+   "title": "Bash is the only tool a coding agent needs",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "source": "Hacker News",
+   "published": "2026-12-26T00:25:10Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "",
+   "points": 100,
+   "discussion": "https://news.ycombinator.com/item?id=51055600",
+   "firstSeen": "2026-12-26T10:12:00.064Z"
+  },
+  {
    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
    "source": "The Decoder",
@@ -168,7 +225,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 217,
+   "points": 218,
    "discussion": "https://news.ycombinator.com/item?id=51028083",
    "firstSeen": "2026-12-24T02:42:51.333Z"
   },
@@ -1326,17 +1383,6 @@
     "Evals"
    ],
    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "source": "OpenAI",
-   "published": "2026-12-05T09:00:00.000Z",
-   "topics": [
-    "Deployment"
-   ],
-   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
