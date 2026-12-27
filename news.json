@@ -1,6 +1,28 @@
 {
  "stories": [
   {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "published": "2026-12-27T19:32:22.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "firstSeen": "2026-12-27T20:43:32.393Z"
+  },
+  {
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "source": "The Decoder",
+   "published": "2026-12-27T18:35:03.000Z",
+   "topics": [
+    "Deployment"
+   ],
+   "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to q",
+   "firstSeen": "2026-12-27T20:43:32.393Z"
+  },
+  {
    "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
    "url": "https://latent.space/p/goodfire-2/",
    "source": "Latent Space",
@@ -20,7 +42,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 263,
+   "points": 271,
    "discussion": "https://news.ycombinator.com/item?id=51062008",
    "firstSeen": "2026-12-26T16:28:21.038Z"
   },
@@ -362,7 +384,7 @@
     "Evals"
    ],
    "summary": "",
-   "points": 540,
+   "points": 541,
    "discussion": "https://news.ycombinator.com/item?id=51020354",
    "firstSeen": "2026-12-23T16:41:50.230Z"
   },

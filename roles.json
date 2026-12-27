@@ -1,6 +1,21 @@
 {
  "roles": [
   {
+   "id": "greenhouse:intercom:8508889",
+   "company": "Intercom",
+   "title": "Senior Forward Deployed Data Scientist",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8508889",
+   "location": "Sydney, Australia",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-27",
+   "firstSeen": "2026-12-27"
+  },
+  {
    "id": "greenhouse:scaleai:4767076005",
    "company": "Scale AI",
    "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
@@ -125,21 +140,6 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse:intercom:8511092",
-   "company": "Intercom",
-   "title": "Staff Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511092",
-   "location": "New York, New York",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-23"
-  },
-  {
    "id": "greenhouse:intercom:8511095",
    "company": "Intercom",
    "title": "Staff Forward Deployed Engineer",
@@ -148,6 +148,21 @@
    "location": "San Francisco, California",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "greenhouse:intercom:8511092",
+   "company": "Intercom",
+   "title": "Staff Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511092",
+   "location": "New York, New York",
+   "places": [
+    "New York"
    ],
    "early": "no",
    "years": null,
@@ -2494,21 +2509,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8437871",
-   "company": "Intercom",
-   "title": "Staff Forward Deployed Product Manager",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
-   "location": "New York, New York",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8437896",
    "company": "Intercom",
    "title": "Staff Forward Deployed Product Manager",
@@ -2517,6 +2517,21 @@
    "location": "Chicago, Illinois",
    "places": [
     "Chicago"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-02",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8437871",
+   "company": "Intercom",
+   "title": "Staff Forward Deployed Product Manager",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
+   "location": "New York, New York",
+   "places": [
+    "New York"
    ],
    "early": "no",
    "years": null,
