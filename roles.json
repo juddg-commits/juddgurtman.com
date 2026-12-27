@@ -1,6 +1,54 @@
 {
  "roles": [
   {
+   "id": "greenhouse:scaleai:4767076005",
+   "company": "Scale AI",
+   "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
+   "kind": "Operations",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767076005",
+   "location": "San Francisco, CA; New York, NY",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 2,
+   "posted": "2026-12-26",
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "greenhouse:scaleai:4767074005",
+   "company": "Scale AI",
+   "title": "Strategic Projects Lead, Scientific Superintelligence",
+   "kind": "Operations",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767074005",
+   "location": "San Francisco, CA; New York, NY",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 1,
+   "posted": "2026-12-26",
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "greenhouse:scaleai:4767068005",
+   "company": "Scale AI",
+   "title": "Strategic Projects Lead, Superintelligence",
+   "kind": "Operations",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767068005",
+   "location": "San Francisco, CA; New York, NY",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 2,
+   "posted": "2026-12-26",
+   "firstSeen": "2026-12-27"
+  },
+  {
    "id": "greenhouse:intercom:8508873",
    "company": "Intercom",
    "title": "Staff Forward Deployed Product Manager",
