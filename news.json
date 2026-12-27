@@ -1,6 +1,17 @@
 {
  "stories": [
   {
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "url": "https://latent.space/p/goodfire-2/",
+   "source": "Latent Space",
+   "published": "2026-12-26T23:44:20.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+   "firstSeen": "2026-12-27T00:54:10.787Z"
+  },
+  {
    "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
    "source": "Hacker News",
@@ -9,7 +20,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 234,
+   "points": 248,
    "discussion": "https://news.ycombinator.com/item?id=51062008",
    "firstSeen": "2026-12-26T16:28:21.038Z"
   },
@@ -66,7 +77,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 112,
+   "points": 114,
    "discussion": "https://news.ycombinator.com/item?id=51055600",
    "firstSeen": "2026-12-26T10:12:00.064Z"
   },
@@ -238,7 +249,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 219,
+   "points": 220,
    "discussion": "https://news.ycombinator.com/item?id=51028083",
    "firstSeen": "2026-12-24T02:42:51.333Z"
   },
@@ -375,7 +386,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 233,
+   "points": 234,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
