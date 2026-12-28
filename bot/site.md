@@ -427,13 +427,13 @@ I decide what to build and check the results. AI coding agents, mainly Claude Co
 Lead router on Palantir Foundry · AIP Logic, Evals, Ontology; prototype for a made-up plumbing shop · Oct 2026
 - A workflow that sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's customer, price and schedule records, and holds it for a person to approve, edit or reject. Nothing is sent.
 - Traced false safety warnings to their root cause: my own keyword rule, not the AI. On 24 blind leads the rule caught 6 of 12 hazards and the AI caught all 12, so I cut it back to a flag for a person.
-- Over 56 test leads drafted 3 times each, drafts with a false warning fell from 15 to 0 and all 48 hazard drafts kept their safety steps. Edits must too: my first check missed all 64 that cut or swapped them, the new one gets 144 of 144 right.
+- Over 56 test leads drafted 3 times each, drafts with a false warning fell from 15 to 0 and all 48 hazard drafts kept their safety steps. My first check on edits missed 64 that cut or swapped those steps; the new one gets all 144 test edits right.
 Catering quote tool · joint prototype with a friend; made-up inquiries, no restaurant has used it · Dec 2026
 - Automates the first draft of a catering quote: reads the inquiry, prices it from the menu, checks the business's published rules (minimums, closed days, delivery area) and leaves the reply for a person to approve.
 - Read 33 of 36, 38 of 40, then 40 of 40 new messages right on my friend's blind tests (type, headcount and date, not price or food). Most early misses were fixed rules overruling a correct AI reading; now code checks the words the AI relied on.
 Code fixer · Python, Claude API, Docker · Oct 2026
 - Fixes a small Python repo's bug on a copy, runs its tests in a container with no network, and hands back a patch.
-- On 10 held-out bugs (6 from GitHub, fixed there after the model's training data ended), 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each. For 5 of the 6, all 4,141 test inputs gave the maintainers' result.
+- On 10 held-out bugs (6 from GitHub, fixed there after the model's training cutoff), all 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each. 5 of the 6 GitHub fixes matched the maintainers' on every input I tried.
 Skills and interests
 Data: SQL, Python (pandas, REST APIs), Excel, Power BI (model validation), Salesforce (reports)
 AI: Palantir Foundry, Claude API (tool use, structured outputs), LLM evals, Claude Code, Git

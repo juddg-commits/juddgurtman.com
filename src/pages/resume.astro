@@ -32,7 +32,7 @@ const projects = [
     points: [
       "A workflow that sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's customer, price and schedule records, and holds it for a person to approve, edit or reject. Nothing is sent.",
       "Traced false safety warnings to their root cause: my own keyword rule, not the AI. On 24 blind leads the rule caught 6 of 12 hazards and the AI caught all 12, so I cut it back to a flag for a person.",
-      "Over 56 test leads drafted 3 times each, drafts with a false warning fell from 15 to 0 and all 48 hazard drafts kept their safety steps. Edits must too: my first check missed all 64 that cut or swapped them, the new one gets 144 of 144 right.",
+      "Over 56 test leads drafted 3 times each, drafts with a false warning fell from 15 to 0 and all 48 hazard drafts kept their safety steps. My first check on edits missed 64 that cut or swapped those steps; the new one gets all 144 test edits right.",
     ],
   },
   {
@@ -46,7 +46,7 @@ const projects = [
     name: "Code fixer", href: "https://juddgurtman.com/work/code-fixer/", note: "Python, Claude API, Docker", when: "Oct 2026",
     points: [
       "Fixes a small Python repo's bug on a copy, runs its tests in a container with no network, and hands back a patch.",
-      "On 10 held-out bugs (6 from GitHub, fixed there after the model's training data ended), 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each. For 5 of the 6, all 4,141 test inputs gave the maintainers' result.",
+      "On 10 held-out bugs (6 from GitHub, fixed there after the model's training cutoff), all 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each. 5 of the 6 GitHub fixes matched the maintainers' on every input I tried.",
     ],
   },
 ];
