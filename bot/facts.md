@@ -125,14 +125,14 @@ Judd Bot answers questions about Judd Gurtman on juddgurtman.com only from this 
 | C2 | Its game layer (XP, levels, quests) rewards only what's in your logs, so a tap can never mint progress. | https://github.com/juddg-commits/year-of-ai/tree/main/apps/health-coach |
 | C3 | Judd tests it with a simulated user: ten days, 27 messages, then 13 automatic checks on what the coach said and saved. The first run scored 7 of 13 and cost $2.07. Of the last 5 runs, 3 scored 13 of 13 (the other two scored 12 and 9), and a full run cost $1.23 to $1.35. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/health-coach/DESIGN.md |
 | C4 | The simulation caught the coach telling the user "Logged" when nothing was saved. The app now checks that in code and asks the model once to make the call. | https://github.com/juddg-commits/year-of-ai/blob/main/apps/health-coach/DESIGN.md |
-| C5 | Coach is a full-stack app, not just a chatbot: a FastAPI backend with 11 API routes, a phone web app you can install to the home screen, an agent with 7 tools, a weekly program and daily workouts returned as structured JSON, form videos from the YouTube API, and a game layer. It's about 4,600 lines of code and tests, with 40 offline tests. He built it from August to September 2026. | https://juddgurtman.com/work/coach/ |
+| C5 | Coach is a full-stack app, not just a chatbot: a FastAPI backend with 11 API routes, a phone web app you can install to the home screen, an agent with 7 tools, a weekly program and daily workouts returned as structured JSON, form videos from the YouTube API, and a game layer. It's about 4,700 lines of code and tests, with 41 offline tests. He built it from August to September 2026. | https://juddgurtman.com/work/coach/ |
 
 **Data projects**
 
 | ID | Fact | Source |
 |---|---|---|
 | D1 | Fuel price volatility: 30+ years of weekly U.S. gasoline and diesel prices (26,000+ observations from the EIA). He used a rolling 12-week window because shorter windows tracked seasons and longer ones flattened the 2022 shock. | https://github.com/juddg-commits/fuel-price-volatility |
-| D2 | Movie ratings: a pipeline that pulls film data from two APIs into SQLite. The two rating sources disagree by genre: TMDb rates action, thriller and horror films 0.74 to 0.84 points higher than OMDb, while on drama and romance they're at most 0.09 apart. | https://github.com/juddg-commits/movie-ratings-analysis |
+| D2 | Movie ratings: a pipeline that pulls film data from two APIs into SQLite. On the 85 films that both TMDb and IMDb had rated, TMDb ran 0.54 points higher on average: 1.23 on horror, 0.74 on action, 0.71 on thrillers, and about even on drama. | https://github.com/juddg-commits/movie-ratings-analysis |
 
 **For fun**
 

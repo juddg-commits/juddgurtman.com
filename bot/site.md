@@ -83,7 +83,7 @@ A full-stack AI fitness app. You talk to it like a trainer and it acts: an agent
 [Image: Journey tab: level 4, XP and daily quests computed from the logs]
 Read the case study → Code ↗
 Tools the agent can call: 7
-Offline tests: 40
+Offline tests: 41
 Scorecard, run 1 → 3 of the last 5 runs: 7 → 13 of 13
 Cost of a 10-day test run, run 1 → run 16: $2.07 → $1.35
 Sept 2026 Python · Claude API · web search
@@ -121,7 +121,7 @@ Fuel price volatility
 Code ↗
 Dec 2025 Python · APIs · SQLite
 Movie ratings
-A pipeline that pulls film data from the TMDb and OMDb APIs into SQLite, then compares how the two rate each genre. They disagree most on war films (TMDb rates them 1.63 points higher) and almost agree on dramas (0.09 apart).
+A pipeline that pulls film data from the TMDb and OMDb APIs into SQLite, then compares how TMDb and IMDb rate each genre. On the 85 films both had rated, TMDb ran about half a point higher. The gap was widest on horror (1.2 points) and close to zero on drama.
 Code ↗
 For fun
 [Image: Clout Royale home base: a pixel-art mansion with upgrade stations]
@@ -140,8 +140,8 @@ A full-stack AI fitness app I designed and built. You talk to it like a trainer 
 Code ↗ Design notes and every run ↗
 Built: August to September 2026
 Stack: Python, FastAPI, Claude API (Opus), YouTube Data API, HTML/CSS/JS
-Size: About 4,600 lines of code and tests, 11 API routes
-Tested by: 40 offline tests and a 10-day simulated user, 16 runs
+Size: About 4,700 lines of code and tests, 11 API routes
+Tested by: 41 offline tests and a 10-day simulated user, 16 runs
 Built with: Claude Code, which wrote most of the code
 [Image: Coach tab: the test user reports a workout and the coach logs it with the log_workout tool]
 Coach: you report a workout in plain words; the agent calls log_workout, then answers from the numbers.

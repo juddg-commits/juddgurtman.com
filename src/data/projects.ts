@@ -54,7 +54,7 @@ export const aiProjects: Project[] = [
       "A full-stack AI fitness app. You talk to it like a trainer and it acts: an agent logs workouts, meals and weigh-ins through 7 tools and writes each day's session from the weights you actually lifted. Under it: a FastAPI backend, a phone app you can install, and a simulator that runs a fake user through ten days to test every change.",
     results: [
       { label: "Tools the agent can call", value: "7" },
-      { label: "Offline tests", value: "40" },
+      { label: "Offline tests", value: "41" },
       { label: "Scorecard, run 1 → 3 of the last 5 runs", value: "7 → 13 of 13" },
       { label: "Cost of a 10-day test run, run 1 → run 16", value: "$2.07 → $1.35" },
     ],
@@ -63,7 +63,7 @@ export const aiProjects: Project[] = [
       { src: "/images/coach-workout.jpg", alt: "Workout tab: today's session, with bench press set at 165 lb because the last logged session was 160" },
       { src: "/images/coach-journey.jpg", alt: "Journey tab: level 4, XP and daily quests computed from the logs" },
     ],
-    links: [{ label: "Code", href: `${repo}/health-coach` }],
+    links: [{ label: "Code", href: `${repo}/health-coach#readme` }],
   },
   {
     slug: "research-agent",
@@ -78,7 +78,7 @@ export const aiProjects: Project[] = [
       { label: "Invented sources, every saved run", value: "0" },
       { label: "Cost per question, first → tuned run", value: "$1.68 → $1.25" },
     ],
-    links: [{ label: "Code", href: `${repo}/research-agent` }],
+    links: [{ label: "Code", href: `${repo}/research-agent#readme` }],
   },
   {
     slug: "code-fixer",
@@ -93,7 +93,7 @@ export const aiProjects: Project[] = [
       { label: "Time per fix, held-out run", value: "43 s" },
       { label: "Eval cases, each verified before it counts", value: "29" },
     ],
-    links: [{ label: "Code", href: `${repo}/code-fixer` }],
+    links: [{ label: "Code", href: `${repo}/code-fixer#readme` }],
   },
   {
     slug: "agent-fleet",
@@ -106,7 +106,7 @@ export const aiProjects: Project[] = [
       { label: "Agents connected so far", value: "2" },
       { label: "Search cap per question", value: "4 × 3" },
     ],
-    links: [{ label: "Code", href: `${repo}/fleet-mcp` }],
+    links: [{ label: "Code", href: `${repo}/fleet-mcp#readme` }],
   },
   {
     title: "Judd Bot",
@@ -195,7 +195,7 @@ export const dataProjects: Project[] = [
     when: "Dec 2025",
     stack: "Python · APIs · SQLite",
     summary:
-      "A pipeline that pulls film data from the TMDb and OMDb APIs into SQLite, then compares how the two rate each genre. They disagree most on war films (TMDb rates them 1.63 points higher) and almost agree on dramas (0.09 apart).",
+      "A pipeline that pulls film data from the TMDb and OMDb APIs into SQLite, then compares how TMDb and IMDb rate each genre. On the 85 films both had rated, TMDb ran about half a point higher. The gap was widest on horror (1.2 points) and close to zero on drama.",
     links: [{ label: "Code", href: "https://github.com/juddg-commits/movie-ratings-analysis" }],
   },
 ];
