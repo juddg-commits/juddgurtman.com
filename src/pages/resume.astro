@@ -13,18 +13,20 @@ const contact = [
   { label: "github.com/juddg-commits", href: "https://github.com/juddg-commits" },
 ];
 const internship = [
-  "After my audit, the analytics team put disclaimers on live dashboards and flagged one for a rebuild. Across 29 KPIs on 4 dashboards I found 7 mismatches in dates, case types and definitions, and made 8 recommendations.",
+  "After my audit, the analytics team put disclaimers on live dashboards and flagged one for a rebuild.",
+  "Checked 29 KPIs across 4 dashboards (31 tabs), documented 7 mismatches in date ranges, case types and definitions, and made 8 consolidation recommendations.",
   "Took my alarming first failure-rate estimate to the process owner, learned much of it was routing working as designed, and re-sorted the outcomes into 4 types. The real rate was far lower, in line with the team's.",
   "Measured how many call records had no linked Salesforce work order, which kept outcomes from being tied to a job. Used AI to sort calls by reason and proposed a first-contact resolution metric.",
-  "Gave five presentations in six weeks, the last one to company leadership.",
+  "Compared a Power BI model with Salesforce, first on 10 sample records, then by total row count in 2 tables. My manager's review changed my verdict, and I wrote up what my first check missed.",
+  "Worked with the process owner and the analytics team; gave five presentations in six weeks, the last to leadership.",
 ];
 const jobs = [
   { name: "Labor for a Neighbor, Aspen", role: "Founder", when: "Summer 2024",
-    points: ["Started and ran my own window washing, yard work and hauling business: 20 to 40 customers, crew of 3 to 5."] },
+    points: ["Started with one neighbor's lawn and grew by referral to 20 to 40 customers in one summer of yard work, window washing and hauling. Scheduled a crew of 3 to 5 in Excel."] },
   { name: "Jay's Valet, Aspen", role: "Valet, now valet lead (part-time)", when: "2022 to present",
-    points: ["Lead shifts at events that need anywhere from 2 or 3 valets to more than 10."] },
+    points: ["Lead shifts at events that need anywhere from 2 or 3 valets to more than 10. When we're short, it's on me to find more."] },
   { name: "Bosq, Aspen (Michelin-starred restaurant)", role: "Food runner and server support", when: "Summer 2025",
-    points: ["Ran food and reset tables at peak service in a sold-out, reservation-only dining room."] },
+    points: ["Ran food, reset tables and prepped with the kitchen in a sold-out dining room. Learned the whole menu."] },
 ];
 const projects = [
   {
@@ -32,14 +34,8 @@ const projects = [
     points: [
       "A workflow that sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's customer, price and schedule records, and holds it for a person to approve, edit or reject. Nothing is sent.",
       "Traced false safety warnings to their root cause: my own keyword rule, not the AI. On 24 blind leads the rule caught 6 of 12 hazards and the AI caught all 12, so I cut it back to a flag for a person.",
-      "Over 56 test leads drafted 3 times each, drafts with a false warning fell from 15 to 0 and all 48 hazard drafts kept their safety steps. My first check on edits missed 64 that cut or swapped those steps; the new one gets all 144 test edits right.",
-    ],
-  },
-  {
-    name: "Catering quote tool", note: "joint prototype with a friend; made-up inquiries, no restaurant has used it", when: "Dec 2026",
-    points: [
-      "Automates the first draft of a catering quote: reads the inquiry, prices it from the menu, checks the business's published rules (minimums, closed days, delivery area) and leaves the reply for a person to approve.",
-      "Read 33 of 36, 38 of 40, then 40 of 40 new messages right on my friend's blind tests (type, headcount and date, not price or food). Most early misses were fixed rules overruling a correct AI reading; now code checks the words the AI relied on.",
+      "Over 56 test leads, 3 drafts each, drafts with a false warning fell from 15 to 0; all 48 hazard drafts kept their safety steps.",
+      "My first check on a person's edits missed 64 that cut or swapped those steps; the new one gets all 144 test edits right.",
     ],
   },
   {
@@ -70,7 +66,7 @@ const skills = [
         <p class="r-name">Judd Gurtman</p>
         <p class="r-contact">Ann Arbor, MI · Open to relocating (New York preferred) · U.S. citizen</p>
         <p class="r-contact">{contact.map((c) => <a href={c.href}>{c.label}</a>)}</p>
-        <p class="r-summary">University of Michigan senior, graduating May 2027, looking for a deployment strategist or AI deployment job: learning how a customer works, setting up AI for them and building the small tools they need. I've run my own summer service business, my internship audit led a team to put disclaimers on its live dashboards, and I put my AI tools through blind tests.</p>
+        <p class="r-summary">University of Michigan senior, graduating May 2027, looking for a deployment strategist or AI deployment job: learning how a customer works, setting up AI for them and building the small tools they need. On my own time, I've onboarded over 50 people onto Blob, an AI agent app, walking them through setup. I've also run my own summer service business.</p>
       </header>
 
       <section>

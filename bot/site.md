@@ -5,7 +5,7 @@ The text of every page on juddgurtman.com, as visitors see it. Use it like the f
 ### P1 | https://juddgurtman.com/ | Home
 
 I ran a summer service business. Now I build AI tools and publish where they break.
-I'm a University of Michigan senior looking for a deployment strategist or AI deployment job after I graduate in May 2027, New York first. I've worked with customers every year since 2022, and in summer 2024 I ran my own window washing and yard work business with 20 to 40 customers. At TrueSource, my audit led the analytics team to put disclaimers on its live dashboards. Since August I've built AI tools, including prototypes on made-up requests where every draft waits for a person. In one blind test, my own safety rule missed 6 of 12 hazards and the AI caught all 12, so I changed the rule.
+I'm a University of Michigan senior looking for a deployment strategist or AI deployment job after I graduate in May 2027, New York first. I've worked with customers every year since 2022, and in summer 2024 I ran my own window washing and yard work business with 20 to 40 of them. At TrueSource, my audit led the analytics team to put disclaimers on its live dashboards. On my own time, I've onboarded over 50 people onto Blob, an AI agent app, walking them through setup. Since August I've also built my own AI tools and published where they broke: in one blind test, my own safety rule missed 6 of 12 hazards and the AI caught all 12, so I changed the rule.
 - Resume
 - LinkedIn
 - GitHub
@@ -25,12 +25,12 @@ Mismatches documented: 7
 Consolidation recommendations: 8
 Summer 2024 Aspen
 Founder, Labor for a Neighbor
-I started and ran my own window washing, yard work and hauling business.
+Started with one neighbor's lawn and grew by referral into my own window washing, yard work and hauling business. I scheduled the crew in Excel.
 Customers in one summer: 20 to 40
 Crew: 3 to 5
 2022 to now Aspen, part-time
 Valet, now valet lead, Jay's Valet
-I lead shifts at events that need anywhere from 2 or 3 valets to more than 10. In summer 2025 I also ran food at Bosq, a Michelin-starred restaurant.
+I lead shifts at events that need anywhere from 2 or 3 valets to more than 10. When we're short, it's on me to find more. In summer 2025 I also ran food at Bosq, a Michelin-starred restaurant.
 Selected work
 All work →
 I decide what to build and check the results. AI coding agents, mainly Claude Code, write most of the code.
@@ -40,17 +40,17 @@ A lead router for a made-up plumbing and heating shop. A classifier labels each 
 Read the case study →
 False safety warnings per run: 15 → 0
 Hazards caught in a blind test: AI vs. my rule: 12 vs. 6 of 12
-Dec 2026 AI agents · TypeScript · blind tests
-Catering quote tool (prototype)
-A joint prototype with a friend, whose side wrote and graded the blind tests. It reads a catering inquiry, prices it from the published menu, checks the business's published rules and drafts a reply for a person to approve. Most early misses were fixed rules overruling a correct AI reading, so now the AI copies out the words it relied on and code checks them. AI agents wrote the code. Every test inquiry was invented, and no restaurant has used it.
-Messages read right, last blind test (type, plus headcount and date on quote requests; not price or food): 40 / 40
-The two blind tests before it: 33 / 36, 38 / 40
 Oct 2026 Python · Claude API · Docker
 Code fixer
 Point it at a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits your repo: you get a patch to review and a trace of every step.
 Read the case study → Code ↗
 Held-out bugs fixed: 9 of 10
 Real GitHub bugs where the fix behaves like the maintainers': 5 of 6
+Sept 2026 JavaScript · Cloudflare Workers · Claude API
+Judd Bot
+The assistant on this site. Ask it about my work by voice or text: it answers only from a public list of facts and the text of this site's pages, cites a source for every answer, takes you to any page you ask for, and says it doesn't know rather than guess. Code checks every answer before a visitor sees it.
+Try it → Code ↗
+Eval questions passed, run of Dec 13: 112 / 113
 Writing
 All writing →
 A lead router on Palantir Foundry, and how I tested it Oct 2026 Six scored runs, four draft prompts, and a blind test where my keyword safety rule caught 6 of 12 hazards, so I made it flag-only. A code fixer that has to prove its fix Oct 2026 What broke, including a held-out fix that passed every test it had and fixed the wrong place, and a final run that hung for over half an hour.
@@ -61,11 +61,6 @@ Work
 My AI projects and their results, with the limits beside them. Most have a case study that says how I tested it and what broke.
 AI projects
 I decide what to build and check the results. AI coding agents, mainly Claude Code, write most of the code.
-Dec 2026 AI agents · TypeScript · blind tests
-Catering quote tool (prototype)
-A joint prototype with a friend, whose side wrote and graded the blind tests. It reads a catering inquiry, prices it from the published menu, checks the business's published rules and drafts a reply for a person to approve. Most early misses were fixed rules overruling a correct AI reading, so now the AI copies out the words it relied on and code checks them. AI agents wrote the code. Every test inquiry was invented, and no restaurant has used it.
-Messages read right, last blind test (type, plus headcount and date on quote requests; not price or food): 40 / 40
-The two blind tests before it: 33 / 36, 38 / 40
 Oct 2026 Ontology · AIP Logic · AIP Evals · Workshop · TypeScript · Claude
 Lead router on Palantir Foundry
 A lead router for a made-up plumbing and heating shop. A classifier labels each lead by category, urgency and safety hazard, a drafting step writes a reply from the shop's own records, and every draft waits in a queue for a person to approve, edit or reject. The data is fictional, and nothing is sent.
@@ -342,12 +337,16 @@ TrueSource, an OnPoint Group company
 - Used AI to sort a large set of calls by reason and resolution, and added a third angle to the analysis that nobody had asked for.
 - Gave five presentations in six weeks, the last one to company leadership.
 What I took from it: I check what a number is actually counting, with the person who owns the process, before I trust it. And I change my conclusion when the evidence changes.
+2026
+On my own time
+Getting people onto an AI app
+I've onboarded over 50 people onto Blob, an AI agent app, walking them through setup. I use it myself. I didn't build it, and I don't work there.
 2022 to now
 Aspen, Colorado
 My own business, valet and restaurant work
-- Founder, Labor for a Neighbor, summer 2024. I started and ran my own window washing, yard work and hauling business: 20 to 40 customers in one summer, with a crew of 3 to 5.
-- Valet, now valet lead, Jay's Valet, part-time, 2022 to now. I lead shifts at events that need anywhere from 2 or 3 valets to more than 10.
-- Food runner and server support, Bosq, summer 2025. I ran food and reset tables at peak service in a sold-out, reservation-only dining room with a Michelin star.
+- Founder, Labor for a Neighbor, summer 2024. I started with one neighbor's lawn and grew by referral to 20 to 40 customers in one summer of yard work, window washing and hauling. I scheduled a crew of 3 to 5 in Excel.
+- Valet, now valet lead, Jay's Valet, part-time, 2022 to now. I lead shifts at events that need anywhere from 2 or 3 valets to more than 10. When we're short, it's on me to find more.
+- Food runner and server support, Bosq, summer 2025. I ran food, reset tables and prepped with the kitchen in a sold-out, reservation-only dining room with a Michelin star, and learned the whole menu.
 Since January 2024
 Volunteer
 Youth flag football coach
@@ -406,31 +405,31 @@ Resume
 Judd Gurtman
 Ann Arbor, MI · Open to relocating (New York preferred) · U.S. citizen
 judd@juddgurtman.com juddgurtman.com linkedin.com/in/judd-gurtman-208769235 github.com/juddg-commits
-University of Michigan senior, graduating May 2027, looking for a deployment strategist or AI deployment job: learning how a customer works, setting up AI for them and building the small tools they need. I've run my own summer service business, my internship audit led a team to put disclaimers on its live dashboards, and I put my AI tools through blind tests.
+University of Michigan senior, graduating May 2027, looking for a deployment strategist or AI deployment job: learning how a customer works, setting up AI for them and building the small tools they need. On my own time, I've onboarded over 50 people onto Blob, an AI agent app, walking them through setup. I've also run my own summer service business.
 Education
 University of Michigan, School of Information · B.S. Information, Information Analysis · Expected May 2027
 Data-Oriented Programming (Python, SQL), Data Manipulation, Statistics and Data Analysis, User Modeling, and part one of a course project with an outside client. January to April 2027: Applied Machine Learning and part two.
 Experience
 TrueSource, an OnPoint Group company · Data Analytics Intern, remote, six weeks · June to July 2026
-- After my audit, the analytics team put disclaimers on live dashboards and flagged one for a rebuild. Across 29 KPIs on 4 dashboards I found 7 mismatches in dates, case types and definitions, and made 8 recommendations.
+- After my audit, the analytics team put disclaimers on live dashboards and flagged one for a rebuild.
+- Checked 29 KPIs across 4 dashboards (31 tabs), documented 7 mismatches in date ranges, case types and definitions, and made 8 consolidation recommendations.
 - Took my alarming first failure-rate estimate to the process owner, learned much of it was routing working as designed, and re-sorted the outcomes into 4 types. The real rate was far lower, in line with the team's.
 - Measured how many call records had no linked Salesforce work order, which kept outcomes from being tied to a job. Used AI to sort calls by reason and proposed a first-contact resolution metric.
-- Gave five presentations in six weeks, the last one to company leadership.
+- Compared a Power BI model with Salesforce, first on 10 sample records, then by total row count in 2 tables. My manager's review changed my verdict, and I wrote up what my first check missed.
+- Worked with the process owner and the analytics team; gave five presentations in six weeks, the last to leadership.
 Labor for a Neighbor, Aspen · Founder · Summer 2024
-- Started and ran my own window washing, yard work and hauling business: 20 to 40 customers, crew of 3 to 5.
+- Started with one neighbor's lawn and grew by referral to 20 to 40 customers in one summer of yard work, window washing and hauling. Scheduled a crew of 3 to 5 in Excel.
 Jay's Valet, Aspen · Valet, now valet lead (part-time) · 2022 to present
-- Lead shifts at events that need anywhere from 2 or 3 valets to more than 10.
+- Lead shifts at events that need anywhere from 2 or 3 valets to more than 10. When we're short, it's on me to find more.
 Bosq, Aspen (Michelin-starred restaurant) · Food runner and server support · Summer 2025
-- Ran food and reset tables at peak service in a sold-out, reservation-only dining room.
+- Ran food, reset tables and prepped with the kitchen in a sold-out dining room. Learned the whole menu.
 Projects
 I decide what to build and check the results. AI coding agents, mainly Claude Code, write most of the code.
 Lead router on Palantir Foundry · AIP Logic, Evals, Ontology; prototype for a made-up plumbing shop · Oct 2026
 - A workflow that sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's customer, price and schedule records, and holds it for a person to approve, edit or reject. Nothing is sent.
 - Traced false safety warnings to their root cause: my own keyword rule, not the AI. On 24 blind leads the rule caught 6 of 12 hazards and the AI caught all 12, so I cut it back to a flag for a person.
-- Over 56 test leads drafted 3 times each, drafts with a false warning fell from 15 to 0 and all 48 hazard drafts kept their safety steps. My first check on edits missed 64 that cut or swapped those steps; the new one gets all 144 test edits right.
-Catering quote tool · joint prototype with a friend; made-up inquiries, no restaurant has used it · Dec 2026
-- Automates the first draft of a catering quote: reads the inquiry, prices it from the menu, checks the business's published rules (minimums, closed days, delivery area) and leaves the reply for a person to approve.
-- Read 33 of 36, 38 of 40, then 40 of 40 new messages right on my friend's blind tests (type, headcount and date, not price or food). Most early misses were fixed rules overruling a correct AI reading; now code checks the words the AI relied on.
+- Over 56 test leads, 3 drafts each, drafts with a false warning fell from 15 to 0; all 48 hazard drafts kept their safety steps.
+- My first check on a person's edits missed 64 that cut or swapped those steps; the new one gets all 144 test edits right.
 Code fixer · Python, Claude API, Docker · Oct 2026
 - Fixes a small Python repo's bug on a copy, runs its tests in a container with no network, and hands back a patch.
 - On 10 held-out bugs (6 from GitHub, fixed there after the model's training cutoff), all 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each. 5 of the 6 GitHub fixes matched the maintainers' on every input I tried.

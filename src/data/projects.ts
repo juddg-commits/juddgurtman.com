@@ -18,18 +18,6 @@ const repo = "https://github.com/juddg-commits/year-of-ai/tree/main/apps";
 
 export const aiProjects: Project[] = [
   {
-    title: "Catering quote tool (prototype)",
-    when: "Dec 2026",
-    stack: "AI agents · TypeScript · blind tests",
-    summary:
-      "A joint prototype with a friend, whose side wrote and graded the blind tests. It reads a catering inquiry, prices it from the published menu, checks the business's published rules and drafts a reply for a person to approve. Most early misses were fixed rules overruling a correct AI reading, so now the AI copies out the words it relied on and code checks them. AI agents wrote the code. Every test inquiry was invented, and no restaurant has used it.",
-    results: [
-      { label: "Messages read right, last blind test (type, plus headcount and date on quote requests; not price or food)", value: "40 / 40" },
-      { label: "The two blind tests before it", value: "33 / 36, 38 / 40" },
-    ],
-    links: [],
-  },
-  {
     slug: "lead-router",
     title: "Lead router on Palantir Foundry",
     when: "Oct 2026",
@@ -130,13 +118,12 @@ const homeResults: Record<string, Result[]> = {
     { label: "False safety warnings per run", value: "15 → 0" },
     { label: "Hazards caught in a blind test: AI vs. my rule", value: "12 vs. 6 of 12" },
   ],
-  "Catering quote tool (prototype)": [
-    { label: "Messages read right, last blind test (type, plus headcount and date on quote requests; not price or food)", value: "40 / 40" },
-    { label: "The two blind tests before it", value: "33 / 36, 38 / 40" },
-  ],
   "Code fixer": [
     { label: "Held-out bugs fixed", value: "9 of 10" },
     { label: "Real GitHub bugs where the fix behaves like the maintainers'", value: "5 of 6" },
+  ],
+  "Judd Bot": [
+    { label: "Eval questions passed, run of Dec 13", value: "112 / 113" },
   ],
 };
 
@@ -164,7 +151,7 @@ export const homeExperience: Project[] = [
     title: "Founder, Labor for a Neighbor",
     when: "Summer 2024",
     stack: "Aspen",
-    summary: "I started and ran my own window washing, yard work and hauling business.",
+    summary: "Started with one neighbor's lawn and grew by referral into my own window washing, yard work and hauling business. I scheduled the crew in Excel.",
     results: [
       { label: "Customers in one summer", value: "20 to 40" },
       { label: "Crew", value: "3 to 5" },
@@ -176,7 +163,7 @@ export const homeExperience: Project[] = [
     when: "2022 to now",
     stack: "Aspen, part-time",
     summary:
-      "I lead shifts at events that need anywhere from 2 or 3 valets to more than 10. In summer 2025 I also ran food at Bosq, a Michelin-starred restaurant.",
+      "I lead shifts at events that need anywhere from 2 or 3 valets to more than 10. When we're short, it's on me to find more. In summer 2025 I also ran food at Bosq, a Michelin-starred restaurant.",
     links: [],
   },
 ];
