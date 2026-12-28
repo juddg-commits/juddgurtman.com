@@ -1,75 +1,59 @@
 ---
 // The resume: one page on screen, and the source of the PDF (print styles below).
 // Only verified claims. The internship stays at the no-company-data level used on /experience/.
-// To refresh the PDF after an edit: print this page to Letter with no headers or footers,
-// and save it as public/judd-gurtman-resume.pdf. Links stay absolute: a PDF resolves a relative
-// link to wherever it was printed, and the first print pointed every project at localhost.
+// To refresh the PDF after an edit: npm run build && node scripts/resume-pdf.mjs && npm run build
+// Links stay absolute: a PDF resolves a relative link to wherever it was printed.
 import Base from "../layouts/Base.astro";
 import ContactButtons from "../components/ContactButtons.astro";
 
 const contact = [
-  { label: "Ann Arbor, MI" },
   { label: "judd@juddgurtman.com", href: "mailto:judd@juddgurtman.com" },
   { label: "juddgurtman.com", href: "https://juddgurtman.com" },
   { label: "linkedin.com/in/judd-gurtman-208769235", href: "https://www.linkedin.com/in/judd-gurtman-208769235/" },
   { label: "github.com/juddg-commits", href: "https://github.com/juddg-commits" },
 ];
-const projects = [
-  {
-    name: "Catering quote tool", stack: "AI agents, TypeScript", when: "Dec 2026",
-    points: [
-      "Directed AI agents to build and test a catering quote tool for a multi-location restaurant group (prototype, invented data): scored 40 of 40 on a partner's final sealed test, after 33 of 36 and 38 of 40.",
-    ],
-  },
-  {
-    name: "Lead router on Palantir Foundry", href: "https://juddgurtman.com/work/lead-router/", stack: "Ontology, AIP Logic, AIP Evals, Workshop, TypeScript, Claude", when: "Oct 2026",
-    points: [
-      "Built a lead router for a sample plumbing business: it classifies each lead, drafts a reply from customer, price and schedule records, and queues it for a person to approve, edit or reject. The classifier names the hazard, and code writes the safety steps.",
-      "Tested my SQL safety rule on blind leads written by a separate session: it caught 6 of 12 real hazards while the classifier got all 72 calls right, so I made the rule flag-only. No safety lead has missed its safety opening on any run.",
-      "Scored prompts v2 to v4 on the final key and one judge wording: calls with every field right rose from 79 to 99 of 168.",
-    ],
-  },
-  {
-    name: "Code fixer", href: "https://juddgurtman.com/work/code-fixer/", stack: "Python, Claude API, Docker", when: "Oct 2026",
-    points: [
-      "Built an agent that fixes the bug behind a small Python repo's failing tests in a locked-down Docker sandbox: 9 of 10 held-out bugs fixed, at $0.078 and 43 seconds a fix. It scored 10 of 10 by the visible tests; I re-graded with hidden tests and report 9.",
-    ],
-  },
-  {
-    name: "Research agent: cited research briefs", href: "https://juddgurtman.com/work/research-agent/", stack: "Python, Claude API, web search", when: "Sep 2026",
-    points: [
-      "Counted causes before fixing: in three runs, 76 to 88% of weak claims came from quotes cut off at 150 characters; recovering full sentences cut them from 66% to 54% in a saved replay.",
-    ],
-  },
-  {
-    name: "Coach: full-stack fitness app", href: "https://juddgurtman.com/work/coach/", stack: "Python, FastAPI, Claude API", when: "Aug to Sep 2026",
-    points: [
-      "Built a FastAPI backend (11 API routes), an installable phone front end and a Claude agent that acts through 7 tools: it logs workouts, meals and weigh-ins and writes each day's session from logged lifts.",
-    ],
-  },
-  {
-    name: "Fuel price volatility", href: "https://github.com/juddg-commits/fuel-price-volatility", stack: "Python, pandas", when: "Apr 2026",
-    points: [
-      "Compared 26,000+ weekly EIA fuel prices across regions: the West Coast's gap to the U.S. average varies over 2x the Gulf Coast's.",
-    ],
-  },
-];
 const internship = [
-  "Took my first failure-rate estimate to the process owner and re-cut outcomes into 4 categories (handled correctly, intended routing, caller error, true system error); the real rate was far lower, matching the team's.",
+  "Audited 29 KPIs across 4 dashboards (31 tabs) and documented 7 mismatches from different date ranges, case types and definitions. The analytics team added disclaimers to the live dashboards and flagged one for a rebuild.",
+  "My first failure-rate estimate looked alarming. The process owner showed me much of it was routing working as designed. I re-sorted the outcomes into 4 types, and the real rate was far lower, in line with the team's.",
+  "Measured how many call records had no linked Salesforce work order, which kept outcomes from being tied to a job. Used AI to sort calls by reason and proposed a first-contact resolution metric.",
+  "Compared a Power BI model with Salesforce, first on 10 sample records, then by total row count in 2 tables. My manager's review changed my verdict, and I wrote up what my first check missed.",
   "Gave five presentations in six weeks, the last one to company leadership.",
-  "Audited 29 KPIs across 4 dashboards (31 tabs), traced 7 inconsistencies to formulas and date filters, and made 8 consolidation recommendations; the team added disclaimers to the live dashboards and flagged one for a rebuild.",
-  "Validated a Power BI model against Salesforce: sample-tested 10 records, then compared full populations across 2 tables; after my manager's review, changed my verdict and documented what my first check missed.",
-  "Found why the data was hard to read: many call records had no linked Salesforce work order; classified calls by reason with AI and proposed a first-contact resolution metric.",
 ];
 const jobs = [
-  { name: "Jay's Valet, Aspen", role: "Valet lead (part-time)", when: "2022 to present", point: "Run shifts that range from 2 or 3 valets to more than 10, depending on the event." },
-  { name: "Bosq, Aspen (Michelin-starred restaurant)", role: "Food runner and server support", when: "Summer 2025" },
-  { name: "Labor for a Neighbor, Aspen", role: "Founder", when: "Summer 2024", point: "Started and ran a window washing, yard work and hauling service: 20 to 40 customers in one summer with a crew of 3 to 5." },
+  { name: "Labor for a Neighbor, Aspen", role: "Founder", when: "Summer 2024",
+    points: ["Started and ran a window washing, yard work and hauling service: 20 to 40 customers in one summer, crew of 3 to 5."] },
+  { name: "Jay's Valet, Aspen", role: "Valet, now valet lead (part-time)", when: "2022 to present",
+    points: ["Run shifts that range from 2 or 3 valets to more than 10, depending on the event."] },
+  { name: "Bosq, Aspen (Michelin-starred restaurant)", role: "Food runner and server support", when: "Summer 2025", points: [] },
+];
+const projects = [
+  {
+    name: "Lead router on Palantir Foundry", href: "https://juddgurtman.com/work/lead-router/", note: "prototype for a made-up plumbing shop, nothing is sent", when: "Oct 2026",
+    points: [
+      "Sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's own records, and holds it for a person to approve, edit or reject. Uses AIP Logic, AIP Evals, Ontology, Workshop and TypeScript.",
+      "My own keyword rule, not the AI, was causing false safety warnings. On 24 blind leads it caught 6 of 12 hazards and the AI caught all 12. Now it only flags a lead for a person, and false warnings fell from 15 of 168 test drafts to 0.",
+    ],
+  },
+  {
+    name: "Catering quote tool", note: "joint prototype with a friend; made-up inquiries, no restaurant has used it", when: "Dec 2026",
+    points: [
+      "Reads a catering inquiry, prices it from the menu and drafts a reply for a person to approve. It read 33 of 36, 38 of 40, then 40 of 40 messages right on my friend's blind tests, which grade type, headcount and date, not price or food.",
+      "Most early misses came from fixed rules in the code overruling a correct AI reading. Now the AI copies out the words it relied on, and code checks them.",
+    ],
+  },
+  {
+    name: "Code fixer", href: "https://juddgurtman.com/work/code-fixer/", note: "Python, Claude API, Docker", when: "Oct 2026",
+    points: [
+      "Takes a small Python repo with failing tests, fixes the bug on a copy, tests it in a container with no network and hands back a patch. On 10 held-out bugs, 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each.",
+    ],
+  },
 ];
 const skills = [
-  { label: "Code and data", text: "Python (pandas, NumPy, matplotlib), SQL, JavaScript, TypeScript, FastAPI, REST APIs, Git, GitHub Actions, Docker, Cloudflare Workers, Power BI (model validation), Salesforce, Excel" },
-  { label: "AI", text: "Claude API (tool use, structured outputs, prompt caching), MCP, multi-agent orchestration, LLM evaluation, Claude Code" },
-  { label: "Interests", text: "Skiing, sports analytics, lacrosse, house music" },
+  { label: "Data", text: "SQL, Python (pandas), Excel, Power BI (model validation), Salesforce (reports)" },
+  { label: "AI", text: "Claude API (tool use, structured outputs), Claude Code, LLM evals, Palantir Foundry" },
+  { label: "With Claude Code", text: "TypeScript, JavaScript, REST APIs, Docker, GitHub Actions" },
+  { label: "Coaching", text: "volunteer youth flag football since 2024; assistant varsity lacrosse at Aspen High School, spring 2026" },
+  { label: "Interests", text: "skiing, sports analytics, lacrosse, house music" },
 ];
 ---
 <Base title="Resume" description="Judd Gurtman's resume: Information Analysis at the University of Michigan (May 2027), AI projects with measured results, and a data analytics internship.">
@@ -82,52 +66,46 @@ const skills = [
     <article class="resume" aria-label="Resume of Judd Gurtman">
       <header class="r-top">
         <p class="r-name">Judd Gurtman</p>
-        <p class="r-contact">
-          {contact.map((c) => c.href ? <a href={c.href}>{c.label}</a> : <span>{c.label}</span>)}
-        </p>
-        <p class="r-summary">Information Analysis senior (May 2027) who checks what a number is actually counting, then builds and tests the fix.</p>
+        <p class="r-contact">Ann Arbor, MI · Open to relocating (New York preferred) · U.S. citizen</p>
+        <p class="r-contact">{contact.map((c) => <a href={c.href}>{c.label}</a>)}</p>
+        <p class="r-summary">University of Michigan senior, graduating May 2027, looking for a deployment strategist or AI deployment job: learning how a customer works, setting up AI for them and building the small tools they need. Customer work since 2022: valet, a restaurant and my own summer business.</p>
       </header>
 
       <section>
         <h2>Education</h2>
         <div class="r-entry">
-          <p class="r-line"><span><strong>University of Michigan, School of Information</strong><em class="r-meta"> · B.S. Information, Information Analysis</em></span><span>Expected May 2027</span></p>
-          <p class="r-text">Coursework: Data-Oriented Programming (Python, SQL), Statistics and Data Analysis, Information Ethics, Data Manipulation, Data Exploration, User Modeling, client capstone I; winter 2027: Applied Machine Learning, client capstone II.</p>
-          <p class="r-text">Online courses completed: Google Data Analytics (Coursera); Analyzing and Visualizing Data with Power BI (DavidsonX, edX).</p>
+          <p class="r-line"><strong>University of Michigan, School of Information</strong><span class="r-meta"> · B.S. Information, Information Analysis · Expected May 2027</span></p>
+          <p class="r-text">Data-Oriented Programming (Python, SQL), Data Manipulation, Statistics and Data Analysis, User Modeling, and part one of a course project with an outside client. January to April 2027: Applied Machine Learning and part two.</p>
         </div>
       </section>
 
       <section>
         <h2>Experience</h2>
         <div class="r-entry">
-          <p class="r-line"><span><strong>TrueSource, an OnPoint Group company</strong><em class="r-meta"> · Data Analytics Intern, remote</em></span><span>Jun to Jul 2026</span></p>
+          <p class="r-line"><strong>TrueSource, an OnPoint Group company</strong><span class="r-meta"> · Data Analytics Intern, remote, six weeks · June to July 2026</span></p>
           <ul>{internship.map((pt) => <li>{pt}</li>)}</ul>
         </div>
         {jobs.map((j) => (
-          <div class={j.point ? "r-entry" : undefined}>
-            <p class="r-line r-job"><span><strong>{j.name}</strong><em class="r-meta"> · {j.role}</em></span><span>{j.when}</span></p>
-            {j.point && <ul><li>{j.point}</li></ul>}
+          <div class="r-entry">
+            <p class="r-line"><strong>{j.name}</strong><span class="r-meta"> · {j.role} · {j.when}</span></p>
+            {j.points.length > 0 && <ul>{j.points.map((pt) => <li>{pt}</li>)}</ul>}
           </div>
         ))}
       </section>
 
       <section>
         <h2>Projects</h2>
+        <p class="r-note">AI coding agents, mainly Claude Code, write most of the code. I decide what to build and check the results.</p>
         {projects.map((p) => (
           <div class="r-entry">
-            <p class="r-line"><span><strong>{p.href ? <a href={p.href}>{p.name}</a> : p.name}</strong><em class="r-meta"> · {p.stack}</em></span><span>{p.when}</span></p>
+            <p class="r-line"><strong>{p.href ? <a href={p.href}>{p.name}</a> : p.name}</strong><span class="r-meta"> · {p.note} · {p.when}</span></p>
             <ul>{p.points.map((pt) => <li>{pt}</li>)}</ul>
           </div>
         ))}
       </section>
 
       <section>
-        <h2>Leadership</h2>
-        <p class="r-text"><strong>Michigan Youth Sports Initiative</strong>: volunteer youth flag football coach, team of about 15, since 2024 · <strong>Aspen High School</strong>: assistant varsity lacrosse coach, roster of about 30, spring 2026</p>
-      </section>
-
-      <section>
-        <h2>Skills</h2>
+        <h2>Skills and interests</h2>
         <dl class="r-skills">
           {skills.map((s) => <div><dt>{s.label}:</dt> <dd>{s.text}</dd></div>)}
         </dl>
@@ -151,12 +129,13 @@ const skills = [
   .r-h2-link { font-size: 12.5px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--muted) !important; }
   .r-entry { margin: 0 0 12px; }
   .r-job { margin: 3px 0; }
-  .r-line { display: flex; justify-content: space-between; gap: 16px; margin: 0; color: var(--ink); }
+  /* The date stays in the same run of text as the job: set apart at the right edge, two of three PDF readers gave it to the next job. */
+  .r-line { margin: 0; color: var(--ink); }
   .r-line strong { font-weight: 600; }
-  .r-meta { font-style: normal; color: var(--muted); }
+  .r-meta { color: var(--muted); }
   .resume p.r-text strong { color: var(--ink); font-weight: 600; }
-  .r-line > span:last-child { flex: none; color: var(--muted); font-size: 14px; }
   .r-text { margin: 2px 0 0; }
+  .r-note { margin: 0 0 8px; }
   .resume ul { margin: 4px 0 0; padding-left: 18px; list-style: disc; }
   .resume li { margin: 3px 0; }
   .resume li::marker { color: var(--muted); }
@@ -168,12 +147,12 @@ const skills = [
 
   /* The PDF: Letter, one page, black on white, no site chrome. */
   @media print {
-    @page { size: letter; margin: 0.36in 0.5in; }
+    @page { size: letter; margin: 0.45in 0.55in; }
     :root:root { color-scheme: light; --bg: #fff; --surface: #fff; --ink: #000; --text: #1c1c1c; --muted: #4d4d4d; --line: #b5b5b5; }
     body > header, body > footer, body > a[href="#main"], .no-print { display: none !important; }
     body { background: #fff; min-height: 0 !important; }
     .container-page { padding: 0; max-width: none; }
-    .resume { max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; font-size: 9.1pt; line-height: 1.24; }
+    .resume { max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; font-size: 9.6pt; line-height: 1.29; }
     .resume a { text-decoration: none; }
     .r-name { font-size: 19pt; }
     .r-contact { font-size: 8.8pt; margin-top: 2px; }
@@ -181,8 +160,9 @@ const skills = [
     .resume h2 { margin: 9px 0 4px; padding-bottom: 2px; font-size: 9pt; border-bottom-width: 1px; }
     .r-h2-link { font-size: 8.5pt; }
     .r-entry { margin-bottom: 5px; break-inside: avoid; }
-    .r-line > span:last-child, .r-meta { font-size: 8.8pt; }
-    .resume ul { margin-top: 2px; padding-left: 14px; }
+    .r-note { margin-bottom: 4px; }
+    /* Room for the bullet: Chrome clips anything left of the page's content box. */
+    .resume ul { margin-top: 2px; padding-left: 17px; }
     .resume li { margin: 1.5px 0; }
     .r-skills div { margin: 1.5px 0; }
   }

@@ -10,7 +10,7 @@ Personal site. [Astro](https://astro.build) and Tailwind CSS, built by a GitHub 
 | Ask Judd Bot | `src/pages/ask.astro` and `src/scripts/ask.js` (the orb, the chat, voice) |
 | Work | `src/pages/work/index.astro`; case studies in `src/pages/work/*.astro` |
 | Experience, Writing, About | `src/pages/*.astro` |
-| Resume | `src/pages/resume.astro`, which is also the source of `public/judd-gurtman-resume.pdf`: after an edit, print the page to Letter with no headers or footers and save it over that file |
+| Resume | `src/pages/resume.astro`, which is also the source of `public/judd-gurtman-resume.pdf`: after an edit, run `npm run build && node scripts/resume-pdf.mjs && npm run build`, which prints the page to that file and stops if it runs past one page |
 
 Projects and write-ups shown on more than one page live in `src/data/projects.ts`. Colors and type are in `src/styles/global.css` (light and dark follow the system on every page).
 
