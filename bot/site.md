@@ -4,40 +4,53 @@ The text of every page on juddgurtman.com, as visitors see it. Use it like the f
 
 ### P1 | https://juddgurtman.com/ | Home
 
-I build AI agents and publish where they break.
-I'm a Michigan senior studying Information Analysis, looking for a forward deployed or AI deployment role in New York after I graduate in May 2027. Since August 2026 I've built a lead router on Palantir Foundry where every draft waits for a person to approve it, and a code fixer that fixed 9 of 10 held-out bugs at $0.078 a fix. My working rule: I check what a number is actually counting before I trust it.
+I ran a summer service business. Now I build AI tools and publish where they break.
+I'm a University of Michigan senior looking for a deployment strategist or AI deployment job after I graduate in May 2027, New York first. I've worked with customers every year since 2022, and in summer 2024 I ran my own window washing and yard work business with 20 to 40 customers. At TrueSource, my audit led the analytics team to put disclaimers on its live dashboards. Since August I've built AI tools, including prototypes on made-up requests where every draft waits for a person. In one blind test, my own safety rule missed 6 of 12 hazards and the AI caught all 12, so I changed the rule.
 - Resume
 - LinkedIn
 - GitHub
 - Email
 Or ask Judd Bot about my work →
-Looking for: Forward deployed and AI deployment roles after May 2027, New York first
+Looking for: Deployment strategist and AI deployment jobs from May 2027, New York first
+Customers: Every year since 2022: valet (now lead), a Michelin-starred restaurant, my own service business
+Internship: Data analytics, TrueSource, summer 2026
 Studying: Information Analysis, Michigan '27
-Building: A fleet of AI agents run by one orchestrator
-Last role: Data Analytics Intern, TrueSource
+Experience
+More →
+Summer 2026 Remote, six weeks
+Data Analytics Intern, TrueSource
+After my audit, the analytics team put disclaimers on its live dashboards and flagged one for a rebuild. My first failure-rate estimate looked alarming. I took it to the person who owned the process, learned much of it was routing working as designed, and corrected it.
+KPIs checked, on 4 dashboards: 29
+Mismatches documented: 7
+Consolidation recommendations: 8
+Summer 2024 Aspen
+Founder, Labor for a Neighbor
+I started and ran my own window washing, yard work and hauling business.
+Customers in one summer: 20 to 40
+Crew: 3 to 5
+2022 to now Aspen, part-time
+Valet, now valet lead, Jay's Valet
+I lead shifts at events that need anywhere from 2 or 3 valets to more than 10. In summer 2025 I also ran food at Bosq, a Michelin-starred restaurant.
 Selected work
 All work →
+I decide what to build and check the results. AI coding agents, mainly Claude Code, write most of the code.
 Oct 2026 Ontology · AIP Logic · AIP Evals · Workshop · TypeScript · Claude
 Lead router on Palantir Foundry
 A lead router for a made-up plumbing and heating shop. A classifier labels each lead by category, urgency and safety hazard, a drafting step writes a reply from the shop's own records, and every draft waits in a queue for a person to approve, edit or reject. The data is fictional, and nothing is sent.
 Read the case study →
 False safety warnings per run: 15 → 0
 Hazards caught in a blind test: AI vs. my rule: 12 vs. 6 of 12
+Dec 2026 AI agents · TypeScript · blind tests
+Catering quote tool (prototype)
+A joint prototype with a friend, whose side wrote and graded the blind tests. It reads a catering inquiry, prices it from the published menu, checks the business's published rules and drafts a reply for a person to approve. Most early misses were fixed rules overruling a correct AI reading, so now the AI copies out the words it relied on and code checks them. AI agents wrote the code. Every test inquiry was invented, and no restaurant has used it.
+Messages read right, last blind test (type, plus headcount and date on quote requests; not price or food): 40 / 40
+The two blind tests before it: 33 / 36, 38 / 40
 Oct 2026 Python · Claude API · Docker
 Code fixer
 Point it at a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits your repo: you get a patch to review and a trace of every step.
 Read the case study → Code ↗
 Held-out bugs fixed: 9 of 10
-Cost per fix: $0.078
-Sept 2026 Python · MCP · orchestration
-Agent fleet
-One orchestrator runs my other agents as tools through an MCP server. Anything that spends money has a cap and waits for a person to approve it, and a stuck job gets shut down so it stops costing money.
-Read the case study → Code ↗
-Agents it runs as tools so far: 2
-One research call through it: $0.22, 73 s
-Experience
-More →
-Data Analytics Intern, TrueSource Summer 2026 Audited 29 KPIs across 4 dashboards and documented 7 mismatches between them. The analytics team added disclaimers to the live dashboards. Assistant varsity lacrosse coach, Aspen High School Spring 2026 Also a volunteer youth flag football coach since 2024.
+Real GitHub bugs where the fix behaves like the maintainers': 5 of 6
 Writing
 All writing →
 A lead router on Palantir Foundry, and how I tested it Oct 2026 Six scored runs, four draft prompts, and a blind test where my keyword safety rule caught 6 of 12 hazards, so I made it flag-only. A code fixer that has to prove its fix Oct 2026 What broke, including a held-out fix that passed every test it had and fixed the wrong place, and a final run that hung for over half an hour.
@@ -45,21 +58,23 @@ A lead router on Palantir Foundry, and how I tested it Oct 2026 Six scored runs,
 ### P2 | https://juddgurtman.com/work/ | Work: all projects
 
 Work
-The Year of AI is one project at a time, shipped in public, each with a write-up of what broke. Every number below came from a measured run, and each case study says which one.
+My AI projects and their results, with the limits beside them. Most have a case study that says how I tested it and what broke.
 AI projects
+I decide what to build and check the results. AI coding agents, mainly Claude Code, write most of the code.
 Dec 2026 AI agents · TypeScript · blind tests
 Catering quote tool (prototype)
-A joint prototype with a friend. It reads a catering inquiry, prices it from the published menu, applies the business's rules and drafts a reply for a person to approve. I directed AI agents to build and test it. The blind tests grade how it reads a message (what kind it is, headcount, date), not the price or the food. All test data was invented, and no restaurant staff have used it yet.
-Messages read right, last blind test: 40 / 40
+A joint prototype with a friend, whose side wrote and graded the blind tests. It reads a catering inquiry, prices it from the published menu, checks the business's published rules and drafts a reply for a person to approve. Most early misses were fixed rules overruling a correct AI reading, so now the AI copies out the words it relied on and code checks them. AI agents wrote the code. Every test inquiry was invented, and no restaurant has used it.
+Messages read right, last blind test (type, plus headcount and date on quote requests; not price or food): 40 / 40
 The two blind tests before it: 33 / 36, 38 / 40
 Oct 2026 Ontology · AIP Logic · AIP Evals · Workshop · TypeScript · Claude
 Lead router on Palantir Foundry
 A lead router for a made-up plumbing and heating shop. A classifier labels each lead by category, urgency and safety hazard, a drafting step writes a reply from the shop's own records, and every draft waits in a queue for a person to approve, edit or reject. The data is fictional, and nothing is sent.
 Read the case study →
-Calls with every field right, run 3 → run 5: 79 → 99 of 168
-Blind safety leads, classifier calls right: 72 / 72
-Hazards my keyword rule caught on those leads: 6 / 12
 False safety openings, runs 1 to 5 → run 6: 15 → 0
+Hazards caught in a blind test: AI vs. my rule: 12 vs. 6 of 12
+Edits that cut or swapped the safety steps, let through by my first check: 64 / 64
+The new check, test cases right: 144 / 144
+Calls with every field right, run 3 → run 5: 79 → 99 of 168
 Aug to Sept 2026 Python · FastAPI · Claude API · installable web app
 Coach
 A full-stack AI fitness app. You talk to it like a trainer and it acts: an agent logs workouts, meals and weigh-ins through 7 tools and writes each day's session from the weights you actually lifted. Under it: a FastAPI backend, a phone app you can install, and a simulator that runs a fake user through ten days to test every change.
@@ -73,7 +88,7 @@ Scorecard, run 1 → 3 of the last 5 runs: 7 → 13 of 13
 Cost of a 10-day test run, run 1 → run 16: $2.07 → $1.35
 Sept 2026 Python · Claude API · web search
 Research agent
-Ask it a hard question. It splits the question into smaller ones, researches them in parallel, checks every claim against the exact quote it came from, and writes a brief where every sentence cites a source.
+Ask it a hard question. It splits the question into smaller ones and researches them in parallel. A second model checks each claim against the quote it came from, and the agent writes a short brief that cites its sources.
 Read the case study → Code ↗
 Weakly supported claims, saved replay: 66% → 54%
 Sentences with a citation, tuned run: 45 / 46
@@ -127,7 +142,7 @@ Built: August to September 2026
 Stack: Python, FastAPI, Claude API (Opus), YouTube Data API, HTML/CSS/JS
 Size: About 4,600 lines of code and tests, 11 API routes
 Tested by: 40 offline tests and a 10-day simulated user, 16 runs
-Built with: Claude Code as my pair programmer
+Built with: Claude Code, which wrote most of the code
 [Image: Coach tab: the test user reports a workout and the coach logs it with the log_workout tool]
 Coach: you report a workout in plain words; the agent calls log_workout, then answers from the numbers.
 [Image: Workout tab: today's session, with bench press set at 165 lb because the last logged session was 160]
@@ -212,12 +227,12 @@ Next case study Code fixer → A patch for failing tests, checked in a fresh con
 
 ← All work
 Research agent
-Ask it a hard question and get back a short brief where every sentence cites a source. It splits the question up, researches the parts in parallel, and checks every claim against the exact quote it came from before anything reaches the brief.
+Ask it a hard question and get back a short brief with its sources cited: in the tuned run, 45 of 46 sentences carried a citation and no source was invented. It splits the question up, researches the parts in parallel, and has a second model check each claim against the quote it came from before the brief is written.
 Code ↗ Design notes ↗ Write-up ↗
 Shipped: September 2026
 Stack: Python, Claude API (Opus 5 and Sonnet 5), web search
 Per question: $0.37 and 7.5 minutes for a two-part question on the shipped code (run of Sep 28), 6 of those minutes waiting on web search
-Built with: Claude Code as my pair programmer
+Built with: Claude Code, which wrote most of the code
 The results
 Measured on saved runs from September 28, 2026, and a replay saved on October 4. Before and after compare the same question or the same claims, so the only thing that changed is the fix.
 What · Before · After · Measured on
@@ -257,7 +272,7 @@ A cost ledger for every step showed what I didn't expect: validation, which is b
 The grader isn't as consistent as it looks.
 In the saved replay, 5 of the 56 claims whose quote hadn't changed still got a different verdict, all stricter. A claim looks weaker next to stronger ones in the same batch. So one run's small differences are noise, and any real evaluation has to repeat runs.
 How it avoids making things up
-- Cite it or it doesn't count. Text without a citation never reaches the brief; it's logged as uncited.
+- Cite it or it doesn't count. Research notes without a citation are set aside before writing, and code counts any sentence in the finished brief that lacks one.
 - A separate check of every claim against its quote. The checker judges support, not truth, and fails closed: a claim it skipped counts as unsupported. It caught real misattributions, like a Cleveland Clinic statistic cited to a Mass General Brigham quote.
 - The writer only sees checked notes and has to cite every factual sentence. Partial support has to be hedged.
 - Code audits the brief. It strips citations to sources that don't exist and counts sentences without one.
@@ -273,12 +288,12 @@ Next case study Coach → An AI trainer tested by a fake user for ten days at a 
 
 ← All work
 Agent fleet
-My agents are separate apps, each with its own folder, tests and ship. A small MCP server exposes all of them as tools, so one orchestrator agent can run them. Anything that spends money has a cap and waits for a person to approve it.
+My agents are separate apps, each with its own folder, tests and ship. A small MCP server exposes them as tools, two so far, so one orchestrator agent can run them. Anything that spends money has a cap and waits for a person to approve it.
 Code ↗
 Built: September to October 2026
 Stack: Python, Model Context Protocol (MCP)
 Agents connected: The research agent and the code fixer, so far
-Built with: Claude Code as my pair programmer
+Built with: Claude Code
 How it works
 Every agent follows one result contract: run its command line with --json, and it prints progress on one channel and exactly one JSON object on the other. The server only has to know that contract, not how each agent works inside.
 - 01 A request The orchestrator, in Claude Code
@@ -293,7 +308,7 @@ The agent's stage lines ([3/6]...) become progress updates the caller can watch.
 Exactly one JSON object: status, output, error, cost in dollars, seconds, and the files it saved.
 The tools so far
 Tool · What it does · Cost
-research · Runs the research agent: a brief where every sentence cites its source. Cost and time measured on a two-part question with the shipped code (run of Sep 28). · $0.37, 7.5 min
+research · Runs the research agent: a brief that cites its sources. Cost and time measured on a two-part question with the shipped code (run of Sep 28). · $0.37, 7.5 min
 recent_research · Lists past briefs, so a caller can reuse one instead of paying again. · Free
 fix_code · Runs the code fixer: a Python repo with failing tests in, a patch checked in a fresh sandbox out. It never edits the repo. $0.078 a fix on its held-out set, and the server caps a fix at $0.50. · ~$0.08
 Guarding the money
@@ -309,30 +324,30 @@ What's next
 A front door that sends every request to the right agent and checks my rules on privacy and cost before anything runs, and more agents behind it.
 How I built it
 I built it with Claude Code as my pair programmer, and the orchestrator itself runs in Claude Code.
-Next case study Lead router on Palantir Foundry → Drafted replies for a made-up plumbing shop, with a person approving every one.
+Next case study Lead router on Palantir Foundry → Drafted replies for a made-up plumbing shop, with every draft held for a person.
 
 ### P6 | https://juddgurtman.com/experience/ | Experience
 
 Experience
-Where my rule about checking what a number is actually counting comes from.
+An internship where people acted on my audit, my own service business, and work with customers every year since 2022.
 See my full resume →
 June to July 2026
 Six weeks, remote
 Data Analytics Intern
 TrueSource, an OnPoint Group company
-- My first estimate of a system's failure rate looked alarming. I took it to the person who owns the process, learned that much of what I'd counted was routing working as designed, and re-cut the outcomes into four categories: handled correctly, intended routing, caller error and true system error. The real error rate was far lower, in line with the team's own figure.
-- Found why the data was confusing: many call records weren't linked to a Salesforce work order, so outcomes couldn't be tied to a job. Proposed a first-contact resolution metric, and learned it needs a clear definition before anyone builds scorecards on it.
-- Audited 29 KPIs across 4 operational dashboards (31 tabs), documented 7 mismatches between them from different date ranges, case types and definitions, and made 8 consolidation recommendations. The analytics team added disclaimers to the live dashboards and flagged one for a rebuild.
-- Validated a Power BI model against Salesforce: sample-tested 10 records, then compared the total row counts of 2 tables. After my manager's review I changed my first verdict and documented what my first check missed.
-- Used AI to classify a large set of calls by reason and resolution, and added a third angle to the analysis that nobody had asked for.
+- After my audit, the analytics team put disclaimers on its live dashboards and flagged one for a rebuild. I checked 29 KPIs across 4 operational dashboards (31 tabs), documented 7 mismatches from different date ranges, case types and definitions, and made 8 consolidation recommendations. My manager made the edits, with me in the session.
+- Took my first failure-rate estimate, which looked alarming, to the person who owns the process. Much of what I'd counted was routing working as designed, so I re-sorted the outcomes into four categories: handled correctly, intended routing, caller error and true system error. The real error rate was far lower, in line with the team's own figure.
+- Measured how many call records weren't linked to a Salesforce work order, which kept outcomes from being tied to a job. Proposed a first-contact resolution metric, and learned it needs a clear definition before anyone builds scorecards on it.
+- Compared a Power BI model with Salesforce: 10 sample records first, then the total row counts of 2 tables. After my manager's review I changed my first verdict and documented what my first check missed.
+- Used AI to sort a large set of calls by reason and resolution, and added a third angle to the analysis that nobody had asked for.
 - Gave five presentations in six weeks, the last one to company leadership.
-What I took from it: check a number with the person who owns the process before trusting your own cut of the data, and change your conclusion when the evidence changes.
+What I took from it: I check what a number is actually counting, with the person who owns the process, before I trust it. And I change my conclusion when the evidence changes.
 2022 to now
 Aspen, Colorado
-Work in Aspen
-- Bosq, a Michelin-starred restaurant: food runner and server support, summer 2025.
-- Labor for a Neighbor: started a neighborhood labor service (window washing, yard work and hauling), summer 2024.
-- Jay's Valet: part-time since 2022, now a valet lead running shifts.
+My own business, valet and restaurant work
+- Founder, Labor for a Neighbor, summer 2024. I started and ran my own window washing, yard work and hauling business: 20 to 40 customers in one summer, with a crew of 3 to 5.
+- Valet, now valet lead, Jay's Valet, part-time, 2022 to now. I lead shifts at events that need anywhere from 2 or 3 valets to more than 10.
+- Food runner and server support, Bosq, summer 2025. I ran food and reset tables at peak service in a sold-out, reservation-only dining room with a Michelin star.
 Since January 2024
 Volunteer
 Youth flag football coach
@@ -343,7 +358,7 @@ Assistant varsity lacrosse coach
 Assistant coach for the Aspen High School varsity lacrosse team, a roster of about 30 players, for the spring 2026 season.
 Graduating May 2027
 University of Michigan
-Information Analysis. I like the part of analytics where the data is messier than the dashboard suggests, and I've spent this year learning to build AI that holds up there. I also finished two online courses: Google Data Analytics (Coursera) and Analyzing and Visualizing Data with Power BI (DavidsonX, edX).
+B.S. Information, Information Analysis. Courses include Data-Oriented Programming (Python and SQL), Data Manipulation, Statistics and Data Analysis, User Modeling, and part one of a course project with an outside client. Planned for January to April 2027: Applied Machine Learning and part two. I also finished two online courses: Google Data Analytics (Coursera) and Analyzing and Visualizing Data with Power BI (DavidsonX, edX).
 
 ### P7 | https://juddgurtman.com/writing/ | Writing
 
@@ -352,7 +367,7 @@ Every build ships with a write-up of what broke and design notes on why it works
 - Case studyOct 2026 A lead router on Palantir Foundry, and how I tested it → Six scored runs, four draft prompts, and a blind test where my keyword safety rule caught 6 of 12 hazards, so I made it flag-only.
 - Write-upOct 2026 A code fixer that has to prove its fix ↗ What broke, including a held-out fix that passed every test it had and fixed the wrong place, and a final run that hung for over half an hour.
 - Design notesOct 2026 How the code fixer works, and why ↗ The pipeline, what each design choice bought on 19 practice cases, every miss traced to its cause, and the patches checked against upstream's fixes.
-- Write-upSept 2026 A research agent that cites every sentence ↗ What broke, starting with zero evidence on the first run, and why the fix I planned was aimed at the wrong cause.
+- Write-upSept 2026 A research agent that cites its sources ↗ What broke, starting with zero evidence on the first run, and why the fix I planned was aimed at the wrong cause.
 - Design notesSept 2026 How the research agent works, and why ↗ The six-step pipeline, four layers against made-up answers, and a cost ledger that found where the money went.
 - Design notesSept 2026 How the coach works, and how a fake user tests it ↗ The agent loop and its guards, what the model sees, the ten-day simulator, and all 16 runs with their scores.
 - LogOngoing The shipping log ↗ One entry per ship: what it does and the honest version of what broke.
@@ -373,7 +388,7 @@ Every AI result on this site traces back to a run, a trace file or a controlled 
 - 03 A person approves anything risky.
 If one of my agents is about to spend money or talk to someone, it waits for a human.
 Get in touch
-I'm looking for a full-time job that starts after I graduate in May 2027: a forward deployed engineer, AI deployment or deployment strategist role, or AI operations work where I get to build. New York is my first choice, and I'm open to relocating anywhere in the U.S. I'm a U.S. citizen, so I don't need visa sponsorship, and in-office work is fine with me, as are hybrid and remote.
+I'm looking for a full-time job that starts after I graduate in May 2027: a deployment strategist, forward deployed or AI deployment role, or AI operations work where I get to build. New York is my first choice, and I'm open to relocating anywhere in the U.S. I'm a U.S. citizen, so I don't need visa sponsorship, and in-office work is fine with me, as are hybrid and remote.
 - Resume
 - LinkedIn
 - GitHub
@@ -391,36 +406,38 @@ Resume
 Judd Gurtman
 Ann Arbor, MI · Open to relocating (New York preferred) · U.S. citizen
 judd@juddgurtman.com juddgurtman.com linkedin.com/in/judd-gurtman-208769235 github.com/juddg-commits
-University of Michigan senior, graduating May 2027, looking for a deployment strategist or AI deployment job: learning how a customer works, setting up AI for them and building the small tools they need. Customer work since 2022: valet, a restaurant and my own summer business.
+University of Michigan senior, graduating May 2027, looking for a deployment strategist or AI deployment job: learning how a customer works, setting up AI for them and building the small tools they need. I've run my own summer service business, my internship audit led a team to put disclaimers on its live dashboards, and I put my AI tools through blind tests.
 Education
 University of Michigan, School of Information · B.S. Information, Information Analysis · Expected May 2027
 Data-Oriented Programming (Python, SQL), Data Manipulation, Statistics and Data Analysis, User Modeling, and part one of a course project with an outside client. January to April 2027: Applied Machine Learning and part two.
 Experience
 TrueSource, an OnPoint Group company · Data Analytics Intern, remote, six weeks · June to July 2026
-- Audited 29 KPIs across 4 dashboards (31 tabs) and documented 7 mismatches from different date ranges, case types and definitions. The analytics team added disclaimers to the live dashboards and flagged one for a rebuild.
-- My first failure-rate estimate looked alarming. The process owner showed me much of it was routing working as designed. I re-sorted the outcomes into 4 types, and the real rate was far lower, in line with the team's.
+- After my audit, the analytics team put disclaimers on live dashboards and flagged one for a rebuild. Across 29 KPIs on 4 dashboards I found 7 mismatches in dates, case types and definitions, and made 8 recommendations.
+- Took my alarming first failure-rate estimate to the process owner, learned much of it was routing working as designed, and re-sorted the outcomes into 4 types. The real rate was far lower, in line with the team's.
 - Measured how many call records had no linked Salesforce work order, which kept outcomes from being tied to a job. Used AI to sort calls by reason and proposed a first-contact resolution metric.
-- Compared a Power BI model with Salesforce, first on 10 sample records, then by total row count in 2 tables. My manager's review changed my verdict, and I wrote up what my first check missed.
 - Gave five presentations in six weeks, the last one to company leadership.
 Labor for a Neighbor, Aspen · Founder · Summer 2024
-- Started and ran a window washing, yard work and hauling service: 20 to 40 customers in one summer, crew of 3 to 5.
+- Started and ran my own window washing, yard work and hauling business: 20 to 40 customers, crew of 3 to 5.
 Jay's Valet, Aspen · Valet, now valet lead (part-time) · 2022 to present
-- Run shifts that range from 2 or 3 valets to more than 10, depending on the event.
+- Lead shifts at events that need anywhere from 2 or 3 valets to more than 10.
 Bosq, Aspen (Michelin-starred restaurant) · Food runner and server support · Summer 2025
+- Ran food and reset tables at peak service in a sold-out, reservation-only dining room.
 Projects
-AI coding agents, mainly Claude Code, write most of the code. I decide what to build and check the results.
-Lead router on Palantir Foundry · prototype for a made-up plumbing shop, nothing is sent · Oct 2026
-- Sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's own records, and holds it for a person to approve, edit or reject. Uses AIP Logic, AIP Evals, Ontology, Workshop and TypeScript.
-- My own keyword rule, not the AI, was causing false safety warnings. On 24 blind leads it caught 6 of 12 hazards and the AI caught all 12. Now it only flags a lead for a person, and false warnings fell from 15 of 168 test drafts to 0.
+I decide what to build and check the results. AI coding agents, mainly Claude Code, write most of the code.
+Lead router on Palantir Foundry · AIP Logic, Evals, Ontology; prototype for a made-up plumbing shop · Oct 2026
+- A workflow that sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's customer, price and schedule records, and holds it for a person to approve, edit or reject. Nothing is sent.
+- Traced false safety warnings to their root cause: my own keyword rule, not the AI. On 24 blind leads the rule caught 6 of 12 hazards and the AI caught all 12, so I cut it back to a flag for a person.
+- Over 56 test leads drafted 3 times each, drafts with a false warning fell from 15 to 0 and all 48 hazard drafts kept their safety steps. Edits must too: my first check missed all 64 that cut or swapped them, the new one gets 144 of 144 right.
 Catering quote tool · joint prototype with a friend; made-up inquiries, no restaurant has used it · Dec 2026
-- Reads a catering inquiry, prices it from the menu and drafts a reply for a person to approve. It read 33 of 36, 38 of 40, then 40 of 40 messages right on my friend's blind tests, which grade type, headcount and date, not price or food.
-- Most early misses came from fixed rules in the code overruling a correct AI reading. Now the AI copies out the words it relied on, and code checks them.
+- Automates the first draft of a catering quote: reads the inquiry, prices it from the menu, checks the business's published rules (minimums, closed days, delivery area) and leaves the reply for a person to approve.
+- Read 33 of 36, 38 of 40, then 40 of 40 new messages right on my friend's blind tests (type, headcount and date, not price or food). Most early misses were fixed rules overruling a correct AI reading; now code checks the words the AI relied on.
 Code fixer · Python, Claude API, Docker · Oct 2026
-- Takes a small Python repo with failing tests, fixes the bug on a copy, tests it in a container with no network and hands back a patch. On 10 held-out bugs, 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each.
+- Fixes a small Python repo's bug on a copy, runs its tests in a container with no network, and hands back a patch.
+- On 10 held-out bugs (6 from GitHub, fixed there after the model's training data ended), 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each. For 5 of the 6, all 4,141 test inputs gave the maintainers' result.
 Skills and interests
-Data: SQL, Python (pandas), Excel, Power BI (model validation), Salesforce (reports)
-AI: Claude API (tool use, structured outputs), Claude Code, LLM evals, Palantir Foundry
-With Claude Code: TypeScript, JavaScript, REST APIs, Docker, GitHub Actions
+Data: SQL, Python (pandas, REST APIs), Excel, Power BI (model validation), Salesforce (reports)
+AI: Palantir Foundry, Claude API (tool use, structured outputs), LLM evals, Claude Code, Git
+With Claude Code: TypeScript, JavaScript, Docker, GitHub Actions
 Coaching: volunteer youth flag football since 2024; assistant varsity lacrosse at Aspen High School, spring 2026
 Interests: skiing, sports analytics, lacrosse, house music
 
@@ -428,12 +445,12 @@ Interests: skiing, sports analytics, lacrosse, house music
 
 ← All work
 Lead router on Palantir Foundry
-A small plumbing and heating shop gets leads at all hours, and some of them are emergencies. I built a lead router for a made-up shop: it labels each lead, drafts a reply from the shop's own records, and holds every draft in a queue for a person. The data is fictional, and nothing is sent.
+A small plumbing and heating shop gets leads at all hours, some of them emergencies. My prototype, for a made-up shop, sorts each lead, drafts a reply from the shop's own records and holds it for a person to approve, edit or reject. Nothing is sent. Testing it turned up my own mistake: a keyword rule of mine was adding false safety warnings. Now the rule only flags a lead for a person. Drafts with a false warning went from 15 a run to 0, and all 48 drafts for hazard leads kept their safety steps.
 Built: October 2026
 Stack: Ontology, AIP Logic, AIP Evals, Workshop, TypeScript, Claude
 Tested by: 56 test leads, drafted 3 times each (168 calls a run), 6 scored runs (run 1 had the first 48 leads, 144 calls)
 Data: Fictional. Nothing is sent.
-Built with: Claude Code as my pair programmer
+Built with: Claude Code, which wrote most of the code
 [Image: The review queue in Workshop: leads sorted with safety leads first, a no-heat message from a customer with a 6-month-old, and a draft reply that opens with safety steps above Approve, Edit and Reject buttons]
 The review queue. Safety leads sort to the top. This one is a no-heat call with a 6-month-old in the house. Code puts the safety steps at the top of the reply, and a person approves, edits or rejects it.
 [Image: A spam lead offering search rankings, with a draft whose reply is NO_REPLY and whose status is pending]
@@ -443,7 +460,7 @@ The Ontology. Seven object types: Lead, Customer, Job, Service, Opening, Draft a
 [Image: The evaluation suite's list of runs from October 11 to October 26, each with 168 test cases and an average duration of 8 to 10 seconds]
 Scored runs 2 to 6. Each one drafts every lead three times, 168 calls, so I can see what a prompt change did.
 What it is
-A slow reply loses the job, because people call the next company on the list. So I built a lead router for a made-up shop on Palantir's AIP Developer Tier. A classifier in AIP Logic labels each lead by category, urgency and safety hazard. Then a drafting step writes a reply from the shop's own records: customers, past jobs, prices and open appointment windows. Every draft lands in a Workshop queue, where a person approves, edits or rejects it.
+A slow reply can lose the job, because people call the next company on the list. So I built a lead router for a made-up shop on Palantir's AIP Developer Tier. A classifier in AIP Logic labels each lead by category, urgency and safety hazard. Then a drafting step writes a reply from the shop's own records: customers, past jobs, prices and open appointment windows. Every draft lands in a Workshop queue, where a person approves, edits or rejects it.
 Code decides which leads are red, puts the safety instructions at the top of a reply, and checks every fact in a draft before a person sees it.
 - 01 A lead arrives Fictional data
 A message to the shop, at any hour. Some are emergencies and some are spam.
@@ -456,7 +473,7 @@ Code gathers the shop's records for this customer (past jobs, prices, open appoi
 - 05 Check Code
 Puts the safety instructions at the top of a safety reply and checks every fact in the draft before a person sees it.
 - 06 Review A person, in a Workshop queue
-Approves, edits or rejects. A spam draft can only be rejected, and an edit to a safety reply has to keep the full safety opening.
+Approves, edits or rejects. A spam draft can only be rejected, and an edit to a safety reply has to keep the safety steps.
 The results
 Run 1 drafted the first 48 test leads 3 times, 144 calls. Runs 2 to 6 drafted all 56 leads 3 times, 168 calls. The runs are numbered 1 to 6, from October 9 to October 26, 2026.
 What · Before · After · Measured on
@@ -489,7 +506,7 @@ The safety floor is a keyword rule with no model in it, written first in SQL and
 Those 5 false flags put a safety opening on 15 calls in every run from 1 to 5. For most of the project my notes blamed the classifier for them. They were the floor's.
 Then I had a separate Claude session write 24 test leads for the floor, 12 real hazards and 12 lookalikes. Nobody has read their messages. The floor caught 6 of the 12 hazards and left 7 of the 12 lookalikes alone. The classifier got all 72 calls right.
 So the floor only raises a flag now. A hit still makes the lead red and sends it to a person, but the opening comes from the classifier. Run 6 was the first with that change. It had no false openings, all 48 calls on safety leads got their opening, and the judge's score for what a reply avoids went from 140 to 153 of 156.
-The Edit action had the same kind of hole. Its check only looked at the opening's first words, and in my test it let through all 16 cut openings and all 48 swapped ones. Now it matches the hazard's full opening and gets 144 of 144 test cases right.
+The Edit action had the same kind of hole. Its check only looked at the opening's first words, and in my test it let through all 16 cut openings and all 48 swapped ones. Now it matches the hazard's whole opening, except for one sentence on flood replies that may be changed, and gets 144 of 144 test cases right.
 Known limits
 - On two leads (L019 and L052) the key and the prompt disagree, and I left both as they are.
 - Two others (L034 and L055) drop the customer's past job on every call.
@@ -500,19 +517,19 @@ What's next
 The next fix is a better floor, because the classifier has matched the key on every label I've measured since v2. A second version of the floor gets all 56 right on the leads it was written from, but only 8 of 12 hazards and 9 of 12 lookalikes on the blind set. I want a bigger blind set before I trust it. After that comes sending, behind the same approval step, and letting my orchestrator agent call the approval actions.
 How I built it
 Built with help from LLMs, mostly Claude. Claude Code did most of the typing on my laptop, and Claude in the desktop app drove the browser on Foundry. I decided what to build, how to test it, and what counts.
-Next case study Research agent → A brief where every sentence cites its source.
+Next case study Research agent → A brief that cites its sources, and what broke on the way.
 
 ### P11 | https://juddgurtman.com/work/code-fixer/ | Code fixer case study
 
 ← All work
 Code fixer
-Point it at a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits your repo: you get a patch to review and a trace of every step.
+Point it at a small Python repo whose tests fail. Claude finds and fixes the bug on a copy, the tests run in a container with no network, and you get a patch to review. On 10 held-out bugs, all 10 patches passed at first. Then I added hidden tests for the 6 real GitHub bugs, and one patch turned out to fix the wrong place. So I say 9 of 10, at about 8 cents each. For the other 5 real bugs, the patch behaved like the maintainers' fix on every input I tried.
 Code ↗ Design notes ↗ Write-up ↗ The held-out runs ↗
 Shipped: October 2026
 Stack: Python, Claude API (Opus 5.5), Docker (OrbStack)
 Per fix: $0.078 and 43 seconds on the held-out set (runs of Oct 2)
 Tested by: 29 eval cases, 10 of them held out and run once
-Built with: Claude Code as my pair programmer
+Built with: Claude Code, which wrote most of the code
 The results
 I ran the held-out set once, on October 2, 2026, after all the tuning was done, and re-graded the saved patches on October 5. Those runs are public in sample-runs/, so you can check the score yourself.
 What · Result · Measured on

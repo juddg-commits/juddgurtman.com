@@ -26,20 +26,20 @@ const steps = [
   { name: "Classify", who: "Claude Sonnet 5.5, in AIP Logic", text: "Labels the lead by category, urgency and safety hazard." },
   { name: "Draft", who: "TypeScript functions and one model call", text: "Code gathers the shop's records for this customer (past jobs, prices, open appointment windows) and builds the prompt. The model writes the reply." },
   { name: "Check", who: "Code", text: "Puts the safety instructions at the top of a safety reply and checks every fact in the draft before a person sees it." },
-  { name: "Review", who: "A person, in a Workshop queue", text: "Approves, edits or rejects. A spam draft can only be rejected, and an edit to a safety reply has to keep the full safety opening." },
+  { name: "Review", who: "A person, in a Workshop queue", text: "Approves, edits or rejects. A spam draft can only be rejected, and an edit to a safety reply has to keep the safety steps." },
 ];
 ---
-<Base title="Lead router on Palantir Foundry" description="A lead router for a made-up plumbing shop, built on Palantir Foundry: a classifier, drafted replies checked by code, and a queue where a person approves every draft. Six scored runs and a blind test of the safety rule.">
+<Base title="Lead router on Palantir Foundry" description="A lead router for a made-up plumbing shop, built on Palantir Foundry: a classifier, drafted replies checked by code, and a queue where every draft waits for a person. Six scored runs and a blind test of the safety rule.">
   <div class="container-page">
     <StudyHeader
       title="Lead router on Palantir Foundry"
-      pitch="A small plumbing and heating shop gets leads at all hours, and some of them are emergencies. I built a lead router for a made-up shop: it labels each lead, drafts a reply from the shop's own records, and holds every draft in a queue for a person. The data is fictional, and nothing is sent."
+      pitch="A small plumbing and heating shop gets leads at all hours, some of them emergencies. My prototype, for a made-up shop, sorts each lead, drafts a reply from the shop's own records and holds it for a person to approve, edit or reject. Nothing is sent. Testing it turned up my own mistake: a keyword rule of mine was adding false safety warnings. Now the rule only flags a lead for a person. Drafts with a false warning went from 15 a run to 0, and all 48 drafts for hazard leads kept their safety steps."
       facts={[
         { label: "Built", value: "October 2026" },
         { label: "Stack", value: "Ontology, AIP Logic, AIP Evals, Workshop, TypeScript, Claude" },
         { label: "Tested by", value: "56 test leads, drafted 3 times each (168 calls a run), 6 scored runs (run 1 had the first 48 leads, 144 calls)" },
         { label: "Data", value: "Fictional. Nothing is sent." },
-        { label: "Built with", value: "Claude Code as my pair programmer" },
+        { label: "Built with", value: "Claude Code, which wrote most of the code" },
       ]}
       links={[]}
     />
@@ -57,7 +57,7 @@ const steps = [
 
     <div class="study">
       <h2 id="what-it-is">What it is</h2>
-      <p>A slow reply loses the job, because people call the next company on the list. So I built a lead router for a made-up shop on Palantir's AIP Developer Tier. A classifier in AIP Logic labels each lead by category, urgency and safety hazard. Then a drafting step writes a reply from the shop's own records: customers, past jobs, prices and open appointment windows. Every draft lands in a Workshop queue, where a person approves, edits or rejects it.</p>
+      <p>A slow reply can lose the job, because people call the next company on the list. So I built a lead router for a made-up shop on Palantir's AIP Developer Tier. A classifier in AIP Logic labels each lead by category, urgency and safety hazard. Then a drafting step writes a reply from the shop's own records: customers, past jobs, prices and open appointment windows. Every draft lands in a Workshop queue, where a person approves, edits or rejects it.</p>
       <p>Code decides which leads are red, puts the safety instructions at the top of a reply, and checks every fact in a draft before a person sees it.</p>
     </div>
     <div class="max-w-[68ch]"><Flow label="The lead router's six steps" steps={steps} /></div>
@@ -106,7 +106,7 @@ const steps = [
       <p>Those 5 false flags put a safety opening on 15 calls in every run from 1 to 5. For most of the project my notes blamed the classifier for them. They were the floor's.</p>
       <p>Then I had a separate Claude session write 24 test leads for the floor, 12 real hazards and 12 lookalikes. Nobody has read their messages. The floor caught 6 of the 12 hazards and left 7 of the 12 lookalikes alone. The classifier got all 72 calls right.</p>
       <p>So the floor only raises a flag now. A hit still makes the lead red and sends it to a person, but the opening comes from the classifier. Run 6 was the first with that change. It had no false openings, all 48 calls on safety leads got their opening, and the judge's score for what a reply avoids went from 140 to 153 of 156.</p>
-      <p>The Edit action had the same kind of hole. Its check only looked at the opening's first words, and in my test it let through all 16 cut openings and all 48 swapped ones. Now it matches the hazard's full opening and gets 144 of 144 test cases right.</p>
+      <p>The Edit action had the same kind of hole. Its check only looked at the opening's first words, and in my test it let through all 16 cut openings and all 48 swapped ones. Now it matches the hazard's whole opening, except for one sentence on flood replies that may be changed, and gets 144 of 144 test cases right.</p>
 
       <h2 id="known-limits">Known limits</h2>
       <ul>
@@ -126,6 +126,6 @@ const steps = [
 
     </StudyBody>
 
-    <NextStudy href="/work/research-agent/" title="Research agent" text="A brief where every sentence cites its source." />
+    <NextStudy href="/work/research-agent/" title="Research agent" text="A brief that cites its sources, and what broke on the way." />
   </div>
 </Base>

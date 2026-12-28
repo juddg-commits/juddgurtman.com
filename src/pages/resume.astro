@@ -13,45 +13,47 @@ const contact = [
   { label: "github.com/juddg-commits", href: "https://github.com/juddg-commits" },
 ];
 const internship = [
-  "Audited 29 KPIs across 4 dashboards (31 tabs) and documented 7 mismatches from different date ranges, case types and definitions. The analytics team added disclaimers to the live dashboards and flagged one for a rebuild.",
-  "My first failure-rate estimate looked alarming. The process owner showed me much of it was routing working as designed. I re-sorted the outcomes into 4 types, and the real rate was far lower, in line with the team's.",
+  "After my audit, the analytics team put disclaimers on live dashboards and flagged one for a rebuild. Across 29 KPIs on 4 dashboards I found 7 mismatches in dates, case types and definitions, and made 8 recommendations.",
+  "Took my alarming first failure-rate estimate to the process owner, learned much of it was routing working as designed, and re-sorted the outcomes into 4 types. The real rate was far lower, in line with the team's.",
   "Measured how many call records had no linked Salesforce work order, which kept outcomes from being tied to a job. Used AI to sort calls by reason and proposed a first-contact resolution metric.",
-  "Compared a Power BI model with Salesforce, first on 10 sample records, then by total row count in 2 tables. My manager's review changed my verdict, and I wrote up what my first check missed.",
   "Gave five presentations in six weeks, the last one to company leadership.",
 ];
 const jobs = [
   { name: "Labor for a Neighbor, Aspen", role: "Founder", when: "Summer 2024",
-    points: ["Started and ran a window washing, yard work and hauling service: 20 to 40 customers in one summer, crew of 3 to 5."] },
+    points: ["Started and ran my own window washing, yard work and hauling business: 20 to 40 customers, crew of 3 to 5."] },
   { name: "Jay's Valet, Aspen", role: "Valet, now valet lead (part-time)", when: "2022 to present",
-    points: ["Run shifts that range from 2 or 3 valets to more than 10, depending on the event."] },
-  { name: "Bosq, Aspen (Michelin-starred restaurant)", role: "Food runner and server support", when: "Summer 2025", points: [] },
+    points: ["Lead shifts at events that need anywhere from 2 or 3 valets to more than 10."] },
+  { name: "Bosq, Aspen (Michelin-starred restaurant)", role: "Food runner and server support", when: "Summer 2025",
+    points: ["Ran food and reset tables at peak service in a sold-out, reservation-only dining room."] },
 ];
 const projects = [
   {
-    name: "Lead router on Palantir Foundry", href: "https://juddgurtman.com/work/lead-router/", note: "prototype for a made-up plumbing shop, nothing is sent", when: "Oct 2026",
+    name: "Lead router on Palantir Foundry", href: "https://juddgurtman.com/work/lead-router/", note: "AIP Logic, Evals, Ontology; prototype for a made-up plumbing shop", when: "Oct 2026",
     points: [
-      "Sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's own records, and holds it for a person to approve, edit or reject. Uses AIP Logic, AIP Evals, Ontology, Workshop and TypeScript.",
-      "My own keyword rule, not the AI, was causing false safety warnings. On 24 blind leads it caught 6 of 12 hazards and the AI caught all 12. Now it only flags a lead for a person, and false warnings fell from 15 of 168 test drafts to 0.",
+      "A workflow that sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's customer, price and schedule records, and holds it for a person to approve, edit or reject. Nothing is sent.",
+      "Traced false safety warnings to their root cause: my own keyword rule, not the AI. On 24 blind leads the rule caught 6 of 12 hazards and the AI caught all 12, so I cut it back to a flag for a person.",
+      "Over 56 test leads drafted 3 times each, drafts with a false warning fell from 15 to 0 and all 48 hazard drafts kept their safety steps. Edits must too: my first check missed all 64 that cut or swapped them, the new one gets 144 of 144 right.",
     ],
   },
   {
     name: "Catering quote tool", note: "joint prototype with a friend; made-up inquiries, no restaurant has used it", when: "Dec 2026",
     points: [
-      "Reads a catering inquiry, prices it from the menu and drafts a reply for a person to approve. It read 33 of 36, 38 of 40, then 40 of 40 messages right on my friend's blind tests, which grade type, headcount and date, not price or food.",
-      "Most early misses came from fixed rules in the code overruling a correct AI reading. Now the AI copies out the words it relied on, and code checks them.",
+      "Automates the first draft of a catering quote: reads the inquiry, prices it from the menu, checks the business's published rules (minimums, closed days, delivery area) and leaves the reply for a person to approve.",
+      "Read 33 of 36, 38 of 40, then 40 of 40 new messages right on my friend's blind tests (type, headcount and date, not price or food). Most early misses were fixed rules overruling a correct AI reading; now code checks the words the AI relied on.",
     ],
   },
   {
     name: "Code fixer", href: "https://juddgurtman.com/work/code-fixer/", note: "Python, Claude API, Docker", when: "Oct 2026",
     points: [
-      "Takes a small Python repo with failing tests, fixes the bug on a copy, tests it in a container with no network and hands back a patch. On 10 held-out bugs, 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each.",
+      "Fixes a small Python repo's bug on a copy, runs its tests in a container with no network, and hands back a patch.",
+      "On 10 held-out bugs (6 from GitHub, fixed there after the model's training data ended), 10 patches passed the visible tests and 9 the hidden ones, at about 8 cents each. For 5 of the 6, all 4,141 test inputs gave the maintainers' result.",
     ],
   },
 ];
 const skills = [
-  { label: "Data", text: "SQL, Python (pandas), Excel, Power BI (model validation), Salesforce (reports)" },
-  { label: "AI", text: "Claude API (tool use, structured outputs), Claude Code, LLM evals, Palantir Foundry" },
-  { label: "With Claude Code", text: "TypeScript, JavaScript, REST APIs, Docker, GitHub Actions" },
+  { label: "Data", text: "SQL, Python (pandas, REST APIs), Excel, Power BI (model validation), Salesforce (reports)" },
+  { label: "AI", text: "Palantir Foundry, Claude API (tool use, structured outputs), LLM evals, Claude Code, Git" },
+  { label: "With Claude Code", text: "TypeScript, JavaScript, Docker, GitHub Actions" },
   { label: "Coaching", text: "volunteer youth flag football since 2024; assistant varsity lacrosse at Aspen High School, spring 2026" },
   { label: "Interests", text: "skiing, sports analytics, lacrosse, house music" },
 ];
@@ -68,7 +70,7 @@ const skills = [
         <p class="r-name">Judd Gurtman</p>
         <p class="r-contact">Ann Arbor, MI · Open to relocating (New York preferred) · U.S. citizen</p>
         <p class="r-contact">{contact.map((c) => <a href={c.href}>{c.label}</a>)}</p>
-        <p class="r-summary">University of Michigan senior, graduating May 2027, looking for a deployment strategist or AI deployment job: learning how a customer works, setting up AI for them and building the small tools they need. Customer work since 2022: valet, a restaurant and my own summer business.</p>
+        <p class="r-summary">University of Michigan senior, graduating May 2027, looking for a deployment strategist or AI deployment job: learning how a customer works, setting up AI for them and building the small tools they need. I've run my own summer service business, my internship audit led a team to put disclaimers on its live dashboards, and I put my AI tools through blind tests.</p>
       </header>
 
       <section>
@@ -95,7 +97,7 @@ const skills = [
 
       <section>
         <h2>Projects</h2>
-        <p class="r-note">AI coding agents, mainly Claude Code, write most of the code. I decide what to build and check the results.</p>
+        <p class="r-note">I decide what to build and check the results. AI coding agents, mainly Claude Code, write most of the code.</p>
         {projects.map((p) => (
           <div class="r-entry">
             <p class="r-line"><strong>{p.href ? <a href={p.href}>{p.name}</a> : p.name}</strong><span class="r-meta"> · {p.note} · {p.when}</span></p>

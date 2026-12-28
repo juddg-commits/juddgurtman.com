@@ -15,16 +15,16 @@ const steps = [
   { name: "Write and audit", who: "Opus 5, then code", text: "A structured brief with [S#] citations. Code strips citations to sources that don't exist and counts uncited sentences." },
 ];
 ---
-<Base title="Research agent" description="A research agent that splits a hard question, researches the parts in parallel, checks every claim against its quote, and cites every sentence. What broke and the measured results.">
+<Base title="Research agent" description="A research agent that splits a hard question, researches the parts in parallel, checks every claim against its quote, and cites its sources. What broke and the measured results.">
   <div class="container-page">
     <StudyHeader
       title="Research agent"
-      pitch="Ask it a hard question and get back a short brief where every sentence cites a source. It splits the question up, researches the parts in parallel, and checks every claim against the exact quote it came from before anything reaches the brief."
+      pitch="Ask it a hard question and get back a short brief with its sources cited: in the tuned run, 45 of 46 sentences carried a citation and no source was invented. It splits the question up, researches the parts in parallel, and has a second model check each claim against the quote it came from before the brief is written."
       facts={[
         { label: "Shipped", value: "September 2026" },
         { label: "Stack", value: "Python, Claude API (Opus 5 and Sonnet 5), web search" },
         { label: "Per question", value: "$0.37 and 7.5 minutes for a two-part question on the shipped code (run of Sep 28), 6 of those minutes waiting on web search" },
-        { label: "Built with", value: "Claude Code as my pair programmer" },
+        { label: "Built with", value: "Claude Code, which wrote most of the code" },
       ]}
       links={[
         { label: "Code", href: "https://github.com/juddg-commits/year-of-ai/tree/main/apps/research-agent" },
@@ -83,7 +83,7 @@ const steps = [
 
       <h2 id="how-it-avoids-making-things-up">How it avoids making things up</h2>
       <ol>
-        <li><strong>Cite it or it doesn't count.</strong> Text without a citation never reaches the brief; it's logged as uncited.</li>
+        <li><strong>Cite it or it doesn't count.</strong> Research notes without a citation are set aside before writing, and code counts any sentence in the finished brief that lacks one.</li>
         <li><strong>A separate check of every claim against its quote.</strong> The checker judges support, not truth, and fails closed: a claim it skipped counts as unsupported. It caught real misattributions, like a Cleveland Clinic statistic cited to a Mass General Brigham quote.</li>
         <li><strong>The writer only sees checked notes</strong> and has to cite every factual sentence. Partial support has to be hedged.</li>
         <li><strong>Code audits the brief.</strong> It strips citations to sources that don't exist and counts sentences without one.</li>

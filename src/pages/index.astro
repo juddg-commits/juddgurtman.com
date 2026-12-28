@@ -2,43 +2,38 @@
 import Base from "../layouts/Base.astro";
 import ProjectRow from "../components/ProjectRow.astro";
 import ContactButtons from "../components/ContactButtons.astro";
-import { homeProjects, writing } from "../data/projects";
+import { homeExperience, homeProjects, writing } from "../data/projects";
 ---
-<Base title="Judd Gurtman" description="Judd Gurtman builds AI agents and publishes where they break, with the measured numbers behind every claim. Information Analysis, University of Michigan '27, looking for forward deployed and AI deployment roles in New York after May 2027.">
+<Base title="Judd Gurtman" description="Judd Gurtman ran a summer service business and now builds AI tools and publishes where they break. Customer work since 2022, a data analytics internship, and Information Analysis at the University of Michigan '27. Looking for deployment strategist and AI deployment jobs from May 2027, New York first.">
   <section class="container-page grid gap-12 pb-16 pt-14 md:grid-cols-[7fr_4fr] md:gap-[72px] md:pb-20 md:pt-24">
     <div>
-      <h1 class="mb-7 max-w-[17ch] text-[36px] font-semibold leading-[1.1] tracking-[-0.025em] md:text-[46px]">I build AI agents and publish where they break.</h1>
-      <p class="max-w-[54ch] text-[18px] leading-relaxed md:text-[18.5px]">I'm a Michigan senior studying Information Analysis, looking for a forward deployed or AI deployment role in New York after I graduate in May 2027. Since August 2026 I've built a lead router on Palantir Foundry where every draft waits for a person to approve it, and a code fixer that fixed 9 of 10 held-out bugs at $0.078 a fix. My working rule: I check what a number is actually counting before I trust it.</p>
+      <h1 class="mb-7 max-w-[25ch] text-[36px] font-semibold leading-[1.1] tracking-[-0.025em] md:text-[46px]">I ran a summer service business. Now I build AI tools and publish where they break.</h1>
+      <p class="max-w-[54ch] text-[18px] leading-relaxed md:text-[18.5px]">I'm a University of Michigan senior looking for a deployment strategist or AI deployment job after I graduate in May 2027, New York first. I've worked with customers every year since 2022, and in summer 2024 I ran my own window washing and yard work business with 20 to 40 customers. At TrueSource, my audit led the analytics team to put disclaimers on its live dashboards. Since August I've built AI tools, including prototypes on made-up requests where every draft waits for a person. In one blind test, my own safety rule missed 6 of 12 hazards and the AI caught all 12, so I changed the rule.</p>
       <ContactButtons class="mt-8" />
       <p class="mt-5 text-[15px]"><a href="/ask/" class="link-accent">Or ask Judd Bot about my work →</a></p>
     </div>
     <dl class="self-end border-t-2 border-ink text-[14.5px]">
-      <div class="grid grid-cols-[110px_1fr] gap-3 border-b border-line py-2.5"><dt class="text-muted">Looking for</dt><dd class="text-ink">Forward deployed and AI deployment roles after May 2027, New York first</dd></div>
+      <div class="grid grid-cols-[110px_1fr] gap-3 border-b border-line py-2.5"><dt class="text-muted">Looking for</dt><dd class="text-ink">Deployment strategist and AI deployment jobs from May 2027, New York first</dd></div>
+      <div class="grid grid-cols-[110px_1fr] gap-3 border-b border-line py-2.5"><dt class="text-muted">Customers</dt><dd class="text-ink">Every year since 2022: valet (now lead), a Michelin-starred restaurant, my own service business</dd></div>
+      <div class="grid grid-cols-[110px_1fr] gap-3 border-b border-line py-2.5"><dt class="text-muted">Internship</dt><dd class="text-ink">Data analytics, TrueSource, summer 2026</dd></div>
       <div class="grid grid-cols-[110px_1fr] gap-3 border-b border-line py-2.5"><dt class="text-muted">Studying</dt><dd class="text-ink">Information Analysis, Michigan '27</dd></div>
-      <div class="grid grid-cols-[110px_1fr] gap-3 border-b border-line py-2.5"><dt class="text-muted">Building</dt><dd class="text-ink">A fleet of AI agents run by one orchestrator</dd></div>
-      <div class="grid grid-cols-[110px_1fr] gap-3 border-b border-line py-2.5"><dt class="text-muted">Last role</dt><dd class="text-ink">Data Analytics Intern, TrueSource</dd></div>
     </dl>
+  </section>
+
+  <section class="container-page pt-16 md:pt-20" aria-labelledby="experience-title">
+    <div class="section-head"><h2 id="experience-title">Experience</h2><a href="/experience/">More →</a></div>
+    {homeExperience.map((p) => <ProjectRow project={p} />)}
   </section>
 
   <section class="container-page pt-16 md:pt-20" aria-labelledby="work-title">
     <div class="section-head"><h2 id="work-title">Selected work</h2><a href="/work/">All work →</a></div>
+    <p class="max-w-[68ch] pt-6">I decide what to build and check the results. AI coding agents, mainly Claude Code, write most of the code.</p>
     {homeProjects.map((p) => <ProjectRow project={p} />)}
   </section>
 
-  <section class="container-page grid gap-14 pt-16 md:grid-cols-2 md:gap-16 md:pt-20">
-    <div>
-      <div class="section-head"><h2>Experience</h2><a href="/experience/">More →</a></div>
-      <a href="/experience/" class="group block border-b border-line py-4 no-underline">
-        <span class="flex justify-between gap-4"><strong class="font-medium text-ink group-hover:underline group-hover:underline-offset-4">Data Analytics Intern, TrueSource</strong><span class="shrink-0 text-[14px] text-muted">Summer 2026</span></span>
-        <span class="mt-1 block text-[14.5px]">Audited 29 KPIs across 4 dashboards and documented 7 mismatches between them. The analytics team added disclaimers to the live dashboards.</span>
-      </a>
-      <a href="/experience/" class="group block border-b border-line py-4 no-underline">
-        <span class="flex justify-between gap-4"><strong class="font-medium text-ink group-hover:underline group-hover:underline-offset-4">Assistant varsity lacrosse coach, Aspen High School</strong><span class="shrink-0 text-[14px] text-muted">Spring 2026</span></span>
-        <span class="mt-1 block text-[14.5px]">Also a volunteer youth flag football coach since 2024.</span>
-      </a>
-    </div>
-    <div>
-      <div class="section-head"><h2>Writing</h2><a href="/writing/">All writing →</a></div>
+  <section class="container-page pt-16 md:pt-20" aria-labelledby="writing-title">
+    <div class="section-head"><h2 id="writing-title">Writing</h2><a href="/writing/">All writing →</a></div>
+    <div class="grid md:grid-cols-2 md:gap-16">
       {writing.slice(0, 2).map((w) => (
         <a href={w.href} class="group block border-b border-line py-4 no-underline">
           <span class="flex justify-between gap-4"><strong class="font-medium text-ink group-hover:underline group-hover:underline-offset-4">{w.title}</strong><span class="shrink-0 text-[14px] text-muted">{w.when}</span></span>

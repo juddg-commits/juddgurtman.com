@@ -22,9 +22,9 @@ export const aiProjects: Project[] = [
     when: "Dec 2026",
     stack: "AI agents · TypeScript · blind tests",
     summary:
-      "A joint prototype with a friend. It reads a catering inquiry, prices it from the published menu, applies the business's rules and drafts a reply for a person to approve. I directed AI agents to build and test it. The blind tests grade how it reads a message (what kind it is, headcount, date), not the price or the food. All test data was invented, and no restaurant staff have used it yet.",
+      "A joint prototype with a friend, whose side wrote and graded the blind tests. It reads a catering inquiry, prices it from the published menu, checks the business's published rules and drafts a reply for a person to approve. Most early misses were fixed rules overruling a correct AI reading, so now the AI copies out the words it relied on and code checks them. AI agents wrote the code. Every test inquiry was invented, and no restaurant has used it.",
     results: [
-      { label: "Messages read right, last blind test", value: "40 / 40" },
+      { label: "Messages read right, last blind test (type, plus headcount and date on quote requests; not price or food)", value: "40 / 40" },
       { label: "The two blind tests before it", value: "33 / 36, 38 / 40" },
     ],
     links: [],
@@ -37,10 +37,11 @@ export const aiProjects: Project[] = [
     summary:
       "A lead router for a made-up plumbing and heating shop. A classifier labels each lead by category, urgency and safety hazard, a drafting step writes a reply from the shop's own records, and every draft waits in a queue for a person to approve, edit or reject. The data is fictional, and nothing is sent.",
     results: [
-      { label: "Calls with every field right, run 3 → run 5", value: "79 → 99 of 168" },
-      { label: "Blind safety leads, classifier calls right", value: "72 / 72" },
-      { label: "Hazards my keyword rule caught on those leads", value: "6 / 12" },
       { label: "False safety openings, runs 1 to 5 → run 6", value: "15 → 0" },
+      { label: "Hazards caught in a blind test: AI vs. my rule", value: "12 vs. 6 of 12" },
+      { label: "Edits that cut or swapped the safety steps, let through by my first check", value: "64 / 64" },
+      { label: "The new check, test cases right", value: "144 / 144" },
+      { label: "Calls with every field right, run 3 → run 5", value: "79 → 99 of 168" },
     ],
     links: [],
   },
@@ -70,7 +71,7 @@ export const aiProjects: Project[] = [
     when: "Sept 2026",
     stack: "Python · Claude API · web search",
     summary:
-      "Ask it a hard question. It splits the question into smaller ones, researches them in parallel, checks every claim against the exact quote it came from, and writes a brief where every sentence cites a source.",
+      "Ask it a hard question. It splits the question into smaller ones and researches them in parallel. A second model checks each claim against the quote it came from, and the agent writes a short brief that cites its sources.",
     results: [
       { label: "Weakly supported claims, saved replay", value: "66% → 54%" },
       { label: "Sentences with a citation, tuned run", value: "45 / 46" },
@@ -125,24 +126,60 @@ export const aiProjects: Project[] = [
 // Home shows three projects, each with at most two results in plain words. Work shows every
 // project with all its results. The numbers are the same ones the case studies give a run for.
 const homeResults: Record<string, Result[]> = {
-  "lead-router": [
+  "Lead router on Palantir Foundry": [
     { label: "False safety warnings per run", value: "15 → 0" },
     { label: "Hazards caught in a blind test: AI vs. my rule", value: "12 vs. 6 of 12" },
   ],
-  "code-fixer": [
-    { label: "Held-out bugs fixed", value: "9 of 10" },
-    { label: "Cost per fix", value: "$0.078" },
+  "Catering quote tool (prototype)": [
+    { label: "Messages read right, last blind test (type, plus headcount and date on quote requests; not price or food)", value: "40 / 40" },
+    { label: "The two blind tests before it", value: "33 / 36, 38 / 40" },
   ],
-  "agent-fleet": [
-    { label: "Agents it runs as tools so far", value: "2" },
-    { label: "One research call through it", value: "$0.22, 73 s" },
+  "Code fixer": [
+    { label: "Held-out bugs fixed", value: "9 of 10" },
+    { label: "Real GitHub bugs where the fix behaves like the maintainers'", value: "5 of 6" },
   ],
 };
 
-export const homeProjects: Project[] = Object.keys(homeResults).map((slug) => ({
-  ...aiProjects.find((p) => p.slug === slug)!,
-  results: homeResults[slug],
+export const homeProjects: Project[] = Object.keys(homeResults).map((title) => ({
+  ...aiProjects.find((p) => p.title === title)!,
+  results: homeResults[title],
 }));
+
+// The work with real customers and colleagues comes before the projects on Home.
+export const homeExperience: Project[] = [
+  {
+    title: "Data Analytics Intern, TrueSource",
+    when: "Summer 2026",
+    stack: "Remote, six weeks",
+    summary:
+      "After my audit, the analytics team put disclaimers on its live dashboards and flagged one for a rebuild. My first failure-rate estimate looked alarming. I took it to the person who owned the process, learned much of it was routing working as designed, and corrected it.",
+    results: [
+      { label: "KPIs checked, on 4 dashboards", value: "29" },
+      { label: "Mismatches documented", value: "7" },
+      { label: "Consolidation recommendations", value: "8" },
+    ],
+    links: [],
+  },
+  {
+    title: "Founder, Labor for a Neighbor",
+    when: "Summer 2024",
+    stack: "Aspen",
+    summary: "I started and ran my own window washing, yard work and hauling business.",
+    results: [
+      { label: "Customers in one summer", value: "20 to 40" },
+      { label: "Crew", value: "3 to 5" },
+    ],
+    links: [],
+  },
+  {
+    title: "Valet, now valet lead, Jay's Valet",
+    when: "2022 to now",
+    stack: "Aspen, part-time",
+    summary:
+      "I lead shifts at events that need anywhere from 2 or 3 valets to more than 10. In summer 2025 I also ran food at Bosq, a Michelin-starred restaurant.",
+    links: [],
+  },
+];
 
 export const dataProjects: Project[] = [
   {
@@ -187,7 +224,7 @@ export const writing = [
     href: "https://github.com/juddg-commits/year-of-ai/blob/main/apps/code-fixer/DESIGN.md",
   },
   {
-    title: "A research agent that cites every sentence",
+    title: "A research agent that cites its sources",
     kind: "Write-up",
     when: "Sept 2026",
     summary: "What broke, starting with zero evidence on the first run, and why the fix I planned was aimed at the wrong cause.",

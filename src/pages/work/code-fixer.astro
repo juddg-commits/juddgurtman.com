@@ -56,17 +56,17 @@ const handcheck = [
   ["tomlkit-550", "500", "270", "0"],
 ];
 ---
-<Base title="Code fixer" description="A code fixer that copies a Python repo with failing tests, lets Claude fix the bug in a locked-down container, and checks the patch in a fresh one. 9 of 10 held-out bugs fixed, and a close look at the one it missed.">
+<Base title="Code fixer" description="A code fixer that copies a Python repo with failing tests, lets Claude fix the bug on a copy, and tests the patch in a locked-down container. 9 of 10 held-out bugs fixed, and a close look at the one it missed.">
   <div class="container-page">
     <StudyHeader
       title="Code fixer"
-      pitch="Point it at a small Python repo whose tests fail. It copies the repo, runs the tests in a locked-down container, lets Claude find and fix the bug with five tools, and checks the result in a fresh container. It never edits your repo: you get a patch to review and a trace of every step."
+      pitch="Point it at a small Python repo whose tests fail. Claude finds and fixes the bug on a copy, the tests run in a container with no network, and you get a patch to review. On 10 held-out bugs, all 10 patches passed at first. Then I added hidden tests for the 6 real GitHub bugs, and one patch turned out to fix the wrong place. So I say 9 of 10, at about 8 cents each. For the other 5 real bugs, the patch behaved like the maintainers' fix on every input I tried."
       facts={[
         { label: "Shipped", value: "October 2026" },
         { label: "Stack", value: "Python, Claude API (Opus 5.5), Docker (OrbStack)" },
         { label: "Per fix", value: "$0.078 and 43 seconds on the held-out set (runs of Oct 2)" },
         { label: "Tested by", value: "29 eval cases, 10 of them held out and run once" },
-        { label: "Built with", value: "Claude Code as my pair programmer" },
+        { label: "Built with", value: "Claude Code, which wrote most of the code" },
       ]}
       links={[
         { label: "Code", href: "https://github.com/juddg-commits/year-of-ai/tree/main/apps/code-fixer" },

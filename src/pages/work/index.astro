@@ -7,11 +7,12 @@ import { aiProjects, dataProjects } from "../../data/projects";
   <div class="container-page">
     <header class="border-b border-line pb-10 pt-12 md:pt-16">
       <h1 class="mb-4 text-[36px] font-semibold tracking-[-0.025em] md:text-[44px]">Work</h1>
-      <p class="max-w-[60ch] text-[18px] leading-relaxed">The Year of AI is one project at a time, shipped in public, each with a write-up of what broke. Every number below came from a measured run, and each case study says which one.</p>
+      <p class="max-w-[60ch] text-[18px] leading-relaxed">My AI projects and their results, with the limits beside them. Most have a case study that says how I tested it and what broke.</p>
     </header>
 
     <section class="pt-14" aria-labelledby="ai">
       <div class="section-head"><h2 id="ai">AI projects</h2></div>
+      <p class="max-w-[68ch] pt-6">I decide what to build and check the results. AI coding agents, mainly Claude Code, write most of the code.</p>
       {aiProjects.map((p) => <ProjectRow project={p} />)}
     </section>
 
