@@ -140,6 +140,21 @@
    "firstSeen": "2026-12-23"
   },
   {
+   "id": "greenhouse:intercom:8511095",
+   "company": "Intercom",
+   "title": "Staff Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511095",
+   "location": "San Francisco, California",
+   "places": [
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-23"
+  },
+  {
    "id": "greenhouse:intercom:8511122",
    "company": "Intercom",
    "title": "Staff Forward Deployed Engineer",
@@ -163,21 +178,6 @@
    "location": "New York, New York",
    "places": [
     "New York"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "greenhouse:intercom:8511095",
-   "company": "Intercom",
-   "title": "Staff Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511095",
-   "location": "San Francisco, California",
-   "places": [
-    "San Francisco Bay Area"
    ],
    "early": "no",
    "years": null,
@@ -1479,12 +1479,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507949008",
+   "id": "greenhouse:anthropic:5507943008",
    "company": "Anthropic",
    "title": "Applied AI Architect,Cybersecurity",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
-   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
+   "location": "Singapore",
    "places": [
     "Outside the US"
    ],
@@ -1494,12 +1494,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507943008",
+   "id": "greenhouse:anthropic:5507949008",
    "company": "Anthropic",
    "title": "Applied AI Architect,Cybersecurity",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
-   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
+   "location": "Sydney, Australia",
    "places": [
     "Outside the US"
    ],
@@ -1648,12 +1648,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507447008",
+   "id": "greenhouse:anthropic:5507449008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
-   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "location": "Seoul, South Korea",
    "places": [
     "Outside the US"
    ],
@@ -1663,12 +1663,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507449008",
+   "id": "greenhouse:anthropic:5507447008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+   "location": "Tokyo, Japan",
    "places": [
     "Outside the US"
    ],
@@ -2509,14 +2509,14 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8437871",
+   "id": "greenhouse:intercom:8437896",
    "company": "Intercom",
    "title": "Staff Forward Deployed Product Manager",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
-   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
+   "location": "Chicago, Illinois",
    "places": [
-    "New York"
+    "Chicago"
    ],
    "early": "no",
    "years": null,
@@ -2539,14 +2539,14 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8437896",
+   "id": "greenhouse:intercom:8437871",
    "company": "Intercom",
    "title": "Staff Forward Deployed Product Manager",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
-   "location": "Chicago, Illinois",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
+   "location": "New York, New York",
    "places": [
-    "Chicago"
+    "New York"
    ],
    "early": "no",
    "years": null,
@@ -2830,36 +2830,6 @@
    "firstSeen": "2026-12-22"
   },
   {
-   "id": "ashby:tenex:252d8484-d6f1-4df1-9871-692470408188",
-   "company": "Tenex",
-   "title": "Forward Deployed Implementation Engineer (Germany)",
-   "kind": "Forward deployed",
-   "url": "https://jobs.ashbyhq.com/tenex/252d8484-d6f1-4df1-9871-692470408188",
-   "location": "Remote-Germany",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": 2,
-   "posted": "2026-11-30",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:tenex:2d7af4e6-8cba-464f-af02-dcf6d2451f1a",
-   "company": "Tenex",
-   "title": "Forward Deployed Implementation Engineer (London)",
-   "kind": "Forward deployed",
-   "url": "https://jobs.ashbyhq.com/tenex/2d7af4e6-8cba-464f-af02-dcf6d2451f1a",
-   "location": "Remote-United Kingdom",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": 2,
-   "posted": "2026-11-30",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:happyrobot.ai:4fcffc26-ea08-41e2-b85d-9f076d97419c",
    "company": "HappyRobot",
    "title": "Forward Deployed Engineer",
@@ -3027,21 +2997,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8416797",
-   "company": "Intercom",
-   "title": "Senior Forward Deployed Data Scientist",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8416797",
-   "location": "New York, New York",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-11-25",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8416775",
    "company": "Intercom",
    "title": "Senior Forward Deployed Data Scientist",
@@ -3050,6 +3005,21 @@
    "location": "Chicago, Illinois",
    "places": [
     "Chicago"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-11-25",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8416797",
+   "company": "Intercom",
+   "title": "Senior Forward Deployed Data Scientist",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8416797",
+   "location": "New York, New York",
+   "places": [
+    "New York"
    ],
    "early": "no",
    "years": null,
@@ -4099,21 +4069,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8375230",
-   "company": "Intercom",
-   "title": "Director, Solutions Engineering",
-   "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8375230",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-11-10",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8375211",
    "company": "Intercom",
    "title": "Director, Solutions Engineering",
@@ -4124,6 +4079,21 @@
     "New York",
     "San Francisco Bay Area",
     "Remote (US)"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-11-10",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8375230",
+   "company": "Intercom",
+   "title": "Director, Solutions Engineering",
+   "kind": "Solutions",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8375230",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
    ],
    "early": "no",
    "years": 5,
@@ -4622,6 +4592,21 @@
    "years": 3,
    "posted": "2026-11-05",
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "ashby:tenexlabs:4b4c75fe-ae6d-4712-8187-1b2944e7484a",
+   "company": "Tenex",
+   "title": "Engineering Manager, Forward Deployed Engineering",
+   "kind": "Forward deployed",
+   "url": "https://jobs.ashbyhq.com/tenexlabs/4b4c75fe-ae6d-4712-8187-1b2944e7484a",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-11-05",
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "greenhouse:anthropic:5472677008",
@@ -7741,21 +7726,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8144761",
-   "company": "Intercom",
-   "title": "Senior Solutions Engineer",
-   "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8144761",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-08-26",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8122767",
    "company": "Intercom",
    "title": "Senior Solutions Engineer",
@@ -7764,6 +7734,21 @@
    "location": "San Francisco, California",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-08-26",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8144761",
+   "company": "Intercom",
+   "title": "Senior Solutions Engineer",
+   "kind": "Solutions",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8144761",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
    ],
    "early": "no",
    "years": 5,
@@ -7969,6 +7954,21 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "ashby:tenexlabs:0f7a4687-5eca-4092-9ce1-20e8ba22616a",
+   "company": "Tenex",
+   "title": "Business Operations Analyst",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/tenexlabs/0f7a4687-5eca-4092-9ce1-20e8ba22616a",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 2,
+   "posted": "2026-08-19",
+   "firstSeen": "2026-12-28"
+  },
+  {
    "id": "greenhouse:intercom:8128393",
    "company": "Intercom",
    "title": "Senior AI Deployment Consultant",
@@ -8078,6 +8078,36 @@
    "years": 8,
    "posted": "2026-08-17",
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "ashby:tenexlabs:9b1b3bef-071a-4a1c-8607-d4765e3e497b",
+   "company": "Tenex",
+   "title": "Associate Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://jobs.ashbyhq.com/tenexlabs/9b1b3bef-071a-4a1c-8607-d4765e3e497b",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "yes",
+   "years": null,
+   "posted": "2026-08-17",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "ashby:tenexlabs:f27221d6-a9b7-47db-9d30-f90487eab01a",
+   "company": "Tenex",
+   "title": "Senior Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://jobs.ashbyhq.com/tenexlabs/f27221d6-a9b7-47db-9d30-f90487eab01a",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-08-17",
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "greenhouse:cresta:5389409008",
@@ -9058,6 +9088,21 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "ashby:tenexlabs:8f6930f7-e7a8-477c-9f8f-ae766edc8486",
+   "company": "Tenex",
+   "title": "Senior AI Strategist",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/tenexlabs/8f6930f7-e7a8-477c-9f8f-ae766edc8486",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-06-25",
+   "firstSeen": "2026-12-28"
+  },
+  {
    "id": "ashby:ramp:6a7e382f-240a-4952-b9e5-7fe2b3856bc9",
    "company": "Ramp",
    "title": "Applied AI Engineer, Fullstack",
@@ -9412,19 +9457,34 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:tenex:d2d8fd0c-54d4-45e8-8e8e-4c13f3518bca",
+   "id": "ashby:tenexlabs:a7b5a192-5ed9-469b-95e2-90d401c025b9",
    "company": "Tenex",
-   "title": "Forward Deployed Security Engineer",
-   "kind": "Forward deployed",
-   "url": "https://jobs.ashbyhq.com/tenex/d2d8fd0c-54d4-45e8-8e8e-4c13f3518bca",
-   "location": "Kansas City, MO SOC; Sarasota, FL HQ; Scottsdale, AZ",
+   "title": "AI Strategist",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/tenexlabs/a7b5a192-5ed9-469b-95e2-90d401c025b9",
+   "location": "New York City",
    "places": [
-    "Elsewhere in the US"
+    "New York"
    ],
-   "early": "no",
-   "years": 3,
-   "posted": "2026-06-03",
-   "firstSeen": "2026-12-21"
+   "early": "unstated",
+   "years": null,
+   "posted": "2026-06-04",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "ashby:tenexlabs:2a359a2a-d5ed-48e8-96b8-b93826110ee9",
+   "company": "Tenex",
+   "title": "Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://jobs.ashbyhq.com/tenexlabs/2a359a2a-d5ed-48e8-96b8-b93826110ee9",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "unstated",
+   "years": null,
+   "posted": "2026-06-04",
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "ashby:openai:11aaa7ee-21b6-431f-99b1-42c4b830949e",
@@ -9470,21 +9530,6 @@
    ],
    "early": "no",
    "years": 5,
-   "posted": "2026-06-01",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:tenex:e3b889ab-b833-4fc8-b534-1492d85a30b4",
-   "company": "Tenex",
-   "title": "Forward Deployed Data Engineer",
-   "kind": "Forward deployed",
-   "url": "https://jobs.ashbyhq.com/tenex/e3b889ab-b833-4fc8-b534-1492d85a30b4",
-   "location": "Kansas City, MO SOC; Sarasota, FL HQ; Scottsdale, AZ",
-   "places": [
-    "Elsewhere in the US"
-   ],
-   "early": "no",
-   "years": 3,
    "posted": "2026-06-01",
    "firstSeen": "2026-12-21"
   },
@@ -9730,21 +9775,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:tenex:4a4de5b6-1f39-4c99-8032-38fe3078482b",
-   "company": "Tenex",
-   "title": "Forward Deployed Implementation Engineer",
-   "kind": "Forward deployed",
-   "url": "https://jobs.ashbyhq.com/tenex/4a4de5b6-1f39-4c99-8032-38fe3078482b",
-   "location": "Kansas City, MO SOC; Sarasota, FL HQ; Scottsdale, AZ",
-   "places": [
-    "Elsewhere in the US"
-   ],
-   "early": "no",
-   "years": 2,
-   "posted": "2026-05-12",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:arizeai:5993317004",
    "company": "Arize AI",
    "title": "Forward Deployed Engineer, APJ",
@@ -9903,21 +9933,6 @@
    "kind": "Forward deployed",
    "url": "https://jobs.ashbyhq.com/openai/4c078f82-93b9-427c-8fd8-95de198884b4",
    "location": "Singapore",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-04-21",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:tenex:ad61866e-7560-481b-9778-1b29aa310381",
-   "company": "Tenex",
-   "title": "Customer Engineering - EMEA",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/tenex/ad61866e-7560-481b-9778-1b29aa310381",
-   "location": "Remote-United Kingdom",
    "places": [
     "Outside the US"
    ],
@@ -10747,21 +10762,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:gleanwork:4651991005",
-   "company": "Glean",
-   "title": "Founding Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651991005",
-   "location": "Remote - US",
-   "places": [
-    "Remote (US)"
-   ],
-   "early": "no",
-   "years": 4,
-   "posted": "2026-01-21",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:gleanwork:4651990005",
    "company": "Glean",
    "title": "Founding Forward Deployed Engineer",
@@ -10770,6 +10770,21 @@
    "location": "Mountain View, CA",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 4,
+   "posted": "2026-01-21",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:gleanwork:4651991005",
+   "company": "Glean",
+   "title": "Founding Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651991005",
+   "location": "Remote - US",
+   "places": [
+    "Remote (US)"
    ],
    "early": "no",
    "years": 4,
