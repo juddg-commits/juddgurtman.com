@@ -22,7 +22,7 @@ const shots = [
 ];
 const steps = [
   { name: "A lead arrives", who: "Fictional data", text: "A message to the shop, at any hour. Some are emergencies and some are spam." },
-  { name: "Safety floor", who: "A SQL rule, no model", text: "Reads the subject, the message and the outdoor temperature and flags gas, carbon monoxide, flooding or no heat. A hit makes the lead red and sends it to a person." },
+  { name: "Safety floor", who: "A keyword rule, no model", text: "Reads the subject, the message and the outdoor temperature and flags gas, carbon monoxide, flooding or no heat. A hit makes the lead red and sends it to a person." },
   { name: "Classify", who: "Claude Sonnet 5.5, in AIP Logic", text: "Labels the lead by category, urgency and safety hazard." },
   { name: "Draft", who: "TypeScript functions and one model call", text: "Code gathers the shop's records for this customer (past jobs, prices, open appointment windows) and builds the prompt. The model writes the reply." },
   { name: "Check", who: "Code", text: "Puts the safety instructions at the top of a safety reply and checks every fact in the draft before a person sees it." },
@@ -68,11 +68,11 @@ const steps = [
       <table class="data-table">
         <thead><tr><th>What</th><th>Before</th><th>After</th><th>Measured on</th></tr></thead>
         <tbody>
-          <tr><td>Calls with every field right</td><td class="n">79 of 168</td><td class="n">99 of 168</td><td>Run 3 (Oct 12, prompt v2) vs. run 5 (Oct 26, prompt v4), on the final key and one judge wording</td></tr>
+          <tr><td>Calls with every field right</td><td class="n">79 of 168</td><td class="n">99 of 168</td><td>Run 3 (Oct 12, prompt v2) vs. run 5 (Oct 26, prompt v4), with the same judge wording. One lead's grading line changed in between, worth up to 3 calls</td></tr>
           <tr><td>Calls with a false safety opening</td><td class="n">15</td><td class="n">0</td><td>Every run from 1 to 5 vs. run 6 (Oct 26), the first after the safety rule became flag-only</td></tr>
           <tr><td>Safety-lead calls that got their opening</td><td class="n"></td><td class="n">48 of 48</td><td>Run 6</td></tr>
           <tr><td>Blind safety leads: the classifier</td><td class="n"></td><td class="n">72 of 72</td><td>24 leads written by a separate session, 3 calls each (Oct 26)</td></tr>
-          <tr><td>Blind safety leads: my SQL rule</td><td class="n"></td><td class="n">6 of 12</td><td>The real hazards among those 24 leads. It also left 7 of the 12 lookalikes alone</td></tr>
+          <tr><td>Blind safety leads: my keyword rule</td><td class="n"></td><td class="n">6 of 12</td><td>The real hazards among those 24 leads. It also left 7 of the 12 lookalikes alone</td></tr>
           <tr><td>Time to draft</td><td class="n"></td><td class="n">about 9 s</td><td>The median per eval call in run 6. The 90th percentile was 13 seconds</td></tr>
         </tbody>
       </table>
@@ -102,7 +102,7 @@ const steps = [
       <p>I stopped after run 5, when v4 matched v3 at 99 of 168 calls with every field right, and wrote the leftover misses down as known limits instead of writing a fifth prompt.</p>
 
       <h2 id="the-safety-floor">The safety floor</h2>
-      <p>The safety floor is a SQL rule with no model in it. It reads a lead's subject, message and the outdoor temperature and flags gas, carbon monoxide, flooding or no heat. At first a floor hit also chose the safety opening a draft starts with. On the 56 leads it was right on 50, with 5 false flags and 1 miss.</p>
+      <p>The safety floor is a keyword rule with no model in it, written first in SQL and then built as a pipeline on Foundry. It reads a lead's subject, message and the outdoor temperature and flags gas, carbon monoxide, flooding or no heat. At first a floor hit also chose the safety opening a draft starts with. On the 56 leads it was right on 50, with 5 false flags and 1 miss.</p>
       <p>Those 5 false flags put a safety opening on 15 calls in every run from 1 to 5. For most of the project my notes blamed the classifier for them. They were the floor's.</p>
       <p>Then I had a separate Claude session write 24 test leads for the floor, 12 real hazards and 12 lookalikes. Nobody has read their messages. The floor caught 6 of the 12 hazards and left 7 of the 12 lookalikes alone. The classifier got all 72 calls right.</p>
       <p>So the floor only raises a flag now. A hit still makes the lead red and sends it to a person, but the opening comes from the classifier. Run 6 was the first with that change. It had no false openings, all 48 calls on safety leads got their opening, and the judge's score for what a reply avoids went from 140 to 153 of 156.</p>

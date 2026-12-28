@@ -20,12 +20,12 @@ export const aiProjects: Project[] = [
   {
     title: "Catering quote tool (prototype)",
     when: "Dec 2026",
-    stack: "AI agents · TypeScript · sealed tests",
+    stack: "AI agents · TypeScript · blind tests",
     summary:
-      "A prototype for a multi-location restaurant group. It reads a catering inquiry, prices it from the published menu, applies the business's rules and drafts a reply for a person to approve. I directed AI agents to build and test it. All test data was invented, and nobody at the restaurants has used it yet.",
+      "A joint prototype with a friend. It reads a catering inquiry, prices it from the published menu, applies the business's rules and drafts a reply for a person to approve. I directed AI agents to build and test it. The blind tests grade how it reads a message (what kind it is, headcount, date), not the price or the food. All test data was invented, and no restaurant staff have used it yet.",
     results: [
-      { label: "Partner's final sealed test, one run", value: "40 / 40" },
-      { label: "The two sealed tests before it", value: "33 / 36, 38 / 40" },
+      { label: "Messages read right, last blind test", value: "40 / 40" },
+      { label: "The two blind tests before it", value: "33 / 36, 38 / 40" },
     ],
     links: [],
   },
@@ -39,7 +39,7 @@ export const aiProjects: Project[] = [
     results: [
       { label: "Calls with every field right, run 3 → run 5", value: "79 → 99 of 168" },
       { label: "Blind safety leads, classifier calls right", value: "72 / 72" },
-      { label: "Real hazards my SQL rule caught on those leads", value: "6 / 12" },
+      { label: "Hazards my keyword rule caught on those leads", value: "6 / 12" },
       { label: "False safety openings, runs 1 to 5 → run 6", value: "15 → 0" },
     ],
     links: [],
@@ -114,7 +114,7 @@ export const aiProjects: Project[] = [
     summary:
       "The assistant on this site. Ask it about my work by voice or text: it answers only from a public list of facts and the text of this site's pages, cites a source for every answer, takes you to any page you ask for, and says it doesn't know rather than guess. Code checks every answer before a visitor sees it.",
     results: [
-      { label: "Eval questions passed, run of Nov 24", value: "111 / 111" },
+      { label: "Eval questions passed, run of Dec 13", value: "112 / 113" },
       { label: "Questions per visitor per minute", value: "6" },
     ],
     cta: { label: "Try it", href: "/ask/" },
@@ -127,7 +127,7 @@ export const aiProjects: Project[] = [
 const homeResults: Record<string, Result[]> = {
   "lead-router": [
     { label: "False safety warnings per run", value: "15 → 0" },
-    { label: "Blind test: classifier vs. my SQL rule", value: "72/72 vs. 6/12" },
+    { label: "Hazards caught in a blind test: AI vs. my rule", value: "12 vs. 6 of 12" },
   ],
   "code-fixer": [
     { label: "Held-out bugs fixed", value: "9 of 10" },
@@ -135,7 +135,7 @@ const homeResults: Record<string, Result[]> = {
   ],
   "agent-fleet": [
     { label: "Agents it runs as tools so far", value: "2" },
-    { label: "One research call through it", value: "$0.37, 7.5 min" },
+    { label: "One research call through it", value: "$0.22, 73 s" },
   ],
 };
 
@@ -169,7 +169,7 @@ export const writing = [
     title: "A lead router on Palantir Foundry, and how I tested it",
     kind: "Case study",
     when: "Oct 2026",
-    summary: "Six scored runs, four draft prompts, and a blind test where my SQL safety rule caught 6 of 12 real hazards, so I made it flag-only.",
+    summary: "Six scored runs, four draft prompts, and a blind test where my keyword safety rule caught 6 of 12 hazards, so I made it flag-only.",
     href: "/work/lead-router/",
   },
   {
