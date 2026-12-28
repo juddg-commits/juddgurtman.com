@@ -140,14 +140,14 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse:intercom:8511095",
+   "id": "greenhouse:intercom:8511092",
    "company": "Intercom",
    "title": "Staff Forward Deployed Engineer",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511095",
-   "location": "San Francisco, California",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511092",
+   "location": "New York, New York",
    "places": [
-    "San Francisco Bay Area"
+    "New York"
    ],
    "early": "no",
    "years": null,
@@ -170,14 +170,14 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse:intercom:8511092",
+   "id": "greenhouse:intercom:8511095",
    "company": "Intercom",
    "title": "Staff Forward Deployed Engineer",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511092",
-   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511095",
+   "location": "San Francisco, California",
    "places": [
-    "New York"
+    "San Francisco Bay Area"
    ],
    "early": "no",
    "years": null,
@@ -1648,12 +1648,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507449008",
+   "id": "greenhouse:anthropic:5507447008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+   "location": "Tokyo, Japan",
    "places": [
     "Outside the US"
    ],
@@ -1663,12 +1663,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507447008",
+   "id": "greenhouse:anthropic:5507449008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
-   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "location": "Seoul, South Korea",
    "places": [
     "Outside the US"
    ],
@@ -2509,14 +2509,14 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8437896",
+   "id": "greenhouse:intercom:8437871",
    "company": "Intercom",
    "title": "Staff Forward Deployed Product Manager",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
-   "location": "Chicago, Illinois",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
+   "location": "New York, New York",
    "places": [
-    "Chicago"
+    "New York"
    ],
    "early": "no",
    "years": null,
@@ -2539,14 +2539,14 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8437871",
+   "id": "greenhouse:intercom:8437896",
    "company": "Intercom",
    "title": "Staff Forward Deployed Product Manager",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
-   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
+   "location": "Chicago, Illinois",
    "places": [
-    "New York"
+    "Chicago"
    ],
    "early": "no",
    "years": null,
@@ -3580,12 +3580,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5486780008",
+   "id": "greenhouse:anthropic:5486776008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Beneficial Deployment",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+   "location": "Bangalore, India",
    "places": [
     "Outside the US"
    ],
@@ -3595,12 +3595,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5486776008",
+   "id": "greenhouse:anthropic:5486780008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Beneficial Deployment",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+   "location": "Sydney, Australia",
    "places": [
     "Outside the US"
    ],
@@ -7969,21 +7969,6 @@
    "firstSeen": "2026-12-28"
   },
   {
-   "id": "greenhouse:intercom:8128393",
-   "company": "Intercom",
-   "title": "Senior AI Deployment Consultant",
-   "kind": "Deployment",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8128393",
-   "location": "San Francisco, California",
-   "places": [
-    "San Francisco Bay Area"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-08-18",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8140302",
    "company": "Intercom",
    "title": "Senior AI Deployment Consultant",
@@ -7992,6 +7977,21 @@
    "location": "Chicago, Illinois",
    "places": [
     "Chicago"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-08-18",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8128393",
+   "company": "Intercom",
+   "title": "Senior AI Deployment Consultant",
+   "kind": "Deployment",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8128393",
+   "location": "San Francisco, California",
+   "places": [
+    "San Francisco Bay Area"
    ],
    "early": "no",
    "years": 5,
@@ -8198,22 +8198,6 @@
    "early": "no",
    "years": 4,
    "posted": "2026-08-12",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:decagon:95524337-b5e7-4156-9022-af5c192f174d",
-   "company": "Decagon",
-   "title": "Senior Agent Product Manager, Healthcare",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/decagon/95524337-b5e7-4156-9022-af5c192f174d",
-   "location": "New York City; San Francisco",
-   "places": [
-    "New York",
-    "San Francisco Bay Area"
-   ],
-   "early": "no",
-   "years": 6,
-   "posted": "2026-08-11",
    "firstSeen": "2026-12-21"
   },
   {
@@ -8476,12 +8460,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8081923",
+   "id": "greenhouse:intercom:8094884",
    "company": "Intercom",
    "title": "Senior AI Deployment Consultant",
    "kind": "Deployment",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8081923",
-   "location": "Dublin, Ireland",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8094884",
+   "location": "London, England",
    "places": [
     "Outside the US"
    ],
@@ -8491,12 +8475,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8094884",
+   "id": "greenhouse:intercom:8081923",
    "company": "Intercom",
    "title": "Senior AI Deployment Consultant",
    "kind": "Deployment",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8094884",
-   "location": "London, England",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8081923",
+   "location": "Dublin, Ireland",
    "places": [
     "Outside the US"
    ],

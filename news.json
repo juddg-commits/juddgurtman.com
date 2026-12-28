@@ -1,6 +1,73 @@
 {
  "stories": [
   {
+   "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+   "url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-28T18:54:02.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch. Though the news made a lot of headlines, it’s important to understand what Skydive is good for and what it’s not. The short version is that",
+   "firstSeen": "2026-12-28T20:07:11.282Z"
+  },
+  {
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "source": "The Decoder",
+   "published": "2026-12-28T18:41:12.000Z",
+   "topics": [
+    "Agents",
+    "Evals"
+   ],
+   "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the sha",
+   "firstSeen": "2026-12-28T20:07:11.282Z"
+  },
+  {
+   "title": "Users could be liable for what AI agents do, even when they have little control over them",
+   "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+   "source": "The Decoder",
+   "published": "2026-12-28T15:14:57.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users",
+   "firstSeen": "2026-12-28T20:07:11.282Z"
+  },
+  {
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "source": "The Decoder",
+   "published": "2026-12-28T11:45:23.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager pl",
+   "firstSeen": "2026-12-28T20:07:11.282Z"
+  },
+  {
+   "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "source": "The Decoder",
+   "published": "2026-12-28T11:11:06.000Z",
+   "topics": [
+    "Jobs"
+   ],
+   "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosa",
+   "firstSeen": "2026-12-28T20:07:11.282Z"
+  },
+  {
+   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "source": "The Decoder",
+   "published": "2026-12-28T10:24:36.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was ",
+   "firstSeen": "2026-12-28T20:07:11.282Z"
+  },
+  {
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
    "source": "TechCrunch",
@@ -42,7 +109,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 276,
+   "points": 278,
    "discussion": "https://news.ycombinator.com/item?id=51062008",
    "firstSeen": "2026-12-26T16:28:21.038Z"
   },
@@ -408,7 +475,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 235,
+   "points": 237,
    "discussion": "https://news.ycombinator.com/item?id=51019266",
    "firstSeen": "2026-12-23T08:52:03.424Z"
   },
@@ -1418,17 +1485,6 @@
     "Agents"
    ],
    "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "source": "Google",
-   "published": "2026-12-07T18:00:00.000Z",
-   "topics": [
-    "Evals"
-   ],
-   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
