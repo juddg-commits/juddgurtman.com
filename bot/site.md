@@ -344,7 +344,7 @@ I've onboarded over 50 people onto Blob, an AI agent app, walking them through s
 2022 to now
 Aspen, Colorado
 My own business, valet and restaurant work
-- Founder, Labor for a Neighbor, summer 2024. I started with one neighbor's lawn and grew by referral to 20 to 40 customers in one summer of yard work, window washing and hauling. I scheduled a crew of 3 to 5 in Excel.
+- Founder, Labor for a Neighbor, summer 2024. It started with one neighbor's lawn and grew by referral to 20 to 40 customers in one summer of yard work, window washing and hauling. I scheduled a crew of 3 to 5 in Excel.
 - Valet, now valet lead, Jay's Valet, part-time, 2022 to now. I lead shifts at events that need anywhere from 2 or 3 valets to more than 10. When we're short, it's on me to find more.
 - Food runner and server support, Bosq, summer 2025. I ran food and reset tables in the sold-out, reservation-only dining room of a Michelin-starred restaurant, prepped with the kitchen before service, and learned the whole menu.
 Since January 2024
@@ -428,7 +428,7 @@ I decide what to build and check the results. AI coding agents, mainly Claude Co
 Lead router on Palantir Foundry · AIP Logic, Evals, Ontology; prototype for a made-up plumbing shop · Oct 2026
 - A workflow that sorts each lead by type, urgency and safety hazard, drafts a reply from the shop's customer, price and schedule records, and holds it for a person to approve, edit or reject. Nothing is sent.
 - Traced false safety warnings to their root cause: my own keyword rule, not the AI. On 24 blind leads the rule caught 6 of 12 hazards and the AI caught all 12, so I cut the rule back to a flag for a person.
-- Over 56 test leads, 3 drafts each, drafts with a false warning fell from 15 to 0; all 48 hazard drafts kept their safety steps.
+- On 56 test leads, 3 drafts each, drafts with a false warning fell from 15 to 0; all 48 hazard drafts kept their safety steps.
 - My first check on a person's edits missed 64 that cut or swapped those steps; the new one gets all 144 test edits right.
 Code fixer · Python, Claude API, Docker · Oct 2026
 - Fixes a small Python repo's bug on a copy, runs its tests in a container with no network, and hands back a patch.
