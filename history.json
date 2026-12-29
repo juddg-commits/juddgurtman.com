@@ -190,5 +190,29 @@
   "boardsFailed": 0,
   "opened": 7,
   "closed": 10
+ },
+ {
+  "date": "2026-12-29",
+  "open": 807,
+  "companies": 70,
+  "earlyCareer": 41,
+  "byKind": {
+   "Forward deployed": 303,
+   "Operations": 67,
+   "Solutions": 355,
+   "Deployment": 82
+  },
+  "byPlace": {
+   "New York": 277,
+   "San Francisco Bay Area": 272,
+   "Remote (US)": 67,
+   "Outside the US": 314,
+   "Chicago": 22,
+   "Elsewhere in the US": 55
+  },
+  "boardsRead": 89,
+  "boardsFailed": 0,
+  "opened": 2,
+  "closed": 0
  }
 ]

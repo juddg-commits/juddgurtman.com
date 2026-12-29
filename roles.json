@@ -1,6 +1,40 @@
 {
  "roles": [
   {
+   "id": "ashby:commure:faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+   "company": "Commure",
+   "title": "Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+   "location": "Mountain View, CA; Phoenix, AZ; Austin, TX; Los Angeles, CA; Boston, MA; New York City, NY; San Francisco, CA",
+   "places": [
+    "New York",
+    "San Francisco Bay Area",
+    "Remote (US)"
+   ],
+   "early": "yes",
+   "years": 1,
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ashby:commure:61965fb1-439b-4d66-9d75-ab7b0197b705",
+   "company": "Commure",
+   "title": "Senior Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://jobs.ashbyhq.com/Commure/61965fb1-439b-4d66-9d75-ab7b0197b705",
+   "location": "Mountain View, CA; Phoenix, AZ; Austin, TX; Los Angeles, CA; Boston, MA; New York City, NY; San Francisco, CA",
+   "places": [
+    "New York",
+    "San Francisco Bay Area",
+    "Remote (US)"
+   ],
+   "early": "no",
+   "years": 4,
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29"
+  },
+  {
    "id": "greenhouse:intercom:8508889",
    "company": "Intercom",
    "title": "Senior Forward Deployed Data Scientist",
@@ -10696,21 +10730,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:gleanwork:4651990005",
-   "company": "Glean",
-   "title": "Founding Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651990005",
-   "location": "Mountain View, CA",
-   "places": [
-    "San Francisco Bay Area"
-   ],
-   "early": "no",
-   "years": 4,
-   "posted": "2026-01-21",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:gleanwork:4651991005",
    "company": "Glean",
    "title": "Founding Forward Deployed Engineer",
@@ -10719,6 +10738,21 @@
    "location": "Remote - US",
    "places": [
     "Remote (US)"
+   ],
+   "early": "no",
+   "years": 4,
+   "posted": "2026-01-21",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:gleanwork:4651990005",
+   "company": "Glean",
+   "title": "Founding Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651990005",
+   "location": "Mountain View, CA",
+   "places": [
+    "San Francisco Bay Area"
    ],
    "early": "no",
    "years": 4,
