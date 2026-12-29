@@ -35,6 +35,81 @@
    "firstSeen": "2026-12-29"
   },
   {
+   "id": "greenhouse:intercom:8511171",
+   "company": "Intercom",
+   "title": "Senior AI Deployment Consultant",
+   "kind": "Deployment",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511171",
+   "location": "Sydney, Australia",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": 6,
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "greenhouse:intercom:8511181",
+   "company": "Intercom",
+   "title": "Senior Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511181",
+   "location": "Sydney, Australia",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "greenhouse:intercom:8518469",
+   "company": "Intercom",
+   "title": "Senior Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8518469",
+   "location": "São Paulo, Brazil",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "greenhouse:intercom:8511225",
+   "company": "Intercom",
+   "title": "Staff Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511225",
+   "location": "Sydney, Australia",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "greenhouse:intercom:8511184",
+   "company": "Intercom",
+   "title": "Staff Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511184",
+   "location": "São Paulo, Brazil",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29"
+  },
+  {
    "id": "greenhouse:intercom:8508889",
    "company": "Intercom",
    "title": "Senior Forward Deployed Data Scientist",
@@ -2509,21 +2584,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8437871",
-   "company": "Intercom",
-   "title": "Staff Forward Deployed Product Manager",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
-   "location": "New York, New York",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8437863",
    "company": "Intercom",
    "title": "Staff Forward Deployed Product Manager",
@@ -2532,6 +2592,21 @@
    "location": "London, England",
    "places": [
     "Outside the US"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-02",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8437871",
+   "company": "Intercom",
+   "title": "Staff Forward Deployed Product Manager",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437871",
+   "location": "New York, New York",
+   "places": [
+    "New York"
    ],
    "early": "no",
    "years": null,
@@ -2997,21 +3072,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8416775",
-   "company": "Intercom",
-   "title": "Senior Forward Deployed Data Scientist",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8416775",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-11-25",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8416797",
    "company": "Intercom",
    "title": "Senior Forward Deployed Data Scientist",
@@ -3020,6 +3080,21 @@
    "location": "New York, New York",
    "places": [
     "New York"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-11-25",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8416775",
+   "company": "Intercom",
+   "title": "Senior Forward Deployed Data Scientist",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8416775",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
    ],
    "early": "no",
    "years": null,
@@ -7953,21 +8028,6 @@
    "firstSeen": "2026-12-28"
   },
   {
-   "id": "greenhouse:intercom:8140302",
-   "company": "Intercom",
-   "title": "Senior AI Deployment Consultant",
-   "kind": "Deployment",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8140302",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-08-18",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8128393",
    "company": "Intercom",
    "title": "Senior AI Deployment Consultant",
@@ -7976,6 +8036,21 @@
    "location": "San Francisco, California",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-08-18",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8140302",
+   "company": "Intercom",
+   "title": "Senior AI Deployment Consultant",
+   "kind": "Deployment",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8140302",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
    ],
    "early": "no",
    "years": 5,
