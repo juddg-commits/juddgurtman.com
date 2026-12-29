@@ -843,10 +843,10 @@
   {
    "id": "ashby:assorthealth:1985cc04-e4df-4701-b7e1-4d07780ee0ad",
    "company": "Assort Health",
-   "title": "Senior Solutions Engineer",
+   "title": "Senior Solutions Engineer (CT/ET)",
    "kind": "Solutions",
    "url": "https://jobs.ashbyhq.com/assorthealth/1985cc04-e4df-4701-b7e1-4d07780ee0ad",
-   "location": "Remote, USA",
+   "location": "Remote, USA; Central/Eastern Time Zone",
    "places": [
     "Remote (US)"
    ],
@@ -1293,23 +1293,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:commure:faeeff7f-b1f9-4db2-93ff-99da570f85b0",
-   "company": "Commure",
-   "title": "Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
-   "location": "Mountain View, CA; Phoenix, AZ; Austin, TX; Los Angeles, CA; Boston, MA; New York City, NY; San Francisco, CA",
-   "places": [
-    "New York",
-    "San Francisco Bay Area",
-    "Remote (US)"
-   ],
-   "early": "yes",
-   "years": 1,
-   "posted": "2026-12-14",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:handshake:541a8ccf-6148-4762-a110-fb92066806d8",
    "company": "Handshake",
    "title": "Head of Business Operations",
@@ -1479,12 +1462,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507943008",
+   "id": "greenhouse:anthropic:5507949008",
    "company": "Anthropic",
    "title": "Applied AI Architect,Cybersecurity",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
-   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
+   "location": "Sydney, Australia",
    "places": [
     "Outside the US"
    ],
@@ -1494,12 +1477,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507949008",
+   "id": "greenhouse:anthropic:5507943008",
    "company": "Anthropic",
    "title": "Applied AI Architect,Cybersecurity",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
-   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
+   "location": "Singapore",
    "places": [
     "Outside the US"
    ],
@@ -1520,23 +1503,6 @@
    ],
    "early": "no",
    "years": 6,
-   "posted": "2026-12-11",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:commure:61965fb1-439b-4d66-9d75-ab7b0197b705",
-   "company": "Commure",
-   "title": "Senior Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://jobs.ashbyhq.com/Commure/61965fb1-439b-4d66-9d75-ab7b0197b705",
-   "location": "Mountain View, CA; Phoenix, AZ; Austin, TX; Los Angeles, CA; Boston, MA; New York City, NY; San Francisco, CA",
-   "places": [
-    "New York",
-    "San Francisco Bay Area",
-    "Remote (US)"
-   ],
-   "early": "no",
-   "years": 4,
    "posted": "2026-12-11",
    "firstSeen": "2026-12-21"
   },
@@ -1648,12 +1614,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507447008",
+   "id": "greenhouse:anthropic:5507449008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
-   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "location": "Seoul, South Korea",
    "places": [
     "Outside the US"
    ],
@@ -1663,12 +1629,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507449008",
+   "id": "greenhouse:anthropic:5507447008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+   "location": "Tokyo, Japan",
    "places": [
     "Outside the US"
    ],
@@ -7336,22 +7302,6 @@
    "early": "no",
    "years": 5,
    "posted": "2026-09-03",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:fireworks:782b8fec-ec75-486d-a6fa-69f737f45e58",
-   "company": "Fireworks AI",
-   "title": "AI Deployment Strategist",
-   "kind": "Deployment",
-   "url": "https://jobs.ashbyhq.com/fireworks/782b8fec-ec75-486d-a6fa-69f737f45e58",
-   "location": "San Mateo; New York",
-   "places": [
-    "New York",
-    "San Francisco Bay Area"
-   ],
-   "early": "no",
-   "years": 4,
-   "posted": "2026-09-02",
    "firstSeen": "2026-12-21"
   },
   {
