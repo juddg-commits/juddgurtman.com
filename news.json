@@ -1,6 +1,30 @@
 {
  "stories": [
   {
+   "title": "When AI agents call, South Korea says it's OK to hang up",
+   "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "source": "The Decoder",
+   "published": "2026-12-30T16:38:56.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea say",
+   "firstSeen": "2026-12-30T22:13:57.431Z"
+  },
+  {
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "source": "Hacker News",
+   "published": "2026-12-30T16:34:35Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "",
+   "points": 300,
+   "discussion": "https://news.ycombinator.com/item?id=51120843",
+   "firstSeen": "2026-12-30T22:13:57.431Z"
+  },
+  {
    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
    "source": "GitHub",
@@ -75,7 +99,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 166,
+   "points": 185,
    "discussion": "https://news.ycombinator.com/item?id=51102137",
    "firstSeen": "2026-12-30T07:58:59.040Z"
   },
