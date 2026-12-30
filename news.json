@@ -1,6 +1,39 @@
 {
  "stories": [
   {
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "source": "GitHub",
+   "published": "2026-12-30T16:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+   "firstSeen": "2026-12-30T16:14:29.196Z"
+  },
+  {
+   "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+   "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+   "source": "Crunchbase News",
+   "published": "2026-12-30T12:00:35.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Through mid-December, 73 venture-backed private companies worldwide had agreed to be acquired this year at valuations of $1 billion or more, per Crunchbase data.",
+   "firstSeen": "2026-12-30T16:14:29.196Z"
+  },
+  {
+   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "source": "Wired",
+   "published": "2026-12-30T11:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+   "firstSeen": "2026-12-30T16:14:29.196Z"
+  },
+  {
    "title": "QCon AI New York 2026: The Future of the Engineering Org",
    "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
    "source": "InfoQ",
@@ -42,7 +75,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 103,
+   "points": 166,
    "discussion": "https://news.ycombinator.com/item?id=51102137",
    "firstSeen": "2026-12-30T07:58:59.040Z"
   },
@@ -1565,17 +1598,6 @@
     "Agents"
    ],
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "source": "OpenAI",
-   "published": "2026-12-09T16:00:00.000Z",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
