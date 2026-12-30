@@ -65,12 +65,27 @@
    "firstSeen": "2026-12-29"
   },
   {
-   "id": "greenhouse:intercom:8518053",
+   "id": "greenhouse:intercom:8518046",
    "company": "Intercom",
    "title": "Principal Forward Deployed Engineer",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8518053",
-   "location": "São Paulo, Brazil",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8518046",
+   "location": "London, England",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "greenhouse:intercom:8518056",
+   "company": "Intercom",
+   "title": "Principal Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8518056",
+   "location": "Sydney, Australia",
    "places": [
     "Outside the US"
    ],
@@ -95,21 +110,6 @@
    "firstSeen": "2026-12-29"
   },
   {
-   "id": "greenhouse:intercom:8518056",
-   "company": "Intercom",
-   "title": "Principal Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8518056",
-   "location": "Sydney, Australia",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-29",
-   "firstSeen": "2026-12-29"
-  },
-  {
    "id": "greenhouse:intercom:8518028",
    "company": "Intercom",
    "title": "Principal Forward Deployed Engineer",
@@ -125,27 +125,12 @@
    "firstSeen": "2026-12-29"
   },
   {
-   "id": "greenhouse:intercom:8518050",
+   "id": "greenhouse:intercom:8518053",
    "company": "Intercom",
    "title": "Principal Forward Deployed Engineer",
    "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8518050",
-   "location": "Dublin, Ireland",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-29",
-   "firstSeen": "2026-12-29"
-  },
-  {
-   "id": "greenhouse:intercom:8518046",
-   "company": "Intercom",
-   "title": "Principal Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8518046",
-   "location": "London, England",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8518053",
+   "location": "São Paulo, Brazil",
    "places": [
     "Outside the US"
    ],
@@ -163,6 +148,21 @@
    "location": "New York, New York",
    "places": [
     "New York"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "greenhouse:intercom:8518050",
+   "company": "Intercom",
+   "title": "Principal Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8518050",
+   "location": "Dublin, Ireland",
+   "places": [
+    "Outside the US"
    ],
    "early": "no",
    "years": null,
@@ -429,21 +429,6 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse:intercom:8511122",
-   "company": "Intercom",
-   "title": "Staff Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511122",
-   "location": "London, England",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-23"
-  },
-  {
    "id": "greenhouse:intercom:8511095",
    "company": "Intercom",
    "title": "Staff Forward Deployed Engineer",
@@ -452,6 +437,21 @@
    "location": "San Francisco, California",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "greenhouse:intercom:8511122",
+   "company": "Intercom",
+   "title": "Staff Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8511122",
+   "location": "London, England",
+   "places": [
+    "Outside the US"
    ],
    "early": "no",
    "years": null,
@@ -1888,12 +1888,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507449008",
+   "id": "greenhouse:anthropic:5507447008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+   "location": "Tokyo, Japan",
    "places": [
     "Outside the US"
    ],
@@ -1903,12 +1903,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507447008",
+   "id": "greenhouse:anthropic:5507449008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
-   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "location": "Seoul, South Korea",
    "places": [
     "Outside the US"
    ],
@@ -2749,21 +2749,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8437896",
-   "company": "Intercom",
-   "title": "Staff Forward Deployed Product Manager",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8437863",
    "company": "Intercom",
    "title": "Staff Forward Deployed Product Manager",
@@ -2772,6 +2757,21 @@
    "location": "London, England",
    "places": [
     "Outside the US"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-12-02",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8437896",
+   "company": "Intercom",
+   "title": "Staff Forward Deployed Product Manager",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8437896",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
    ],
    "early": "no",
    "years": null,
@@ -5171,21 +5171,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:intercom:8333679",
-   "company": "Intercom",
-   "title": "Senior Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8333679",
-   "location": "Chicago, Illinois",
-   "places": [
-    "Chicago"
-   ],
-   "early": "no",
-   "years": null,
-   "posted": "2026-10-30",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8333690",
    "company": "Intercom",
    "title": "Senior Forward Deployed Engineer",
@@ -5194,6 +5179,21 @@
    "location": "San Francisco, California",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": null,
+   "posted": "2026-10-30",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8333679",
+   "company": "Intercom",
+   "title": "Senior Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8333679",
+   "location": "Chicago, Illinois",
+   "places": [
+    "Chicago"
    ],
    "early": "no",
    "years": null,
@@ -8193,21 +8193,6 @@
    "firstSeen": "2026-12-28"
   },
   {
-   "id": "greenhouse:intercom:8128393",
-   "company": "Intercom",
-   "title": "Senior AI Deployment Consultant",
-   "kind": "Deployment",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8128393",
-   "location": "San Francisco, California",
-   "places": [
-    "San Francisco Bay Area"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-08-18",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:intercom:8140302",
    "company": "Intercom",
    "title": "Senior AI Deployment Consultant",
@@ -8216,6 +8201,21 @@
    "location": "Chicago, Illinois",
    "places": [
     "Chicago"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2026-08-18",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:intercom:8128393",
+   "company": "Intercom",
+   "title": "Senior AI Deployment Consultant",
+   "kind": "Deployment",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8128393",
+   "location": "San Francisco, California",
+   "places": [
+    "San Francisco Bay Area"
    ],
    "early": "no",
    "years": 5,
@@ -10970,21 +10970,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:gleanwork:4651990005",
-   "company": "Glean",
-   "title": "Founding Forward Deployed Engineer",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651990005",
-   "location": "Mountain View, CA",
-   "places": [
-    "San Francisco Bay Area"
-   ],
-   "early": "no",
-   "years": 4,
-   "posted": "2026-01-21",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:gleanwork:4651991005",
    "company": "Glean",
    "title": "Founding Forward Deployed Engineer",
@@ -10993,6 +10978,21 @@
    "location": "Remote - US",
    "places": [
     "Remote (US)"
+   ],
+   "early": "no",
+   "years": 4,
+   "posted": "2026-01-21",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:gleanwork:4651990005",
+   "company": "Glean",
+   "title": "Founding Forward Deployed Engineer",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651990005",
+   "location": "Mountain View, CA",
+   "places": [
+    "San Francisco Bay Area"
    ],
    "early": "no",
    "years": 4,
