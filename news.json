@@ -1,6 +1,50 @@
 {
  "stories": [
   {
+   "title": "Is anthropomorphism skewing our understanding of AI risks?",
+   "url": "https://siliconangle.com/2026/12/31/is-anthropomorphism-skewing-our-understanding-of-ai-risks/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-31T15:51:06.000Z",
+   "topics": [
+    "Evals"
+   ],
+   "summary": "As large language models push the frontier of technical sophistication, they drive concerns about inherent dangers in the technology. Discussions of such risks from artificial intelligence have overwhelmed the blogosphere. AI hallucinates! AI deceives! AI wants to destroy humanit",
+   "firstSeen": "2026-12-31T18:51:52.147Z"
+  },
+  {
+   "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+   "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-31T15:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor p",
+   "firstSeen": "2026-12-31T18:51:52.147Z"
+  },
+  {
+   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+   "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "source": "The Decoder",
+   "published": "2026-12-31T13:31:12.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticis",
+   "firstSeen": "2026-12-31T18:51:52.147Z"
+  },
+  {
+   "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+   "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ",
+   "published": "2026-12-31T12:00:00.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+   "firstSeen": "2026-12-31T18:51:52.147Z"
+  },
+  {
    "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
    "source": "Latent Space",
@@ -31,7 +75,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 591,
+   "points": 687,
    "discussion": "https://news.ycombinator.com/item?id=51120843",
    "firstSeen": "2026-12-30T22:13:57.431Z"
   },
@@ -110,7 +154,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 191,
+   "points": 199,
    "discussion": "https://news.ycombinator.com/item?id=51102137",
    "firstSeen": "2026-12-30T07:58:59.040Z"
   },
@@ -1611,17 +1655,6 @@
     "Deployment"
    ],
    "summary": "Panos Panay hints at smart glasses and various form factors.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-   "source": "Ars Technica",
-   "published": "2026-12-10T17:25:57.000Z",
-   "topics": [
-    "Evals"
-   ],
-   "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
