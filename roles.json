@@ -5456,21 +5456,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:assemblyai:4747368005",
-   "company": "AssemblyAI",
-   "title": "Forward Deployed Engineer, Triage",
-   "kind": "Forward deployed",
-   "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4747368005",
-   "location": "Singapore",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": 2,
-   "posted": "2026-10-23",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:assemblyai:4747340005",
    "company": "AssemblyAI",
    "title": "Forward Deployed Engineer, Triage",
@@ -5479,6 +5464,21 @@
    "location": "San Francisco",
    "places": [
     "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 2,
+   "posted": "2026-10-23",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "greenhouse:assemblyai:4747368005",
+   "company": "AssemblyAI",
+   "title": "Forward Deployed Engineer, Triage",
+   "kind": "Forward deployed",
+   "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4747368005",
+   "location": "Singapore",
+   "places": [
+    "Outside the US"
    ],
    "early": "no",
    "years": 2,
