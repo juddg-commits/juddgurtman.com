@@ -1,6 +1,17 @@
 {
  "stories": [
   {
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "source": "Latent Space",
+   "published": "2026-12-30T22:45:31.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+   "firstSeen": "2026-12-31T02:50:02.917Z"
+  },
+  {
    "title": "When AI agents call, South Korea says it's OK to hang up",
    "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
    "source": "The Decoder",
@@ -20,7 +31,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 300,
+   "points": 418,
    "discussion": "https://news.ycombinator.com/item?id=51120843",
    "firstSeen": "2026-12-30T22:13:57.431Z"
   },
@@ -99,7 +110,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 185,
+   "points": 190,
    "discussion": "https://news.ycombinator.com/item?id=51102137",
    "firstSeen": "2026-12-30T07:58:59.040Z"
   },
@@ -1611,17 +1622,6 @@
     "Evals"
    ],
    "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "source": "Google",
-   "published": "2026-12-09T22:30:00.000Z",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
