@@ -1,6 +1,81 @@
 {
  "roles": [
   {
+   "id": "ashby:eliseai:fbf773e6-f063-4432-812a-ea566a019f0e",
+   "company": "EliseAI",
+   "title": "Implementation Specialist | Housing",
+   "kind": "Deployment",
+   "url": "https://jobs.ashbyhq.com/EliseAI/fbf773e6-f063-4432-812a-ea566a019f0e",
+   "location": "Toronto",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "yes",
+   "years": 1,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:797045c8-b962-48d1-a2ca-4fb751fa2c84",
+   "company": "EliseAI",
+   "title": "Senior Solution Engineer (Product Expert) | Housing",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/EliseAI/797045c8-b962-48d1-a2ca-4fb751fa2c84",
+   "location": "Toronto",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:52c9713f-6c64-45bb-b63d-bc3f0d95821a",
+   "company": "EliseAI",
+   "title": "Solution Engineer (Product Expert) | Housing",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/EliseAI/52c9713f-6c64-45bb-b63d-bc3f0d95821a",
+   "location": "Toronto",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": 3,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:a50ad007-5543-4183-b51c-cde174f82834",
+   "company": "EliseAI",
+   "title": "Strategy and Operations Manager | Healthcare",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/a50ad007-5543-4183-b51c-cde174f82834",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:71f6bfb6-32c4-4bf7-82cb-8ae171019fb6",
+   "company": "EliseAI",
+   "title": "Strategy and Operations, Senior Associate - Strategic Initiatives | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/71f6bfb6-32c4-4bf7-82cb-8ae171019fb6",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 3,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
    "id": "ashby:commure:faeeff7f-b1f9-4db2-93ff-99da570f85b0",
    "company": "Commure",
    "title": "Forward Deployed Engineer",
@@ -990,21 +1065,6 @@
    ],
    "early": "no",
    "years": 8,
-   "posted": "2026-12-17",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:39653b5a-226b-4cb3-93db-7791d965ecee",
-   "company": "EliseAI",
-   "title": "Strategy and Operations Manager | Healthcare",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/39653b5a-226b-4cb3-93db-7791d965ecee",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 5,
    "posted": "2026-12-17",
    "firstSeen": "2026-12-21"
   },
@@ -2087,21 +2147,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
-   "company": "EliseAI",
-   "title": "Implementation Specialist | Housing",
-   "kind": "Deployment",
-   "url": "https://jobs.ashbyhq.com/EliseAI/1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
-   "location": "Toronto",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "yes",
-   "years": 1,
-   "posted": "2026-12-08",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:fieldguide:3ea458fb-9ddc-4890-b049-00b45d0be8e4",
    "company": "Fieldguide",
    "title": "Senior Implementation Consultant, EMEA",
@@ -2695,21 +2740,6 @@
    "kind": "Solutions",
    "url": "https://jobs.ashbyhq.com/Deepgram/d28f0a61-4a59-4817-b101-3457077b01b7",
    "location": "APAC - Remote",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:0cb9604c-1a23-4e0f-90b3-ee9fd1fd76ba",
-   "company": "EliseAI",
-   "title": "Senior Solution Engineer (Product Expert) | Housing",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/EliseAI/0cb9604c-1a23-4e0f-90b3-ee9fd1fd76ba",
-   "location": "Toronto",
    "places": [
     "Outside the US"
    ],
@@ -4889,21 +4919,6 @@
    ],
    "early": "no",
    "years": 6,
-   "posted": "2026-11-04",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "greenhouse:gleanwork:4747460005",
-   "company": "Glean",
-   "title": "Solutions Engineer (EMEA Shift)",
-   "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747460005",
-   "location": "Bangalore, India",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": 4,
    "posted": "2026-11-04",
    "firstSeen": "2026-12-21"
   },
@@ -8561,21 +8576,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:ea55a73a-a0d2-4c74-9265-e731b302dc01",
-   "company": "EliseAI",
-   "title": "Solution Engineer (Product Expert) | Housing",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/EliseAI/ea55a73a-a0d2-4c74-9265-e731b302dc01",
-   "location": "Toronto",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": 3,
-   "posted": "2026-08-05",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:eliseai:866d9768-9a9e-4e7d-aa2a-da977c5b5dde",
    "company": "EliseAI",
    "title": "Solutions Engineer (Product Expert) | Housing",
@@ -11620,21 +11620,6 @@
    ],
    "early": "no",
    "years": 5,
-   "posted": "2025-06-20",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:3cfc00a3-68a2-48e4-acec-187c77425b2e",
-   "company": "EliseAI",
-   "title": "Strategy and Operations, Senior Associate - Strategic Initiatives | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/3cfc00a3-68a2-48e4-acec-187c77425b2e",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 3,
    "posted": "2025-06-20",
    "firstSeen": "2026-12-21"
   },
