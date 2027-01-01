@@ -1,6 +1,29 @@
 {
  "stories": [
   {
+   "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+   "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+   "source": "SiliconANGLE",
+   "published": "2027-01-01T00:25:14.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia Corp",
+   "firstSeen": "2027-01-01T00:46:10.583Z"
+  },
+  {
+   "title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+   "url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+   "source": "SiliconANGLE",
+   "published": "2026-12-31T19:33:27.000Z",
+   "topics": [
+    "Agents",
+    "Deployment"
+   ],
+   "summary": "Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. The gap between perceived and demonstrated ",
+   "firstSeen": "2027-01-01T00:46:10.583Z"
+  },
+  {
    "title": "Is anthropomorphism skewing our understanding of AI risks?",
    "url": "https://siliconangle.com/2026/12/31/is-anthropomorphism-skewing-our-understanding-of-ai-risks/",
    "source": "SiliconANGLE",
@@ -75,7 +98,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 687,
+   "points": 699,
    "discussion": "https://news.ycombinator.com/item?id=51120843",
    "firstSeen": "2026-12-30T22:13:57.431Z"
   },
@@ -154,7 +177,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 199,
+   "points": 201,
    "discussion": "https://news.ycombinator.com/item?id=51102137",
    "firstSeen": "2026-12-30T07:58:59.040Z"
   },
@@ -1644,17 +1667,6 @@
     "Agents"
    ],
    "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity. By Craig Risi",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-   "source": "Ars Technica",
-   "published": "2026-12-10T19:48:22.000Z",
-   "topics": [
-    "Deployment"
-   ],
-   "summary": "Panos Panay hints at smart glasses and various form factors.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
