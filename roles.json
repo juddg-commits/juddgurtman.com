@@ -1,6 +1,81 @@
 {
  "roles": [
   {
+   "id": "ashby:eliseai:c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a",
+   "company": "EliseAI",
+   "title": "Associate Deployment Strategist, Future Platforms | Housing",
+   "kind": "Deployment",
+   "url": "https://jobs.ashbyhq.com/EliseAI/c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a",
+   "location": "Toronto",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "yes",
+   "years": 1,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:dc9307ff-1924-4ba3-87c9-59cf56679d81",
+   "company": "EliseAI",
+   "title": "Associate Solutions Engineer | Healthcare",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/EliseAI/dc9307ff-1924-4ba3-87c9-59cf56679d81",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "yes",
+   "years": 0,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:dbeae549-c62d-4f97-88ba-f697143c9b2f",
+   "company": "EliseAI",
+   "title": "Associate Solutions Engineer | Housing",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/EliseAI/dbeae549-c62d-4f97-88ba-f697143c9b2f",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "yes",
+   "years": 1,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:81595c91-8a0f-4d12-b986-785c81cffd0a",
+   "company": "EliseAI",
+   "title": "Deployment Strategist, Ecosystem Partnerships",
+   "kind": "Deployment",
+   "url": "https://jobs.ashbyhq.com/EliseAI/81595c91-8a0f-4d12-b986-785c81cffd0a",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 2,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:cae8e17c-feaf-4ebc-94b0-32d4e4eb69e2",
+   "company": "EliseAI",
+   "title": "Deployment Strategist, Future Platforms | Housing",
+   "kind": "Deployment",
+   "url": "https://jobs.ashbyhq.com/EliseAI/cae8e17c-feaf-4ebc-94b0-32d4e4eb69e2",
+   "location": "New York City; Boston; Toronto",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 3,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
    "id": "ashby:eliseai:fbf773e6-f063-4432-812a-ea566a019f0e",
    "company": "EliseAI",
    "title": "Implementation Specialist | Housing",
@@ -16,6 +91,83 @@
    "firstSeen": "2027-01-01"
   },
   {
+   "id": "ashby:eliseai:94efa288-a94d-465e-a732-e49745bc6637",
+   "company": "EliseAI",
+   "title": "Lead Deployment Strategist, Future Platforms | Housing",
+   "kind": "Deployment",
+   "url": "https://jobs.ashbyhq.com/EliseAI/94efa288-a94d-465e-a732-e49745bc6637",
+   "location": "New York City; Boston; San Francisco; Chicago; Toronto",
+   "places": [
+    "New York",
+    "San Francisco Bay Area",
+    "Chicago"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:802cb467-799d-4977-97d9-5727eea39643",
+   "company": "EliseAI",
+   "title": "Product Strategy and Operations, Director - New Verticals | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/802cb467-799d-4977-97d9-5727eea39643",
+   "location": "New York City; Toronto",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 9,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:161c96b1-c49d-446a-a15e-880ee942e4cf",
+   "company": "EliseAI",
+   "title": "Product Strategy and Operations, Manager - New Verticals | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/161c96b1-c49d-446a-a15e-880ee942e4cf",
+   "location": "New York City; Toronto",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 8,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:f1a89dbd-707e-4017-9db9-d1e5cee78024",
+   "company": "EliseAI",
+   "title": "Product Strategy and Operations, Senior Associate - New Verticals | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/f1a89dbd-707e-4017-9db9-d1e5cee78024",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 1,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:165ff363-c18a-4484-95cb-3530214153c3",
+   "company": "EliseAI",
+   "title": "Product Strategy and Operations, Senior Associate - New Verticals | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/165ff363-c18a-4484-95cb-3530214153c3",
+   "location": "Toronto",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": 1,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
    "id": "ashby:eliseai:797045c8-b962-48d1-a2ca-4fb751fa2c84",
    "company": "EliseAI",
    "title": "Senior Solution Engineer (Product Expert) | Housing",
@@ -24,6 +176,21 @@
    "location": "Toronto",
    "places": [
     "Outside the US"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:0546f4f7-53a7-4ec4-8fdf-4e1d5062e4ab",
+   "company": "EliseAI",
+   "title": "Senior Solutions Engineer (Product Expert) | Housing",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/EliseAI/0546f4f7-53a7-4ec4-8fdf-4e1d5062e4ab",
+   "location": "New York City",
+   "places": [
+    "New York"
    ],
    "early": "no",
    "years": 5,
@@ -46,6 +213,38 @@
    "firstSeen": "2027-01-01"
   },
   {
+   "id": "ashby:eliseai:b47c0c11-bbf1-4de1-bd07-4f0800c6da89",
+   "company": "EliseAI",
+   "title": "Solutions Consultant, Future Platforms (Accounting) | Housing",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/EliseAI/b47c0c11-bbf1-4de1-bd07-4f0800c6da89",
+   "location": "New York City; San Francisco",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "unstated",
+   "years": null,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:953b4019-ed70-407f-969b-19211c5b3746",
+   "company": "EliseAI",
+   "title": "Solutions Engineer (Product Expert) | Housing",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/EliseAI/953b4019-ed70-407f-969b-19211c5b3746",
+   "location": "New York City; San Francisco",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 3,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
    "id": "ashby:eliseai:a50ad007-5543-4183-b51c-cde174f82834",
    "company": "EliseAI",
    "title": "Strategy and Operations Manager | Healthcare",
@@ -61,11 +260,56 @@
    "firstSeen": "2027-01-01"
   },
   {
+   "id": "ashby:eliseai:e4888dee-fef4-4792-88f7-472761bffd97",
+   "company": "EliseAI",
+   "title": "Strategy and Operations, Manager - Strategic Initiatives | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/e4888dee-fef4-4792-88f7-472761bffd97",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 5,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:14b860b4-d61b-4b60-9056-6387005ef85e",
+   "company": "EliseAI",
+   "title": "Strategy and Operations, Manager / Senior Manager - Future Platforms | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/14b860b4-d61b-4b60-9056-6387005ef85e",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 3,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
    "id": "ashby:eliseai:71f6bfb6-32c4-4bf7-82cb-8ae171019fb6",
    "company": "EliseAI",
    "title": "Strategy and Operations, Senior Associate - Strategic Initiatives | Housing",
    "kind": "Operations",
    "url": "https://jobs.ashbyhq.com/EliseAI/71f6bfb6-32c4-4bf7-82cb-8ae171019fb6",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 3,
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "ashby:eliseai:fb80231b-2f6f-47cb-8dc7-97e636bd0949",
+   "company": "EliseAI",
+   "title": "Strategy and Operations, Senior Associate | Healthcare",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/fb80231b-2f6f-47cb-8dc7-97e636bd0949",
    "location": "New York City",
    "places": [
     "New York"
@@ -1065,21 +1309,6 @@
    ],
    "early": "no",
    "years": 8,
-   "posted": "2026-12-17",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:7893a621-612e-4f59-b3f5-3df62a8d3455",
-   "company": "EliseAI",
-   "title": "Strategy and Operations, Senior Associate | Healthcare",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/7893a621-612e-4f59-b3f5-3df62a8d3455",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 3,
    "posted": "2026-12-17",
    "firstSeen": "2026-12-21"
   },
@@ -2749,21 +2978,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:4aecb9e2-907b-47af-8e61-4bc37a3af4e7",
-   "company": "EliseAI",
-   "title": "Senior Solutions Engineer (Product Expert) | Housing",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/EliseAI/4aecb9e2-907b-47af-8e61-4bc37a3af4e7",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:gleanwork:4759908005",
    "company": "Glean",
    "title": "Strategic Solutions Engineer, West",
@@ -3588,21 +3802,6 @@
    ],
    "early": "no",
    "years": 8,
-   "posted": "2026-11-23",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:97c0cc28-b7f7-4416-a907-1ce7fcf5ff39",
-   "company": "EliseAI",
-   "title": "Associate Deployment Strategist, Future Platforms | Housing",
-   "kind": "Deployment",
-   "url": "https://jobs.ashbyhq.com/EliseAI/97c0cc28-b7f7-4416-a907-1ce7fcf5ff39",
-   "location": "Toronto",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "yes",
-   "years": 1,
    "posted": "2026-11-23",
    "firstSeen": "2026-12-21"
   },
@@ -5823,21 +6022,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:5b6f3775-3e79-4269-a255-47ee3057265d",
-   "company": "EliseAI",
-   "title": "Associate Solutions Engineer | Housing",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/EliseAI/5b6f3775-3e79-4269-a255-47ee3057265d",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "yes",
-   "years": 1,
-   "posted": "2026-10-16",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse:gleanwork:4743056005",
    "company": "Glean",
    "title": "Solutions Engineering Manager, Central",
@@ -6326,23 +6510,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:b554cef1-fe91-4ca4-b464-b64451f49657",
-   "company": "EliseAI",
-   "title": "Lead Deployment Strategist, Future Platforms | Housing",
-   "kind": "Deployment",
-   "url": "https://jobs.ashbyhq.com/EliseAI/b554cef1-fe91-4ca4-b464-b64451f49657",
-   "location": "New York City; Boston; San Francisco; Chicago; Toronto",
-   "places": [
-    "New York",
-    "San Francisco Bay Area",
-    "Chicago"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2026-10-05",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:legora:bb686dcd-08ab-42cb-957f-d77e6ec9dc60",
    "company": "Legora",
    "title": "Solutions Engineer, Denver",
@@ -6598,36 +6765,6 @@
    ],
    "early": "no",
    "years": 5,
-   "posted": "2026-09-29",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:a99c415c-cf07-4bde-a232-85b52b9803ec",
-   "company": "EliseAI",
-   "title": "Product Strategy and Operations, Senior Associate - New Verticals | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/a99c415c-cf07-4bde-a232-85b52b9803ec",
-   "location": "Toronto",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": 1,
-   "posted": "2026-09-29",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:442e5420-f8c9-4ca3-a613-c665f29e355e",
-   "company": "EliseAI",
-   "title": "Product Strategy and Operations, Senior Associate - New Verticals | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/442e5420-f8c9-4ca3-a613-c665f29e355e",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 1,
    "posted": "2026-09-29",
    "firstSeen": "2026-12-21"
   },
@@ -7055,21 +7192,6 @@
    "early": "no",
    "years": 8,
    "posted": "2026-09-17",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:49e9c0b6-fd1e-4a5e-a66f-1b4874193efb",
-   "company": "EliseAI",
-   "title": "Deployment Strategist, Ecosystem Partnerships",
-   "kind": "Deployment",
-   "url": "https://jobs.ashbyhq.com/EliseAI/49e9c0b6-fd1e-4a5e-a66f-1b4874193efb",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 2,
-   "posted": "2026-09-16",
    "firstSeen": "2026-12-21"
   },
   {
@@ -8024,21 +8146,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:5ae4e913-e4cd-4655-9c80-b13b013552a7",
-   "company": "EliseAI",
-   "title": "Product Strategy and Operations, Director - New Verticals | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/5ae4e913-e4cd-4655-9c80-b13b013552a7",
-   "location": "New York City; Toronto",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 9,
-   "posted": "2026-08-25",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:cohere:691982e3-9357-42e4-b4c3-a65cae906935",
    "company": "Cohere",
    "title": "Forward Deployed Engineer, Agentic Platform (UK Public Sector)",
@@ -8347,51 +8454,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:68e1e7e0-0089-4cd5-9603-24bae85891a9",
-   "company": "EliseAI",
-   "title": "Associate Solutions Engineer | Healthcare",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/EliseAI/68e1e7e0-0089-4cd5-9603-24bae85891a9",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "yes",
-   "years": 0,
-   "posted": "2026-08-13",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:9b461abe-dad0-491c-90b1-d533f3b0e5f5",
-   "company": "EliseAI",
-   "title": "Deployment Strategist, Future Platforms | Housing",
-   "kind": "Deployment",
-   "url": "https://jobs.ashbyhq.com/EliseAI/9b461abe-dad0-491c-90b1-d533f3b0e5f5",
-   "location": "New York City; Boston; Toronto",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 3,
-   "posted": "2026-08-13",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:9e670a66-5000-459f-8702-52b9133b9800",
-   "company": "EliseAI",
-   "title": "Strategy and Operations, Manager / Senior Manager - Future Platforms | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/9e670a66-5000-459f-8702-52b9133b9800",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 3,
-   "posted": "2026-08-13",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:openai:9e39d642-6c78-4c21-bc86-49b1773c933c",
    "company": "OpenAI",
    "title": "Forward Deployed Engineer - Sydney",
@@ -8569,22 +8631,6 @@
    "location": "Sydney",
    "places": [
     "Outside the US"
-   ],
-   "early": "no",
-   "years": 3,
-   "posted": "2026-08-05",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:866d9768-9a9e-4e7d-aa2a-da977c5b5dde",
-   "company": "EliseAI",
-   "title": "Solutions Engineer (Product Expert) | Housing",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/EliseAI/866d9768-9a9e-4e7d-aa2a-da977c5b5dde",
-   "location": "New York City; San Francisco",
-   "places": [
-    "New York",
-    "San Francisco Bay Area"
    ],
    "early": "no",
    "years": 3,
@@ -9981,22 +10027,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:6d3f03f6-bd27-4d04-93f7-abd554550352",
-   "company": "EliseAI",
-   "title": "Solutions Consultant, Future Platforms (Accounting) | Housing",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/EliseAI/6d3f03f6-bd27-4d04-93f7-abd554550352",
-   "location": "New York City; San Francisco",
-   "places": [
-    "New York",
-    "San Francisco Bay Area"
-   ],
-   "early": "unstated",
-   "years": null,
-   "posted": "2026-05-11",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "lever:palantir:be4ab5cb-9caa-4c2a-97b9-c73805fca4fc",
    "company": "Palantir",
    "title": "Forward Deployed Software Engineer - US Government - Federal Health and Civilian",
@@ -11320,21 +11350,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:42e18fe8-8347-46c4-a18d-590f4e6d1977",
-   "company": "EliseAI",
-   "title": "Product Strategy and Operations, Manager - New Verticals | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/42e18fe8-8347-46c4-a18d-590f4e6d1977",
-   "location": "New York City; Toronto",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 8,
-   "posted": "2025-10-16",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "lever:palantir:a90eb029-19cc-413c-bd51-b8411053d7d4",
    "company": "Palantir",
    "title": "Forward Deployed Enablement Engineer - Customer Success",
@@ -11606,21 +11621,6 @@
    "early": "no",
    "years": 4,
    "posted": "2025-07-03",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:8ba4a378-b115-45eb-b0db-7ad13689fd63",
-   "company": "EliseAI",
-   "title": "Strategy and Operations, Manager - Strategic Initiatives | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/8ba4a378-b115-45eb-b0db-7ad13689fd63",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 5,
-   "posted": "2025-06-20",
    "firstSeen": "2026-12-21"
   },
   {

@@ -278,13 +278,13 @@
    "Outside the US": 327,
    "New York": 276,
    "San Francisco Bay Area": 272,
-   "Remote (US)": 66,
    "Chicago": 23,
+   "Remote (US)": 66,
    "Elsewhere in the US": 55
   },
   "boardsRead": 89,
   "boardsFailed": 0,
-  "opened": 5,
-  "closed": 6
+  "opened": 21,
+  "closed": 22
  }
 ]

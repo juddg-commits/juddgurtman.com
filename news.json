@@ -120,7 +120,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 710,
+   "points": 711,
    "discussion": "https://news.ycombinator.com/item?id=51120843",
    "firstSeen": "2026-12-30T22:13:57.431Z"
   },
@@ -199,7 +199,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 202,
+   "points": 205,
    "discussion": "https://news.ycombinator.com/item?id=51102137",
    "firstSeen": "2026-12-30T07:58:59.040Z"
   },
@@ -1656,17 +1656,6 @@
     "Evals"
    ],
    "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
-   "source": "Crunchbase News",
-   "published": "2026-12-11T18:58:13.000Z",
-   "topics": [
-    "Funding"
-   ],
-   "summary": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
