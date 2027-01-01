@@ -1,6 +1,17 @@
 {
  "stories": [
   {
+   "title": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+   "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+   "source": "SiliconANGLE",
+   "published": "2027-01-01T02:04:34.000Z",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "The U.S. government is lining up one more potential startup deal, as the Federal Aviation Administration today said it has acquired a warrant that gives it the option to acquire stock in the artificial intelligence firm Air Space Intelligence Inc. According to the FAA, the deal c",
+   "firstSeen": "2027-01-01T08:29:53.757Z"
+  },
+  {
    "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
    "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
    "source": "SiliconANGLE",
@@ -98,7 +109,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 699,
+   "points": 705,
    "discussion": "https://news.ycombinator.com/item?id=51120843",
    "firstSeen": "2026-12-30T22:13:57.431Z"
   },
@@ -177,7 +188,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 201,
+   "points": 202,
    "discussion": "https://news.ycombinator.com/item?id=51102137",
    "firstSeen": "2026-12-30T07:58:59.040Z"
   },
