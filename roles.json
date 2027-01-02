@@ -1,6 +1,67 @@
 {
  "roles": [
   {
+   "id": "ashby:eliseai:1b09d67e-f573-422b-bcca-80c2f50d67a5",
+   "company": "EliseAI",
+   "title": "Product Strategy and Operations, Senior Manager - New Verticals | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/1b09d67e-f573-422b-bcca-80c2f50d67a5",
+   "location": "Toronto",
+   "places": [
+    "Outside the US"
+   ],
+   "early": "no",
+   "years": 7,
+   "posted": "2027-01-02",
+   "firstSeen": "2027-01-02"
+  },
+  {
+   "id": "ashby:eliseai:e20b96bc-b131-476b-8df5-0dd030835b7c",
+   "company": "EliseAI",
+   "title": "Product Strategy and Operations, Senior Manager - New Verticals | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/e20b96bc-b131-476b-8df5-0dd030835b7c",
+   "location": "New York City; San Francisco",
+   "places": [
+    "New York",
+    "San Francisco Bay Area"
+   ],
+   "early": "no",
+   "years": 7,
+   "posted": "2027-01-02",
+   "firstSeen": "2027-01-02"
+  },
+  {
+   "id": "ashby:eliseai:ae3190cf-6c14-4bb6-86a6-b86687a2ec47",
+   "company": "EliseAI",
+   "title": "Solutions Engineer, Implementation & Delivery | Housing",
+   "kind": "Solutions",
+   "url": "https://jobs.ashbyhq.com/EliseAI/ae3190cf-6c14-4bb6-86a6-b86687a2ec47",
+   "location": "New York City; Austin",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 3,
+   "posted": "2027-01-02",
+   "firstSeen": "2027-01-02"
+  },
+  {
+   "id": "ashby:eliseai:107686b2-98cb-4b9a-94c7-8ba0612c9d47",
+   "company": "EliseAI",
+   "title": "Strategy and Operations, Future Platforms Associate/Sr Associate | Housing",
+   "kind": "Operations",
+   "url": "https://jobs.ashbyhq.com/EliseAI/107686b2-98cb-4b9a-94c7-8ba0612c9d47",
+   "location": "New York City",
+   "places": [
+    "New York"
+   ],
+   "early": "no",
+   "years": 2,
+   "posted": "2027-01-02",
+   "firstSeen": "2027-01-02"
+  },
+  {
    "id": "ashby:eliseai:c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a",
    "company": "EliseAI",
    "title": "Associate Deployment Strategist, Future Platforms | Housing",
@@ -2177,12 +2238,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507449008",
+   "id": "greenhouse:anthropic:5507447008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-   "location": "Seoul, South Korea",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+   "location": "Tokyo, Japan",
    "places": [
     "Outside the US"
    ],
@@ -2192,12 +2253,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5507447008",
+   "id": "greenhouse:anthropic:5507449008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Cyber",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
-   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+   "location": "Seoul, South Korea",
    "places": [
     "Outside the US"
    ],
@@ -4049,12 +4110,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5486780008",
+   "id": "greenhouse:anthropic:5486776008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Beneficial Deployment",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
-   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+   "location": "Bangalore, India",
    "places": [
     "Outside the US"
    ],
@@ -4064,12 +4125,12 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse:anthropic:5486776008",
+   "id": "greenhouse:anthropic:5486780008",
    "company": "Anthropic",
    "title": "Applied AI Architect, Beneficial Deployment",
    "kind": "Solutions",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+   "location": "Sydney, Australia",
    "places": [
     "Outside the US"
    ],
@@ -6769,37 +6830,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:b6cc0e6c-9476-4b4e-8d4f-68e0255e05d4",
-   "company": "EliseAI",
-   "title": "Product Strategy and Operations, Senior Manager - New Verticals | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/b6cc0e6c-9476-4b4e-8d4f-68e0255e05d4",
-   "location": "New York City; San Francisco",
-   "places": [
-    "New York",
-    "San Francisco Bay Area"
-   ],
-   "early": "no",
-   "years": 7,
-   "posted": "2026-09-29",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:b8bb3c9d-5bc4-4f4c-814b-858bc416f082",
-   "company": "EliseAI",
-   "title": "Product Strategy and Operations, Senior Manager - New Verticals | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/b8bb3c9d-5bc4-4f4c-814b-858bc416f082",
-   "location": "Toronto",
-   "places": [
-    "Outside the US"
-   ],
-   "early": "no",
-   "years": 7,
-   "posted": "2026-09-29",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:fireworks:d56d136d-2bcd-4331-bb0e-7dd6876570ad",
    "company": "Fireworks AI",
    "title": "Manager, Field Engineering",
@@ -8161,21 +8191,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ashby:eliseai:f5ffe1fb-ac50-41ee-ae45-db8b278aba5a",
-   "company": "EliseAI",
-   "title": "Strategy and Operations, Future Platforms Associate/Sr Associate | Housing",
-   "kind": "Operations",
-   "url": "https://jobs.ashbyhq.com/EliseAI/f5ffe1fb-ac50-41ee-ae45-db8b278aba5a",
-   "location": "New York City",
-   "places": [
-    "New York"
-   ],
-   "early": "no",
-   "years": 2,
-   "posted": "2026-08-22",
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ashby:forus:ddf8e4e0-78a8-4e51-acb8-d653109970f9",
    "company": "Forus",
    "title": "AI Operations",
@@ -8631,21 +8646,6 @@
    "location": "Sydney",
    "places": [
     "Outside the US"
-   ],
-   "early": "no",
-   "years": 3,
-   "posted": "2026-08-05",
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "ashby:eliseai:d400f45b-bc78-41c2-96ab-9c6c9eaecf06",
-   "company": "EliseAI",
-   "title": "Solutions Engineer, Implementation & Delivery | Housing",
-   "kind": "Solutions",
-   "url": "https://jobs.ashbyhq.com/EliseAI/d400f45b-bc78-41c2-96ab-9c6c9eaecf06",
-   "location": "New York City; Austin",
-   "places": [
-    "New York"
    ],
    "early": "no",
    "years": 3,

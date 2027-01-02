@@ -1,6 +1,18 @@
 {
  "stories": [
   {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source": "Simon Willison",
+   "published": "2027-01-01T23:58:18.000Z",
+   "topics": [
+    "Agents",
+    "Funding"
+   ],
+   "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your co",
+   "firstSeen": "2027-01-02T06:36:56.451Z"
+  },
+  {
    "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
    "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
    "source": "The Decoder",
@@ -120,7 +132,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 711,
+   "points": 713,
    "discussion": "https://news.ycombinator.com/item?id=51120843",
    "firstSeen": "2026-12-30T22:13:57.431Z"
   },
@@ -1645,17 +1657,6 @@
     "Agents"
    ],
    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "firstSeen": "2026-12-22T00:39:47.322Z"
-  },
-  {
-   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-   "source": "Latent Space",
-   "published": "2026-12-12T04:30:34.000Z",
-   "topics": [
-    "Evals"
-   ],
-   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
    "firstSeen": "2026-12-22T00:39:47.322Z"
   }
  ]
