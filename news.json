@@ -1,6 +1,28 @@
 {
  "stories": [
   {
+   "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+   "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+   "source": "The Decoder",
+   "published": "2027-01-02T14:12:20.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times. The agents used a method called \"Tensor Geometry\" to solve both \"VP versus VNP\" and the Riemann hypothesis. Oxford mathematician James Maynard now sees A",
+   "firstSeen": "2027-01-02T14:37:07.941Z"
+  },
+  {
+   "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+   "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+   "source": "The Decoder",
+   "published": "2027-01-02T13:14:11.000Z",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Google Deepmind's new Security Oversight Agent combines fixed rules with a language model to review potentially risky actions before AI agents take them. In one week at Google, it reviewed more than 30 million actions. Rules alone handled about two-thirds of them. The article Dev",
+   "firstSeen": "2027-01-02T14:37:07.941Z"
+  },
+  {
    "title": "2026 in LLMs: The year of tools in a loop",
    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
    "source": "Simon Willison",
@@ -132,7 +154,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 713,
+   "points": 715,
    "discussion": "https://news.ycombinator.com/item?id=51120843",
    "firstSeen": "2026-12-30T22:13:57.431Z"
   },
@@ -211,7 +233,7 @@
     "Agents"
    ],
    "summary": "",
-   "points": 205,
+   "points": 207,
    "discussion": "https://news.ycombinator.com/item?id=51102137",
    "firstSeen": "2026-12-30T07:58:59.040Z"
   },
